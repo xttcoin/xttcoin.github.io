@@ -35,7 +35,7 @@ def generate_article(topic: str, word_target: int = 8000) -> str:
       config=types.GenerateContentConfig(
           system_instruction="你是一位专业的内容创作者，擅长写出条理清晰、实用易读的文章。",
           temperature=0.7,
-          max_output_tokens=8192,
+          max_output_tokens=65536,
       ),
   )
 
