@@ -1,0 +1,57 @@
+name: Generate Article with Gemini
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "文章主题"
+        required: true
+        default: "如何构建稳定可维护的自动化内容生成工作流"
+        type: string
+      words:
+        description: "目标字数"
+        required: false
+        default: "800"
+        type: string
+  schedule:
+    # 每天 UTC 01:00（北京时间 09:00）自动运行一次；不需要定时可注释掉本段
+    - cron: "0 1 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run article generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOPIC: ${{ inputs.topic || '自动化内容生成实践与最佳实践' }}
+          WORDS: ${{ inputs.words || '800' }}
+        run: python generate_article.py --topic "$TOPIC" --words "$WORDS" --out-dir output
+
+      - name: Commit and push generated article
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --staged --quiet; then
+            echo "没有新的文件变更，跳过提交"
+          else
+            git commit -m "chore: generate article ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
