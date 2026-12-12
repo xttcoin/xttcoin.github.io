@@ -11,7 +11,7 @@ def sanitize_filename(name: str) -> str:
   return cleaned[:50] or "article"
 
 
-def generate_article(topic: str, word_target: int = 800) -> str:
+def generate_article(topic: str, word_target: int = 8000) -> str:
   api_key = os.environ.get("GEMINI_API_KEY")
   if not api_key:
     raise RuntimeError("缺少环境变量 GEMINI_API_KEY")
