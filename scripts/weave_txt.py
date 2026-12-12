@@ -23,7 +23,7 @@ def parse_keywords(raw_text: str) -> list[str]:
 def weave_keywords(
     article: str,
     keywords: list[str],
-    model: str = "gemini-3.8-flash",
+    model: str = "gemini-3.1-flash-lite",
     temperature: float = 0.6,
 ) -> str:
     api_key = os.getenv("GEMINI_API_KEY")
