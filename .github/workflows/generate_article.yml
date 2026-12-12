@@ -11,7 +11,7 @@ on:
       words:
         description: "目标字数"
         required: false
-        default: "800"
+        default: "8000"
         type: string
   schedule:
     # 每天 UTC 01:00（北京时间 09:00）自动运行一次；不需要定时可注释掉本段
