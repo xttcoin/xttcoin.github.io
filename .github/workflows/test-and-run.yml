@@ -1,48 +1,75 @@
-name: Weave Keywords
+name: Weave Keywords and Save to Repo
 
 on:
   workflow_dispatch:
     inputs:
       article_path:
-        description: "文章 txt 路径"
+        description: "仓库中的文章 txt 路径"
         required: true
         default: "examples/article.txt"
       keywords_path:
-        description: "关键词 txt 路径"
+        description: "仓库中的关键词 txt 路径"
         required: true
         default: "examples/keywords.txt"
+      output_path:
+        description: "保存回仓库的结果 txt 路径"
+        required: true
+        default: "outputs/merged.txt"
       model:
-        description: "Gemini 模型"
+        description: "Gemini 模型名称"
         required: false
         default: "gemini-3.1-flash-lite"
 
+  push:
+    branches:
+      - main
+    paths:
+      - "inputs/*.txt"
+
+permissions:
+  contents: write
+
 jobs:
-  weave:
+  weave-and-commit:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install package
-        run: pip install .
+      - name: Install dependencies
+        run: pip install -r requirements.txt
 
-      - name: Run keyword weaver
+      - name: Run keyword weaving
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          weave-keywords \
-            -a "${{ inputs.article_path }}" \
-            -k "${{ inputs.keywords_path }}" \
-            -o "output/merged.txt" \
-            -m "${{ inputs.model }}"
+          ARTICLE_PATH="${{ inputs.article_path || 'inputs/article.txt' }}"
+          KEYWORDS_PATH="${{ inputs.keywords_path || 'inputs/keywords.txt' }}"
+          OUTPUT_PATH="${{ inputs.output_path || 'outputs/merged.txt' }}"
+          MODEL_NAME="${{ inputs.model || 'gemini-3.8-flash' }}"
 
-      - name: Upload merged article
-        uses: actions/upload-artifact@v4
-        with:
-          name: merged-article
-          path: output/merged.txt
+          python scripts/weave_txt.py \
+            -a "$ARTICLE_PATH" \
+            -k "$KEYWORDS_PATH" \
+            -o "$OUTPUT_PATH" \
+            -m "$MODEL_NAME"
+
+      - name: Commit and push result to repository
+        run: |
+          OUTPUT_PATH="${{ inputs.output_path || 'outputs/merged.txt' }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$OUTPUT_PATH"
+          if git diff --staged --quiet; then
+            echo "结果文件内容无变化，无需提交"
+          else
+            git commit -m "chore: update woven article (${OUTPUT_PATH})"
+            git push
+          fi
