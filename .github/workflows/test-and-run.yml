@@ -1,0 +1,48 @@
+name: Weave Keywords
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_path:
+        description: "文章 txt 路径"
+        required: true
+        default: "examples/article.txt"
+      keywords_path:
+        description: "关键词 txt 路径"
+        required: true
+        default: "examples/keywords.txt"
+      model:
+        description: "Gemini 模型"
+        required: false
+        default: "gemini-3.8-flash"
+
+jobs:
+  weave:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package
+        run: pip install .
+
+      - name: Run keyword weaver
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          weave-keywords \
+            -a "${{ inputs.article_path }}" \
+            -k "${{ inputs.keywords_path }}" \
+            -o "output/merged.txt" \
+            -m "${{ inputs.model }}"
+
+      - name: Upload merged article
+        uses: actions/upload-artifact@v4
+        with:
+          name: merged-article
+          path: output/merged.txt
