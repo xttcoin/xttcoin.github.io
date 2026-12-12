@@ -55,7 +55,7 @@ def main():
   parser.add_argument(
       "--words",
       type=int,
-      default=800,
+      default=8000,
       help="目标字数",
   )
   parser.add_argument(
