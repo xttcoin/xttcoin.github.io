@@ -1,20 +1,24 @@
-name: Generate Article with Gemini
+name: Generate Max-Length English Article
 
 on:
   workflow_dispatch:
     inputs:
       topic:
-        description: "文章主题"
+        description: "English article topic"
         required: true
-        default: "如何构建稳定可维护的自动化内容生成工作流"
+        default: "Designing Resilient Distributed Systems and Automated Content Pipelines"
         type: string
-      words:
-        description: "目标字数"
+      target_words:
+        description: "Target English word count"
         required: false
-        default: "8000"
+        default: "25000"
+        type: string
+      max_continuations:
+        description: "Max continuation rounds"
+        required: false
+        default: "3"
         type: string
   schedule:
-    # 每天 UTC 01:00（北京时间 09:00）自动运行一次；不需要定时可注释掉本段
     - cron: "0 1 * * *"
 
 permissions:
@@ -23,6 +27,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -37,12 +42,18 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run article generator
+      - name: Run max-length English article generator
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TOPIC: ${{ inputs.topic || '自动化内容生成实践与最佳实践' }}
-          WORDS: ${{ inputs.words || '800' }}
-        run: python generate_article.py --topic "$TOPIC" --words "$WORDS" --out-dir output
+          TOPIC: ${{ inputs.topic || 'Designing Resilient Distributed Systems and Automated Content Pipelines' }}
+          TARGET_WORDS: ${{ inputs.target_words || '25000' }}
+          MAX_CONTINUATIONS: ${{ inputs.max_continuations || '3' }}
+        run: >
+          python generate_article.py
+          --topic "$TOPIC"
+          --target-words "$TARGET_WORDS"
+          --max-continuations "$MAX_CONTINUATIONS"
+          --out-dir output
 
       - name: Commit and push generated article
         run: |
@@ -52,6 +63,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "没有新的文件变更，跳过提交"
           else
-            git commit -m "chore: generate article ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "chore: generate max-length English article ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git push
           fi
