@@ -1,26 +1,26 @@
-﻿keyword,status,included
-spurs vs celtics 2026,新增补充句,True
-spurs vs celtics location,相关句后融合,True
-spurs vs celtics channel,相关句后融合,True
-spurs vs celtics nba cup,相关句后融合,True
-milwaukee mosque shooting today,新增补充句,True
-milwaukee mosque shooting suspect,相关句后融合,True
-milwaukee mosque shooting victims,相关句后融合,True
-milwaukee mosque shooting x,相关句后融合,True
-milwaukee mosque shooting live,相关句后融合,True
-milwaukee mosque shooting wiki,相关句后融合,True
-milwaukee mosque shooting suspect identified,相关句后融合,True
-milwaukee mosque shooting wikipedia,相关句后融合,True
-milwaukee mosque shooting twitter,相关句后融合,True
-milwaukee sikh temple shooting,相关句后融合,True
-steam free games december 2023,相关句后融合,True
-steam free december games,相关句后融合,True
-steam free december 2023,相关句后融合,True
-tyson fury age now,新增补充句,True
-tyson fury age 25,相关句后融合,True
-tyson fury age height,相关句后融合,True
-tyson fury age vs anthony joshua,相关句后融合,True
-tyson fury age anthony joshua age,相关句后融合,True
-tyson fury age weight,相关句后融合,True
-tyson fury age boxer,相关句后融合,True
-tyson fury age vs aj age,相关句后融合,True
+﻿keyword,status,paragraph,included
+tyson fury age 25,段落内融合,1,True
+tyson fury age height,段落内融合,2,True
+tyson fury age vs anthony joshua,段落内融合,3,True
+tyson fury age anthony joshua age,段落内融合,4,True
+tyson fury age vs aj age,段落内融合,5,True
+spurs vs celtics 2026,段落内融合,6,True
+spurs vs celtics nba cup,段落内融合,7,True
+milwaukee mosque shooting victims,段落内融合,28,True
+steam free december 2023,段落内融合,37,True
+milwaukee mosque shooting wiki,段落内融合,49,True
+milwaukee mosque shooting wikipedia,段落内融合,72,True
+milwaukee mosque shooting twitter,段落内融合,77,True
+tyson fury age boxer,段落内融合,80,True
+milwaukee sikh temple shooting,段落内融合,81,True
+milwaukee mosque shooting live,段落内融合,87,True
+steam free games december 2023,段落内融合,100,True
+tyson fury age weight,段落内融合,111,True
+spurs vs celtics location,段落内融合,120,True
+tyson fury age now,段落内融合,124,True
+milwaukee mosque shooting suspect identified,段落内融合,132,True
+milwaukee mosque shooting today,段落内融合,153,True
+steam free december games,段落内融合,168,True
+spurs vs celtics channel,段落内融合,192,True
+milwaukee mosque shooting suspect,段落内融合,223,True
+milwaukee mosque shooting x,段落内融合,247,True
