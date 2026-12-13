@@ -1,0 +1,54 @@
+
+name: Keyword Integrator
+
+on:
+  workflow_dispatch:
+
+  push:
+    paths:
+      - "input/article.txt"
+      - "input/keywords.txt"
+      - "main.py"
+      - "requirements.txt"
+      - ".github/workflows/keyword-integrator.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download spaCy English model
+        run: |
+          python -m spacy download en_core_web_sm
+
+      - name: Run keyword integrator
+        run: |
+          python main.py
+
+      - name: Upload generated files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keyword-integrator-results
+          path: |
+            output/optimized_article.txt
+            output/keyword_report.csv
+          if-no-files-found: warn
+          retention-days: 30
