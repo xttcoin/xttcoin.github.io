@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T16:01:21.064289+00:00",
-  "total": 248,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-14T16:31:03.969796+00:00",
+  "total": 257,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2080,7 +2080,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2089,7 +2089,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2143,7 +2143,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2179,7 +2179,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2197,7 +2197,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2206,7 +2206,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2215,7 +2215,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2224,7 +2224,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2233,8 +2233,89 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mtg news",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sacred heart basketball",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supreme court",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kenny smith",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new nissan skyline 2027",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "woolwich",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "portman road stadium",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rna vaccine",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chloe watson trial",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
