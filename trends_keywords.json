@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T12:01:06.918621+00:00",
-  "total": 166,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-14T12:31:03.762648+00:00",
+  "total": 182,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -1441,7 +1441,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1497,6 +1497,150 @@
       "last_seen": "2026-12-14",
       "traffic": "500+",
       "published": "Mon, 14 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor swift 37th birthday wish",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "20000+",
+      "published": "Mon, 14 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louisville weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the weather channel",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james talarico",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maria timofeeva",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "memphis weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "날씨",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "becky lynch",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "freida pinto",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kyle busch",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "state pension",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "national trust gen z merchandise",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m25",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drumsheds",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new look christmas orders halted",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a12",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
