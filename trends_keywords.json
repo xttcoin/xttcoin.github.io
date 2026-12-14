@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T06:31:20.189344+00:00",
-  "total": 25,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-14T07:01:02.951814+00:00",
+  "total": 31,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -109,7 +109,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 13 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -136,7 +136,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 13 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -190,7 +190,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "10000+",
+      "traffic": "5000+",
       "published": "Sun, 13 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -228,6 +228,60 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Sun, 13 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tarkov maintenance",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Sun, 13 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xqc",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Sun, 13 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tube strikes",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Sun, 13 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playstation free single player game",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Sun, 13 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockstar games",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Sun, 13 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bitcoin 2027 forecast",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Sun, 13 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
