@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T21:01:07.057116+00:00",
-  "total": 375,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-14T21:31:05.082859+00:00",
+  "total": 388,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -3151,7 +3151,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3169,7 +3169,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3322,7 +3322,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3378,6 +3378,123 @@
       "last_seen": "2026-12-14",
       "traffic": "500+",
       "published": "Mon, 14 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james comey statute of limitations",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james comey",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oracle earnings",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is tuten playing today",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pga tour q-school success story",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strike",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "20000+",
+      "published": "Mon, 14 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chatgpt skydive",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oracle earnings",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strike series",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brody klinge",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joan collins",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thunderbolts",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica fc",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
