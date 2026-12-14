@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T11:01:07.792138+00:00",
-  "total": 139,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-14T11:31:07.557061+00:00",
+  "total": 149,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1090,7 +1090,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1099,7 +1099,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1135,7 +1135,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1216,7 +1216,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1243,7 +1243,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1254,6 +1254,96 @@
       "last_seen": "2026-12-14",
       "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima de hoy",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruce w i l l i s",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "suriname",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock market today",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "modot",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "forecast",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dell stock",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael douglas",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump iran war",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
