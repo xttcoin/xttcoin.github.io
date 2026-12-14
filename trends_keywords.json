@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T06:22:56.618453+00:00",
-  "total": 23,
-  "new_count": 0,
-  "update_count": 20,
+  "updated_at": "2026-12-14T06:31:20.189344+00:00",
+  "total": 25,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -28,7 +28,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Sun, 13 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -118,7 +118,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published": "Sun, 13 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -190,7 +190,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "1000+",
+      "traffic": "10000+",
       "published": "Sun, 13 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -210,6 +210,24 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Sun, 13 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers endgame",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Sun, 13 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan carrillo",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Sun, 13 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
