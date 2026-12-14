@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T19:01:18.047528+00:00",
-  "total": 319,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-14T19:31:04.146630+00:00",
+  "total": 334,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -2620,7 +2620,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Mon, 14 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2773,7 +2773,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2874,6 +2874,141 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull vs spurs",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "juventus vs monza",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "openai livestream",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "5000+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stephanie white",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warren buffett headquarters staff inheritance",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts tonight",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "5000+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter tv series",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "womens fa cup draw",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull fc",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull vs spurs",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "5000+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick frost",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "juventus vs monza",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meningitis vaccine",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elsinore",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dawn thewlis",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
