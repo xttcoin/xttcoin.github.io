@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T19:31:04.146630+00:00",
-  "total": 334,
+  "updated_at": "2026-12-14T20:01:03.883638+00:00",
+  "total": 349,
   "new_count": 15,
   "update_count": 5,
   "failed_countries": [],
@@ -2881,7 +2881,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Mon, 14 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2935,7 +2935,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3009,6 +3009,141 @@
       "last_seen": "2026-12-14",
       "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica vs braga",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan williams",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 ps5 discount",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blake miller",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rcd espanyol - celta de vigo",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espanyol vs celta",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bud dupree",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skydive",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sparta prague",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rich knighton",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica vs braga",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zaire",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "team of the year",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espanyol vs celta",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin timberlake documentary 2026",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
