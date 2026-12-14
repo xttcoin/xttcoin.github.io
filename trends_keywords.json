@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T11:31:07.557061+00:00",
-  "total": 149,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-14T12:01:06.918621+00:00",
+  "total": 166,
+  "new_count": 17,
+  "update_count": 3,
   "failed_countries": [],
   "keywords": [
     {
@@ -1207,7 +1207,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1344,6 +1344,159 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sandy hook",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kmov weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wwe raw",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dc weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dave keuning wife",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200000+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "20000+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather channel",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simone biles",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fighter jets vs houthi drones",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george russell",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a63 crash",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a12 traffic",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arslanbek makhmudov",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new nissan skyline",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "willie johnston",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
