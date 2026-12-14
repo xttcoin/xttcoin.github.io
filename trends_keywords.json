@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T06:12:54.887806+00:00",
-  "total": 20,
-  "new_count": 0,
-  "update_count": 20,
+  "updated_at": "2026-12-14T06:15:05.351817+00:00",
+  "total": 23,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -183,6 +183,33 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Sun, 13 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new orleans pelicans vs sacramento kings",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "1000+",
+      "published": "Sun, 13 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mvp race nfl",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Sun, 13 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk news",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "100+",
+      "published": "Sun, 13 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
