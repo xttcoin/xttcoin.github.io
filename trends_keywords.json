@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T14:01:06.828502+00:00",
-  "total": 212,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-14T14:31:06.195175+00:00",
+  "total": 215,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -1765,7 +1765,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1873,7 +1873,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1911,6 +1911,33 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox gta 6 achievement bans",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "politics",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drumsheds london",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
