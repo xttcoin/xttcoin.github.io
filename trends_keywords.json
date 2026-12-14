@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T13:31:06.365808+00:00",
-  "total": 202,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-14T14:01:06.828502+00:00",
+  "total": 212,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1594,7 +1594,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1702,7 +1702,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Mon, 14 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1711,7 +1711,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1821,6 +1821,96 @@
       "last_seen": "2026-12-14",
       "traffic": "500+",
       "published": "Mon, 14 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arabella stanton",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ufc 336 fight card",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gma deals and steals today",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "angel reese",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carre otis",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the walking dead: daryl dixon",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kerala blasters vs punjab",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tommy robinson",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     }
   ]
