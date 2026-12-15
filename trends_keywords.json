@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T20:31:15.492336+00:00",
-  "total": 914,
-  "new_count": 20,
-  "update_count": 0,
+  "updated_at": "2026-12-15T21:01:07.133545+00:00",
+  "total": 928,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -4285,7 +4285,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4294,7 +4294,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4303,7 +4303,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4440,6 +4440,132 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mackenzie scott",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rhonj season 15 trailer",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "karim adeyemi",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charleston shooting",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather tomorrow",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "50000+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steve borthwick",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gabriel jesus",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "real zaragoza vs fc barcelona lineups",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "only murders in the building season 6",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emmerdale spoilers",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zamora cf vs real betis",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gerónimo rulli",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima para amanhã",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vitor reis",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
