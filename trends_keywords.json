@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T07:01:18.123244+00:00",
-  "total": 608,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-15T07:31:07.398421+00:00",
+  "total": 616,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1396,7 +1396,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1414,7 +1414,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1486,7 +1486,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1504,7 +1504,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1513,7 +1513,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1533,6 +1533,78 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fitness",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james harden",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jfk airport",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zendaya tom holland costume battle",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter thiel",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael van gerwen",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strands hint",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk ev sales target reduction",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
