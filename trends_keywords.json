@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T00:31:06.263048+00:00",
-  "total": 471,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-15T01:01:02.735008+00:00",
+  "total": 482,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -181,7 +181,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -300,6 +300,105 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaylen warren",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david corenswet",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael gross",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks vs rockets",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florida panthers",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hbo harry potter character changes",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liam coen",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elkins park",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stetson vs cincinnati",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is monday night football on abc tonight",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "megan fox",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
