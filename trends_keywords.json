@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T03:31:06.313209+00:00",
-  "total": 544,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-15T04:01:17.198592+00:00",
+  "total": 555,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -496,7 +496,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -957,6 +957,105 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darnell washington",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luka doncic",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers schedule",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump sleeping at g20",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winthrop vs wyoming",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marlo thomas",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jj watt",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "selena gomez",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norman powell",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs pelicans",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steelers",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
