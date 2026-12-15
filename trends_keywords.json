@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T21:01:07.133545+00:00",
-  "total": 928,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-15T21:27:29.937610+00:00",
+  "total": 940,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -4276,7 +4276,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4483,7 +4483,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "50000+",
+      "traffic": "100000+",
       "published": "Tue, 15 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4501,7 +4501,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4565,6 +4565,114 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "married news anchors retiring together",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "holy innocents football",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian pulisic",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barron's nvidia share downgrade",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kayda and zach",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oscars shortlists",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tiempo mañana",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fc cartagena vs sevilla",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris evans",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pogoda jutro",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vremea de mâine",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rico lewis",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
