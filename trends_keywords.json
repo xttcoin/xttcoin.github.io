@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T13:01:05.054300+00:00",
-  "total": 730,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-15T13:31:04.438979+00:00",
+  "total": 745,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -2647,7 +2647,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2656,7 +2656,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2721,6 +2721,141 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rock",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather this week",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mongolia",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin o'leary",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "g20 summit donald trump",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim raver new podcast venture",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "austin jewell inmate",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travel visa",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "forex factory",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star trek: the next generation",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "private rented sector landlord exodus",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil taylor",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim jong-hyeon dating rumors confirmed",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boris johnson andy burnham",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin hood",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
