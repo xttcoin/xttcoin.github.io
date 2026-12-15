@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T04:01:17.198592+00:00",
-  "total": 555,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-15T04:31:03.781349+00:00",
+  "total": 565,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -496,7 +496,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -505,7 +505,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -955,7 +955,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1045,7 +1045,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1056,6 +1056,96 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "10000+",
+      "published": "Mon, 14 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc north standings",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc playoff picture",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darryn peterson",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norm nixon",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "patrick stewart",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather snow forecast",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz game",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marcus smart",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drew barrymore",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
