@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T14:01:07.695510+00:00",
-  "total": 757,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-15T14:31:08.357084+00:00",
+  "total": 762,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -2800,7 +2800,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2809,7 +2809,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2818,7 +2818,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2899,7 +2899,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2908,7 +2908,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2926,7 +2926,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2971,7 +2971,61 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "regina king",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "las vegas raiders football",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ppi data",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam altman",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
       "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonio nusa",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "virgin media o2",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4853,15 +4907,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "regina king",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
