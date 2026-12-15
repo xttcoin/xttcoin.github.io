@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T22:31:07.765025+00:00",
-  "total": 975,
+  "updated_at": "2026-12-15T23:01:06.635043+00:00",
+  "total": 991,
   "new_count": 16,
   "update_count": 4,
   "failed_countries": [],
@@ -4960,7 +4960,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4978,7 +4978,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5016,6 +5016,150 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan, duchess of sussex",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cris reisert",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "servicio de control de inmigración y aduanas",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben sauls",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lions re-sign cedrick wilson jr",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ndaa",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maren wade taylor swift lawsuit",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crimea",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unitedhealth outlook for 2027",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shedeur sanders cleveland browns win",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sevilla",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "labour mp adam jogee",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bezrobocie",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 3",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the range wilko homebase cyberattack",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dow jones industrial average",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
