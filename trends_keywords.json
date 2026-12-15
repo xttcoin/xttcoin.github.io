@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T16:31:06.152632+00:00",
-  "total": 803,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-15T17:01:12.616026+00:00",
+  "total": 815,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3223,7 +3223,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3322,7 +3322,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3405,6 +3405,114 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "product recall",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "naperville shooting",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ufc rankings",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "otto warmbier",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ncis cbs mark harmon news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bob woodward",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "g20 summit day two trump",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "met office christmas day forecast",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben harlow",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "december 25 snow forecast uk",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "archie self",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "conor bradley",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
