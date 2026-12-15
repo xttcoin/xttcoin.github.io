@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T17:01:12.616026+00:00",
-  "total": 815,
+  "updated_at": "2026-12-15T17:31:15.207537+00:00",
+  "total": 827,
   "new_count": 12,
   "update_count": 8,
   "failed_countries": [],
@@ -3412,7 +3412,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3421,7 +3421,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3439,7 +3439,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3466,7 +3466,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3513,6 +3513,114 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galleri",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockstar comments gta 6 dlc",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "television show",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-ahli vs al-ettifaq",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rivian r2",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe willock",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fallon sherrock",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will best",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ethan nwaneri",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-ahli vs al-ettifaq",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian turner",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maccabi tel aviv vs žalgiris",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
