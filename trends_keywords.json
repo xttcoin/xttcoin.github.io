@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T20:01:05.552080+00:00",
-  "total": 894,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-15T20:31:15.492336+00:00",
+  "total": 914,
+  "new_count": 20,
+  "update_count": 0,
   "failed_countries": [],
   "keywords": [
     {
@@ -4260,6 +4260,186 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barcelona schedule",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fa cup",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks hornets karl-anthony towns trade",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "damian lillard",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fc cartagena vs sevilla",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zamora cf vs real betis",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antequera - villarreal",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paige shiver michigan",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cartagena - sevilla",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ultra",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil foden",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efl",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "реал сарагоса – барселона",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david mitchell",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efl cup games",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex pretti",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james hurrell",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "allan",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester city f.c",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunfermline fc",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
