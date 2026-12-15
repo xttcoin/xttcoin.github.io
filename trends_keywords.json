@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T15:31:12.021893+00:00",
-  "total": 782,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-15T16:01:07.812052+00:00",
+  "total": 792,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -3043,7 +3043,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3088,7 +3088,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3207,6 +3207,96 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south carolina gamecocks football",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heidi klum avengers doomsday premiere",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "superdrag",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avión",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ella rutherford",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flight",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan searle",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "landlords",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "portsmouth ferry port migrants concealed",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamaal lascelles",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
