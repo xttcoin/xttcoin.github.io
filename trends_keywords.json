@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T09:31:03.887997+00:00",
-  "total": 653,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-15T10:01:03.995208+00:00",
+  "total": 663,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1927,7 +1927,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1945,7 +1945,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1965,6 +1965,96 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 online",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nieve",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "5",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "polina iatcenko",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "closings and delays",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "palworld side by side",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump g20 summit miami",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nathan fielder elizabeth holmes film",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas songs",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lloyds share price",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
