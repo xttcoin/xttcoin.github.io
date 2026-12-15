@@ -50,7 +50,6 @@ jobs:
           MAX_CONTINUATIONS: ${{ inputs.max_continuations || '3' }}
         run: >
           python generate_article.py
-          --topic "$TOPIC"
           --target-words "$TARGET_WORDS"
           --max-continuations "$MAX_CONTINUATIONS"
           --out-dir output
