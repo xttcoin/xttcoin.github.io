@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T01:01:02.735008+00:00",
-  "total": 482,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-15T01:31:05.344076+00:00",
+  "total": 497,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -280,7 +280,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -399,6 +399,141 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "timberwolves vs jazz",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mammoth vs avalanche",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liga mx femenil",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ameer abdullah",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelani jordan",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travis hunter",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hawks vs suns",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trevor lawrence wife",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "top 5 news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pittsburgh steelers schedule",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaguars vs steelers",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grizzlies vs warriors",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics vs wizards",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john cena classic",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cameo",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
