@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T18:31:04.890109+00:00",
-  "total": 856,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-15T19:01:06.203936+00:00",
+  "total": 866,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -3772,7 +3772,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3790,7 +3790,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3862,7 +3862,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3882,6 +3882,96 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chad lowe",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oba femi",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow squall",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sonny styles",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump arch",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galleri cancer test",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "europa vs málaga",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newbury",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune part 2",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dani dyer strictly come dancing",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
