@@ -349,8 +349,6 @@ def main():
     parser = argparse.ArgumentParser(
         description="从 Google Trends JSON 自动选关键词、策划话题并生成英文文章"
     )
-    parser.add_argument("--topic", type=str, default=None,
-                        help="手动指定话题；指定后跳过关键词读取和话题策划")
     parser.add_argument("--keywords-file", default="trends_keywords.json",
                         help="本地关键词 JSON 文件")
     parser.add_argument("--keywords-url", default=DEFAULT_KEYWORDS_URL,
@@ -371,23 +369,18 @@ def main():
 
     client = genai.Client(api_key=api_key)
 
-    selected_record = None
+    # 强制自动模式：不接受人工指定 topic，始终从关键词 JSON 选择关键词。
     used = load_used_keywords(args.history_file)
+    records = load_keyword_records(args.keywords_file, args.keywords_url)
+    selected_record = select_keyword(records, used)
 
-    if args.topic:
-        topic = args.topic.strip()
-        print(f"使用手动指定话题：{topic}")
-    else:
-        records = load_keyword_records(args.keywords_file, args.keywords_url)
-        selected_record = select_keyword(records, used)
+    print("本次选择关键词：", selected_record["keyword"])
+    print("国家：", selected_record.get("country") or "未指定")
+    print("热度：", selected_record.get("traffic") or "未指定")
 
-        print("本次选择关键词：", selected_record["keyword"])
-        print("国家：", selected_record.get("country") or "未指定")
-        print("热度：", selected_record.get("traffic") or "未指定")
-
-        existing_titles = get_existing_titles(args.out_dir)
-        topic = generate_topic(client, selected_record, existing_titles)
-        print("Gemini 生成的话题：", topic)
+    existing_titles = get_existing_titles(args.out_dir)
+    topic = generate_topic(client, selected_record, existing_titles)
+    print("Gemini 自动生成的话题：", topic)
 
     article, word_count = generate_max_english_article(
         client=client,
@@ -418,7 +411,7 @@ def main():
 
     print("=" * 50)
     print("生成完成")
-    print("关键词：", selected_record["keyword"] if selected_record else "手动指定")
+    print("关键词：", selected_record["keyword"])
     print("话题：", topic)
     print("英文单词数：", word_count)
     print("文章保存位置：", filepath)
