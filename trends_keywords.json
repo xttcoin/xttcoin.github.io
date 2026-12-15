@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T07:31:07.398421+00:00",
-  "total": 616,
+  "updated_at": "2026-12-15T08:01:03.301148+00:00",
+  "total": 624,
   "new_count": 8,
   "update_count": 12,
   "failed_countries": [],
@@ -1504,7 +1504,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1540,7 +1540,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1558,7 +1558,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1567,7 +1567,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1603,8 +1603,89 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xqc",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what is the mystery virus going around",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "restaurant",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rotten tomatoes",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Mon, 14 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fca",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather manchester",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baroness casey",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Mon, 14 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thames valley police",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Mon, 14 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "24 hours in police custody the hit",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Mon, 14 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1839,15 +1920,6 @@
       "last_seen": "2026-12-14",
       "traffic": "2000+",
       "published": "Sun, 13 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "xqc",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Sun, 13 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
