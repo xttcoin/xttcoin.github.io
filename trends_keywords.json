@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T10:31:04.614654+00:00",
-  "total": 669,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-15T11:01:03.130557+00:00",
+  "total": 682,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2035,7 +2035,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 01:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2098,7 +2098,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2118,6 +2118,132 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima de hoy",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "servicio de ciudadanía e inmigración de los estados unidos",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philadelphia weather",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wane 15",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ny knicks",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "claudia sheinbaum",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "local news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "indianapolis weather",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flu symptoms 2026",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "school closures",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "women complete micro-qualification course",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy burnham ai warning",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steven pressley",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "university of nottingham data breach",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3342,15 +3468,6 @@
       "last_seen": "2026-12-14",
       "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "clima de hoy",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
