@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T11:31:06.422937+00:00",
-  "total": 697,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-15T12:01:04.949840+00:00",
+  "total": 706,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2359,7 +2359,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2379,6 +2379,114 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlotte weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "날씨",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cameo",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump g20 summit",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aeropuerto internacional john f. kennedy",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jacky liang suspects",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crime",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samira de stefano",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vico escorcia soap opera departure",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how has inflation affected uk pensioner perks like the christmas bonus and winter fuel assistance?",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "line of duty",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3372,15 +3480,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "charlotte weather",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 02:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "walmart stock",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -3759,15 +3858,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "погода",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "simone biles",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -3891,15 +3981,6 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "날씨",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
