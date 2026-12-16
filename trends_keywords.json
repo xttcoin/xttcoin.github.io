@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T03:31:07.269034+00:00",
-  "total": 1102,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-16T04:01:03.578336+00:00",
+  "total": 1112,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -406,7 +406,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -948,6 +948,105 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "utah mammoth",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nikola jokic",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julian champagnie",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wembanyama",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anders lee",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sabonis move kings mavericks deal",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unblemished",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke kornet",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wild score",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hiddleston",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2145,15 +2244,6 @@
       "last_seen": "2026-12-15",
       "traffic": "10000+",
       "published": "Mon, 14 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "trump",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
