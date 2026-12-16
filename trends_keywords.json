@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T18:01:04.779078+00:00",
-  "total": 1425,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-16T18:31:04.436924+00:00",
+  "total": 1433,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -3970,7 +3970,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3988,7 +3988,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3997,7 +3997,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4024,7 +4024,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4033,7 +4033,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4069,7 +4069,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4089,6 +4089,78 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-fayha vs al-nassr standings",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "riley green on ella langley",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al nassr",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "5000+",
+      "published": "Wed, 16 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dulles airport flights turbulence emergency",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gvvv - feyenoord",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "reus fcr vs real sociedad",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pickleball",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is secret wars coming out",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
