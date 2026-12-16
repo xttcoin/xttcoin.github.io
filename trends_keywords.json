@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T02:31:04.568816+00:00",
-  "total": 1083,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-16T03:01:02.651694+00:00",
+  "total": 1093,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -759,6 +759,105 @@
       "last_seen": "2026-12-16",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sabres",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonbenet ramsey parents",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "américa - once caldas",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kaitlan collins",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "401(k)",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sylvester stallone",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bobby flay",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frisco bowl",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jermaine mathews ohio state departure",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tamara",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipl auction 2027",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9327,15 +9426,6 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sabres",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
