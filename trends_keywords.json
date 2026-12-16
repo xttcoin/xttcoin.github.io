@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T04:01:03.578336+00:00",
-  "total": 1112,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-16T04:31:05.639436+00:00",
+  "total": 1121,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -415,7 +415,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -730,7 +730,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "100+",
       "published": "Tue, 15 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1009,7 +1009,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1047,6 +1047,87 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jayson kent",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipl auction",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex ovechkin",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zoe saldana",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denver nuggets",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial intelligence completes degree classes",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nueva york",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tesla",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "victor wembanyama",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
