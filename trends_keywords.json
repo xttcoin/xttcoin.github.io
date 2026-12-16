@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T02:01:05.052378+00:00",
-  "total": 1070,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-16T02:31:04.568816+00:00",
+  "total": 1083,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -280,7 +280,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -532,7 +532,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -633,6 +633,132 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay lohan",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "protect college sports act",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buffalo bulls football",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jarrett allen",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mercer vs new mexico",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tayven jackson",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune cast",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carter bryant",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russo brothers",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "morgan state basketball",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "infinity vision",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "narnia",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "perijove covid symptoms",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kai cenat",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1820,15 +1946,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lindsay lohan",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
