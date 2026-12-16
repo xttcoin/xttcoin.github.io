@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T00:01:06.304905+00:00",
-  "total": 1022,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-16T00:31:04.630823+00:00",
+  "total": 1036,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -19,7 +19,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -183,6 +183,132 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maple leafs vs wild",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jets vs blues",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kraken vs predators",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unruly aircraft passenger",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deadpool and wolverine",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "air traffic control",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba tonight",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "campbell vs duke",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "del state vs uconn",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gemini decision 2 model",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "esquire",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "metacritic",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denzel washington",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ign",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
