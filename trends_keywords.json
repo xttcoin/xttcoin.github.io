@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T14:31:24.518810+00:00",
-  "total": 1330,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-16T15:01:06.646689+00:00",
+  "total": 1345,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3210,6 +3210,159 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "snow weather forecast",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world chess",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "american airlines elite status requirements",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ndaa bill",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "10000+",
+      "published": "Wed, 16 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the lincoln lawyer season 5",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunkin new donut",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tiffany stratton",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben barnes",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "micron stock",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "edible arrangements",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "train disruption between havant portsmouth",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "retirement age",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pamela smart",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 visa surcharge isle man",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drawing",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gurnoor brar",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "killer cougar love me or die",
       "country": "GB",
       "first_seen": "2026-12-14",
@@ -4632,15 +4785,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "snow weather forecast",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sri lanka vs australia",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -6059,15 +6203,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "world chess",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
