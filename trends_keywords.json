@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T12:01:10.347101+00:00",
-  "total": 1276,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-16T12:31:03.145253+00:00",
+  "total": 1285,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2485,7 +2485,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Wed, 16 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2503,7 +2503,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2667,6 +2667,114 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather this week",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "traffic": "100000+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "traffic": "20000+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather miami",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new covid variant symptoms",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who won love island australia season 8",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "live cricket",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boston weather",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "temp",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wcpo",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st james park",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louise haigh",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5232,15 +5340,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather this week",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9075,24 +9174,6 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200000+",
-      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "clima",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "20000+",
-      "published": "Mon, 14 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
