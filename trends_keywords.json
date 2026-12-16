@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:01:10.434107+00:00",
-  "total": 1540,
+  "updated_at": "2026-12-16T22:31:05.477086+00:00",
+  "total": 1555,
   "new_count": 15,
   "update_count": 5,
   "failed_countries": [],
@@ -5158,7 +5158,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5167,7 +5167,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5223,6 +5223,150 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hugo ekitike",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shiloh jolie",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nasdaq composite",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie sheen new comedy series",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "laney choboy",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kara swisher",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doordash",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "5000+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark carney trump trade dispute",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mirandés vs deportivo",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pro bowl voting",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ed vrdolyak",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "x men",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "szoboszlai",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода завтра",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bookish christmas special",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "masterchef the professionals",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12112,15 +12256,6 @@
     },
     {
       "keyword": "chelsea 58m boost xabi alonso",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hugo ekitike",
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
