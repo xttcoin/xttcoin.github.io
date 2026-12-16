@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:31:05.639436+00:00",
-  "total": 1121,
+  "updated_at": "2026-12-16T05:01:05.843098+00:00",
+  "total": 1130,
   "new_count": 9,
   "update_count": 11,
   "failed_countries": [],
@@ -532,7 +532,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -856,7 +856,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1072,7 +1072,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1128,6 +1128,87 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "black panther",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jarred shaw",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deni avdija",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "demar derozan",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thunderbolts",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kendall jenner",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron gordon",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "whitney thore pregnancy",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "waiver wire week 15",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
