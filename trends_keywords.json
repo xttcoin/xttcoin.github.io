@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T01:31:03.360198+00:00",
-  "total": 1060,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-16T02:01:05.052378+00:00",
+  "total": 1070,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -406,7 +406,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -534,6 +534,105 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "only murders in london",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "capitals vs stars",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison barnes",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bill murray",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 3",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "10000+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima para amanhã",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is dylan harper playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maggie hassan",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan majors",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "echo & rig",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doomsday imdb",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Tue, 15 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1438,15 +1537,6 @@
     },
     {
       "keyword": "immigration",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "only murders in london",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
