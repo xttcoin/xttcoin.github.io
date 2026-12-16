@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T13:01:04.584385+00:00",
-  "total": 1293,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-16T13:20:30.756345+00:00",
+  "total": 1302,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2782,7 +2782,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2800,7 +2800,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2836,7 +2836,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2854,8 +2854,89 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "100+",
       "published": "Wed, 16 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthrax",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "american economic leverage over cuba",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim brando",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shead",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe judge",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "theft",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ivan toney",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "disneyplus",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nitish kumar reddy",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
