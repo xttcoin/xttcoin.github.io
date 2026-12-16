@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T16:31:09.865651+00:00",
-  "total": 1384,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-16T17:01:07.457015+00:00",
+  "total": 1400,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -3664,7 +3664,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3720,6 +3720,150 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "psg",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travis kelce jason kelce parenting",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mann elementary",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gemini titanium",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cbc kids",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeanine pirro",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saber interactive game awards leak",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan rodgers",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia stock price today",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke fahey responds announcement",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "psg",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watford f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "illegal dumping",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "military strike",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adam gawlas",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "williams 2027 livery reveal",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
