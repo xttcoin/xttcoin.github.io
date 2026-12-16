@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T05:31:14.481417+00:00",
-  "total": 1136,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-16T06:01:08.521386+00:00",
+  "total": 1141,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -856,7 +856,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1144,7 +1144,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1216,7 +1216,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1225,7 +1225,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1243,7 +1243,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1252,7 +1252,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1263,6 +1263,69 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts results",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fitness",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pluribus",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jake paul",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia jensen huang",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "5000+",
+      "published": "Tue, 15 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david beckham man utd takeover",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Tue, 15 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cormoran strike",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2742,30 +2805,12 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "darts results",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nba standings",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fitness",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
