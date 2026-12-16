@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T12:31:03.145253+00:00",
-  "total": 1285,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-16T13:01:04.584385+00:00",
+  "total": 1293,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2548,7 +2548,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Wed, 16 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2647,7 +2647,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "100+",
+      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2656,7 +2656,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2764,7 +2764,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2773,8 +2773,89 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney sweeney",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stellantis stock",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ea",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "511",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tesla autopilot",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lisa nandy",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tide",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jj gabriel real madrid transfer",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what are the symptoms and severity of the new perijove covid variant?",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3404,15 +3485,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "10000+",
-      "published": "Mon, 14 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sydney sweeney",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
