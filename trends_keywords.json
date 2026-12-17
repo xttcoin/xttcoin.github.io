@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:01:25.388594+00:00",
-  "total": 1918,
+  "updated_at": "2026-12-17T16:31:29.452156+00:00",
+  "total": 1931,
   "new_count": 13,
   "update_count": 7,
   "failed_countries": [],
@@ -3421,7 +3421,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3430,7 +3430,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3439,7 +3439,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "10000+",
       "published": "Thu, 17 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3466,7 +3466,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3475,7 +3475,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3531,6 +3531,123 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "estados unidos",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "truth social",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "senator britt",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supreme",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "5000+",
+      "published": "Thu, 17 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lil uzi vans",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "megaman dual override deluxe edition",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aston villa cash boost fifa",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "archie brown",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supreme",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul ince",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rajiv menon kc contempt proceedings",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john mincher bake off",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john prescott",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
