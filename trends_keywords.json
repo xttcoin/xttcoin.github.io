@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T07:31:03.550555+00:00",
-  "total": 1741,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-17T08:01:02.676708+00:00",
+  "total": 1748,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1666,7 +1666,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Wed, 16 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1675,7 +1675,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1702,7 +1702,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1731,6 +1731,87 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "black panther",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spectrum outage",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tobey maguire doomsday",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "criminal minds",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marvel avengers doomsday reviews",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "5000+",
+      "published": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tell me the latest news on the uk £100 energy payment letters for eligible households.",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "droom",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man city ffp ruling",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2793,15 +2874,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "black panther",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8643,15 +8715,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "spectrum outage",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
