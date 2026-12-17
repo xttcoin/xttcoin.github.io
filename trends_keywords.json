@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T00:31:05.643957+00:00",
-  "total": 1605,
+  "updated_at": "2026-12-17T01:01:03.391045+00:00",
+  "total": 1617,
   "new_count": 12,
   "update_count": 8,
   "failed_countries": [],
@@ -163,7 +163,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -172,7 +172,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -291,6 +291,132 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics vs wizards",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bucks vs rockets",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cavaliers",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "20000+",
+      "published": "Wed, 16 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cowboy state daily",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fbi",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tesla full self-driving new release",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amen thompson",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "duke vs ucla",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "novena de aguinaldos colombia",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthony black",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "betmgm",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs spurs",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new zealand national cricket team vs australia national cricket team match scorecard",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -610,15 +736,6 @@
     },
     {
       "keyword": "dayton basketball",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 16:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ryan seacrest",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -6312,15 +6429,6 @@
       "last_seen": "2026-12-15",
       "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "celtics vs wizards",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
