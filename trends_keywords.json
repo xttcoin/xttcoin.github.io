@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:01:03.923670+00:00",
-  "total": 1954,
+  "updated_at": "2026-12-17T18:31:06.487379+00:00",
+  "total": 1961,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -3709,7 +3709,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3727,7 +3727,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3763,7 +3763,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 17 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3817,7 +3817,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3835,7 +3835,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3873,6 +3873,87 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west indies vs pakistan",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west indies vs pakistan",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "savannah chrisley comments chase baby",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nusa",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chloe mitchell",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michelle yeoh",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hapoel tel aviv vs žalgiris",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "action thriller",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "derek mcinnes",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12435,15 +12516,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "west indies vs pakistan",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "british superbike championship",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -12521,15 +12593,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 10:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "west indies vs pakistan",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
