@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T12:31:09.043997+00:00",
-  "total": 1839,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-17T13:01:33.001881+00:00",
+  "total": 1854,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -2575,7 +2575,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 17 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2755,8 +2755,143 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ali siddiq",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "umaine",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniel radcliffe",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elina svitolina",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "401k",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "house of lords",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "microsoft dropping legacy bios 2027",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil price today",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie korsmo",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunetra sarker",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neil lennon",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 250",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chinese gamers hire african players",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st helens playmaker 2028 nrl",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 state pension increase error",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
