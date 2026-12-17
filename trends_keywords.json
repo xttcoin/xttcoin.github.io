@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T12:01:04.021067+00:00",
-  "total": 1828,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-17T12:31:09.043997+00:00",
+  "total": 1839,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -2575,7 +2575,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2584,7 +2584,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2611,7 +2611,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2620,7 +2620,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2629,7 +2629,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Thu, 17 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2638,7 +2638,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2658,6 +2658,105 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "asa tribe",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delivery protection act",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mu stock price",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "moderna stock",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sudan",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stray kids skz-replay 2026 pt.2",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "teacher",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard glossip",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mrna stock",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthropic cofounder 2027 predictions",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gbpusd",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
