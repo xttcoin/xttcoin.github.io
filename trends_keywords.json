@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T20:01:05.414337+00:00",
-  "total": 2002,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-17T20:31:05.162141+00:00",
+  "total": 2017,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -4195,7 +4195,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4204,7 +4204,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4332,6 +4332,150 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wayne mardle",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ajax",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthropic conjectures",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan harry skip king charles",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fort lauderdale airport",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fraudulent security clearances scheme charges",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan porter",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brooks darts",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efc",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emily maitlis",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael durrell",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the traitors trailer",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david luiz",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "real ávila – real madryt",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is coronation street on tonight",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "racoon",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8958,15 +9102,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wayne mardle",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
