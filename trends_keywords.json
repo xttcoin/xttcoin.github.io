@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T00:01:03.766428+00:00",
-  "total": 1593,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-17T00:31:05.643957+00:00",
+  "total": 1605,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -28,7 +28,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -55,7 +55,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -183,6 +183,114 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks vs pelicans",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "5000+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heat vs grizzlies",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings vs thunder",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz vs bulls",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "payton pritchard",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alabama vs south florida",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba league pass",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "creighton vs uconn",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canisius vs syracuse",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is paul george playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lotto results national lottery results",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris hemsworth",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
