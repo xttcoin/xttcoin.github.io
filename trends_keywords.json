@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T03:01:07.106787+00:00",
-  "total": 1659,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-17T03:31:05.717238+00:00",
+  "total": 1667,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -831,6 +831,96 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron gordon",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luka doncic",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "10000+",
+      "published": "Wed, 16 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scottie barnes",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rui hachimura",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "derrick jones jr",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks score",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rita moreno",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abeto",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers game today",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "20000+",
+      "published": "Wed, 16 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1960,15 +2050,6 @@
     },
     {
       "keyword": "kendall jenner",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "aaron gordon",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
@@ -7230,15 +7311,6 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "luka doncic",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
