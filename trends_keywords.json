@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T20:31:05.162141+00:00",
-  "total": 2017,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-17T21:01:10.530829+00:00",
+  "total": 2033,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -4357,7 +4357,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4366,7 +4366,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4476,6 +4476,150 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "micron earnings",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matthew wirgler pastor",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark zuckerberg",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest wheel of fortune",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doomsday run time",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica vs tondela",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark zuckerberg",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "good ship murders",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matt hancock",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "braga vs egnatia",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chor nikal ke bhaga 2",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unaccustomed earth",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul whitehouse",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lincoln red imps",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison armstrong",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack grealish",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
