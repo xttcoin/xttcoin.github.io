@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T17:31:04.876511+00:00",
-  "total": 1947,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-17T18:01:03.923670+00:00",
+  "total": 1954,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -3709,7 +3709,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3792,6 +3792,87 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirstie allsopp",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wsl",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new braunfels high school",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hsbc ai",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drug",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pafos fc",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd january transfer plans",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil spencer",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk fuel duty rise 2027",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12372,15 +12453,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kirstie allsopp",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "charlie mulgrew",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -12449,15 +12521,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 10:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wsl",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
