@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T06:31:27.284159+00:00",
-  "total": 1721,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-17T07:01:05.379111+00:00",
+  "total": 1727,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1018,7 +1018,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1216,7 +1216,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1405,7 +1405,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1459,7 +1459,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1522,7 +1522,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1533,6 +1533,78 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xqc",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "covid test",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uhaul",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex launch",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "met office weather",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the hunger games",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sky news uk",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3012,29 +3084,11 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "xqc",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "matheesha pathirana",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "covid test",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
