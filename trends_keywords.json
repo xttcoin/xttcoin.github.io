@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T08:01:02.676708+00:00",
-  "total": 1748,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-17T08:15:34.626590+00:00",
+  "total": 1753,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1747,7 +1747,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1812,6 +1812,87 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "荣梓杉",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dan lawrence",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "volodymyr zelenskyy",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "talksport",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robin williams",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "salim patel",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "affinity water baldock burst pipe",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron gordon",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new harry potter series",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3093,15 +3174,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "荣梓杉",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 21:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "air traffic controller",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -4191,15 +4263,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dan lawrence",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cbbc",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -5114,15 +5177,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 07:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "volodymyr zelenskyy",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
       "published": "Wed, 16 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -15203,15 +15257,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 12:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "talksport",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
