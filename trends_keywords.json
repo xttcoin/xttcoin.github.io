@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T14:31:04.671333+00:00",
-  "total": 1889,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-17T15:01:05.628766+00:00",
+  "total": 1895,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -3169,7 +3169,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 06:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3205,7 +3205,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3252,6 +3252,60 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-riyadh vs al-ittihad",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "troy aikman joe buck feud",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hauss hejny",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rangers news",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "howard lutnick",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stray kids skz-replay 2026 pt.2",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
