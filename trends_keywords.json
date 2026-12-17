@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T04:01:04.178375+00:00",
-  "total": 1677,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-17T04:31:05.149539+00:00",
+  "total": 1684,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -523,7 +523,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -721,7 +721,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -730,7 +730,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "1000+",
+      "traffic": "100+",
       "published": "Wed, 16 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1023,6 +1023,105 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "deadpool and wolverine",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dwayne johnson",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quentin grimes",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rock",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oregon basketball",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "survivor 52 cast",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "san jose sharks",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how many points does luka have tonight",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks standings",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon benet netflix",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grizzlies vs heat",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "meghan, duchess of sussex",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -1235,15 +1334,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "deadpool and wolverine",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -7665,25 +7755,7 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dwayne johnson",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jake laravia",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "quentin grimes",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
@@ -8985,15 +9057,6 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the rock",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
