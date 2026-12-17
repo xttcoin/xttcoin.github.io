@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T10:01:04.913815+00:00",
-  "total": 1788,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-17T10:31:09.391887+00:00",
+  "total": 1798,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1981,7 +1981,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "published": "Thu, 17 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2224,7 +2224,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 01:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2253,6 +2253,96 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joel embiid mavericks 76ers trade",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ny islanders",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joanna garland",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m6",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "schlotterbeck",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ukraine",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc breakfast",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bank of england",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess kate royal christmas lunch",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "england south africa",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 01:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
