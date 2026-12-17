@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T22:01:25.380697+00:00",
-  "total": 2065,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-17T22:31:07.955302+00:00",
+  "total": 2079,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -4816,7 +4816,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4888,7 +4888,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4944,6 +4944,132 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chargers schedule",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st. louis cardinals",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arkansas supreme court",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carabao cup draw",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is jaylen brown playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kasie hunt",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sndk stock",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil jagielka",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts live scores",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "futsal",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nordsjaelland",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hnk hajduk split",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trabzonspor",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rebecca ferguson",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
