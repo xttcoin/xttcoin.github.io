@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T04:31:05.149539+00:00",
-  "total": 1684,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-17T05:01:06.210106+00:00",
+  "total": 1690,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1018,7 +1018,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1119,6 +1119,96 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sj sharks",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jake laravia",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 2",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ndaa",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonbenet",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan kuminga",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs timberwolves box score",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nicolas roy",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avs",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "이서진",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7746,24 +7836,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sj sharks",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jake laravia",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "true detective",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -7806,15 +7878,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dune 2",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11302,15 +11365,6 @@
     },
     {
       "keyword": "lions re-sign cedrick wilson jr",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ndaa",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
