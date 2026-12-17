@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T06:01:05.810485+00:00",
-  "total": 1712,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-17T06:31:27.284159+00:00",
+  "total": 1721,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -829,7 +829,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 18:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1216,7 +1216,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1414,7 +1414,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1425,6 +1425,114 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "portos",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "insurance",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump g20 summit",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sara duterte impeachment update",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mitch marner",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonah hill",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sentry",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew garfield",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "500+",
+      "published": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ny islanders vs colorado avalanche",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump truth social",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "200+",
+      "published": "Wed, 16 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc cricket",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mason greenwood",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "traffic": "100+",
+      "published": "Wed, 16 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2697,15 +2805,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "portos",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tracy morgan",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -2856,15 +2955,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "insurance",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3890,15 +3980,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "donald trump g20 summit",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
