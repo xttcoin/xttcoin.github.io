@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T08:31:03.304135+00:00",
-  "total": 2280,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-18T09:01:11.395498+00:00",
+  "total": 2288,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1738,7 +1738,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1756,7 +1756,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1956,6 +1956,96 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "talksport 2",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas songs",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin hart",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kerch bridge",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iplayer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason arday",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "azerbaijan",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc iplayer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie stayt",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "naga munchetty",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3768,15 +3858,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "talksport 2",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "emilio gay",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -3918,15 +3999,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christmas songs",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
