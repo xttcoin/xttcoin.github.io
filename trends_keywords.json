@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T13:01:22.310000+00:00",
-  "total": 2374,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-18T13:31:09.330495+00:00",
+  "total": 2388,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -2881,7 +2881,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2899,7 +2899,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "5000+",
       "published": "Fri, 18 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2919,6 +2919,150 @@
       "last_seen": "2026-12-18",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas music",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "disney+",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cilia flores",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeremiah smith reacts teammate exit",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wisconsin measles amish outbreak",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gukesh chess player",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryson dechambeau",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rory mcilroy",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox game pass",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "impuesto",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ranulph fiennes",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "henry coates",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "enzo maresca",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ross byrne",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter storm warning",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brendan dolan",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5622,15 +5766,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "christmas music",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "fortnite winterfest 2026",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -5735,15 +5870,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "disney+",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
