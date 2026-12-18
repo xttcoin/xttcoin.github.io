@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T20:31:16.719509+00:00",
-  "total": 2553,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-18T21:01:09.957093+00:00",
+  "total": 2562,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -4474,7 +4474,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Fri, 18 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4483,7 +4483,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "2000+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4591,7 +4591,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4609,7 +4609,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4618,7 +4618,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4636,7 +4636,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4692,6 +4692,105 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chor nikal ke bhaga 2",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma paton",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "palworld fortnite",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jay hill",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan lilibet coordinated christmas look",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eric weinberg",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick cannon baby mamas",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dar e nijaat episode 39",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan lilibet coordinated christmas look",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newcastle red bulls",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connor masterchef",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8970,15 +9069,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "chor nikal ke bhaga 2",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "unaccustomed earth",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -9029,15 +9119,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
       "traffic": "20000+",
-      "published": "Thu, 17 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emma paton",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
