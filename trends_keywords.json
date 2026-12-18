@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T05:01:15.677047+00:00",
-  "total": 2228,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-18T05:31:08.509339+00:00",
+  "total": 2235,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -739,7 +739,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1144,7 +1144,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1254,6 +1254,105 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanessa kirby",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simu liu",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "viola davis",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather birmingham",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "loki",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "next marvel movie after doomsday",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "green card social media requirement",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rich eisen",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anya taylor-joy",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anderson cooper",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "indio falconer downey",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2436,15 +2535,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "vanessa kirby",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "walker kessler",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -2811,15 +2901,6 @@
       "last_seen": "2026-12-17",
       "traffic": "2000+",
       "published": "Wed, 16 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "simu liu",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6981,15 +7062,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "viola davis",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 17:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "auburn basketball",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -8404,15 +8476,6 @@
     },
     {
       "keyword": "heart fm",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather birmingham",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
