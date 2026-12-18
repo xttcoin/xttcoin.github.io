@@ -1,58 +1,49 @@
-"total": len(processed),
-        "processed_seeds": processed,
-    }
-    tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(p)
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Google Autocomplete 长尾关键词采集器。pip install requests"""
+
+import argparse
+import csv
+import json
+import random
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+API = "https://suggestqueries.google.com/complete/search"
 
 
-def suggest(session, query, hl, gl, timeout):
-    r = session.get(
-        API,
-        params={"client": "firefox", "q": query, "hl": hl, "gl": gl},
-        headers={"User-Agent": "Mozilla/5.0"},
-        timeout=timeout,
-    )
-    r.raise_for_status()
-    data = r.json()
-    if isinstance(data, list) and len(data) > 1 and isinstance(data[1], list):
-        return [x.strip() for x in data[1] if isinstance(x, str) and x.strip()]
-    return []
+def norm(s):
+    return re.sub(r"\s+", " ", str(s)).strip().casefold()
 
 
-def save(path, records, gl, hl):
-    payload = {
-        "source": "Google Autocomplete",
-        "country": gl,
-        "language": hl,
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "total": len(records),
-        "keywords": records,
-    }
+def read_seeds(path):
     p = Path(path)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(p)
+    if not p.exists():
+        raise FileNotFoundError(f"找不到 {path}。请创建文件，每行写一个种子关键词。")
+    result, seen = [], set()
+    for line in p.read_text(encoding="utf-8-sig").splitlines():
+        s = line.strip()
+        if s and not s.startswith("#") and norm(s) not in seen:
+            result.append(s)
+            seen.add(norm(s))
+    return result
 
-TRENDS_URL = (
-    "https://raw.githubusercontent.com/xttcoin/"
-    "xttcoin.github.io/refs/heads/master/trends_keywords1.json"
-)
 
-
-def read_seeds_from_url(url):
-    response = requests.get(
-        url,
-        timeout=30,
-        headers={"User-Agent": "Mozilla/5.0"}
-    )
-    response.raise_for_status()
-
-    data = response.json()
-
-    # 兼容 {"keywords": [...]} 和直接的数组格式
-    rows = data.get("keywords", []) if isinstance(data, dict) else data
-
-    seeds = []
-    seen = set()
+def load_old(path):
+    p = Path(path)
+    if not p.exists():
+        return {}
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        rows = data.get("keywords", []) if isinstance(data, dict) else data
+    except (OSError, ValueError):
+        print(f"警告：旧文件 {path} 无法读取，将创建新文件。")
+        return {}
+    old = {}
+    if isinstance(rows, list):
+        for row in rows:
+            if isinstance(row, str):
