@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T15:01:31.406775+00:00",
-  "total": 2417,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-18T15:31:10.363367+00:00",
+  "total": 2429,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3205,7 +3205,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3214,7 +3214,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3268,7 +3268,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3277,7 +3277,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3351,6 +3351,123 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney sweeney",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uconn vs fl atlantic",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bb stock",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "basketball games",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pltr",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "egot",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "30th celebration etb deal",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple settlement",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adrian sutil",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tribe cricketer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ruth langsford",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunesday",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "f-35b",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10848,15 +10965,6 @@
       "last_seen": "2026-12-16",
       "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sydney sweeney",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
