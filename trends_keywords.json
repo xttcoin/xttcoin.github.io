@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T19:31:09.603692+00:00",
-  "total": 2528,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-18T20:01:27.195427+00:00",
+  "total": 2538,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -4177,7 +4177,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published": "Fri, 18 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4186,7 +4186,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "50000+",
+      "traffic": "100000+",
       "published": "Fri, 18 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4303,7 +4303,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4312,7 +4312,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4348,7 +4348,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4431,6 +4431,123 @@
       "last_seen": "2026-12-18",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delta goodrem",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark karmalita",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "masterchef the professionals",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fau basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfb playoffs",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon scheyer",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "queen's park vs raith rovers",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warwick davis",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ray gunn cast",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lecce - inter",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 1",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fylde vs southend utd",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lauren laverne",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11382,15 +11499,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "delta goodrem",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "noel edmonds",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -13380,15 +13488,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "mark karmalita",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 10:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "efl cup games",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -14286,15 +14385,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "masterchef the professionals",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
