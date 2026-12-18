@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T23:01:10.055954+00:00",
-  "total": 2618,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-18T23:31:06.493720+00:00",
+  "total": 2633,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -5343,6 +5343,150 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "matt damon",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors vs raptors",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thunder vs hornets",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "red wings vs flyers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "predators vs rangers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kraken vs penguins",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "high point basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks vs wizards",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "10000+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football today",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "20000+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mizzou basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florida basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jodie comer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sarah connor",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rock",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jumanji 3",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon benet",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "pluribus",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -10254,15 +10398,6 @@
       "last_seen": "2026-12-17",
       "traffic": "10000+",
       "published": "Thu, 17 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "matt damon",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
