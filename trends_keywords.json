@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T19:01:18.683168+00:00",
-  "total": 2513,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-18T19:31:09.603692+00:00",
+  "total": 2528,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -46,8 +46,8 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4177,7 +4177,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "10000+",
       "published": "Fri, 18 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4186,7 +4186,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "20000+",
+      "traffic": "50000+",
       "published": "Fri, 18 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4195,7 +4195,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4296,6 +4296,141 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lecce vs inter",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lecce - inter",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "astartes 2",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blackhawks",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trey hendrickson",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bear alexander",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west brom vs sheffield united",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cam crabtree",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "astartes 2",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julianne moore",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lecce vs inter",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greg davies",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ulster vs ospreys",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nocturne episodes",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "susie fowler watt",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
