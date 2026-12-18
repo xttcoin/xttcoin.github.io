@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T06:31:09.621778+00:00",
-  "total": 2245,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-18T07:01:31.164513+00:00",
+  "total": 2249,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1243,7 +1243,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1360,7 +1360,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1396,7 +1396,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1405,7 +1405,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1423,7 +1423,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1479,6 +1479,69 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "20000+",
+      "published": "Thu, 17 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kathryn newton",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trisha paytas",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "perijove covid",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rio ferdinand",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artex ai",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8106,15 +8169,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "clima",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "gta 6 dlc",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -8220,15 +8274,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "50000+",
-      "published": "Tue, 15 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9920,15 +9965,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "5000+",
-      "published": "Wed, 16 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kathryn newton",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
