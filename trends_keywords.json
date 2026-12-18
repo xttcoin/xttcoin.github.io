@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T02:31:10.212559+00:00",
-  "total": 2183,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-18T03:01:06.053868+00:00",
+  "total": 2192,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 17 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -744,6 +744,105 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "chris hemsworth",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kaitlan collins",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mike shanahan",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amy poehler",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elizabeth holmes vacate conviction request",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paige bueckers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "osa odighizuwa",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oronde gadsden ii",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deforest buckner",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sixers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "10000+",
+      "published": "Thu, 17 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kyle juszczyk",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "pluribus",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -1010,15 +1109,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "chris hemsworth",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
       "published": "Wed, 16 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -6789,15 +6879,6 @@
       "last_seen": "2026-12-16",
       "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kaitlan collins",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
