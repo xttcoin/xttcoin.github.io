@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T10:01:09.795779+00:00",
-  "total": 2303,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-18T10:31:13.557379+00:00",
+  "total": 2317,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -2152,7 +2152,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2208,6 +2208,132 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "england vs south africa",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "333",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunkin tote bag",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniela amodei",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uconn vs florida atlantic prediction",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "television licence",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad pitt",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool echo",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bury times",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tulsa king episode 10",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "burton albion f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "woman prosecuted unpaid tv licence",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "desert island discs today",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anton du beke",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 01:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
