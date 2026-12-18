@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-12-18T07:31:07.883587+00:00",
+  "total": 2260,
+  "new_count": 11,
+  "update_count": 9,
+  "failed_countries": [],
+  "keywords": [
+    {
+      "keyword": "sentry",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter wright",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john simpson",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "endrick",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    }
+  ]
+}
