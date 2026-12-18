@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T17:31:09.897253+00:00",
-  "total": 2481,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-18T18:01:12.851758+00:00",
+  "total": 2491,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -3862,7 +3862,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3889,7 +3889,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3898,7 +3898,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3972,6 +3972,114 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirstie allsopp",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick cushing",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince william",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pat murphy",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "security clearance scheme",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "50000+",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ann summers",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hanks",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 100 index",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john eustace derby county takeover",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "student finance",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "morze",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "north korea",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7500,15 +7608,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 08:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kirstie allsopp",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12639,15 +12738,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 09:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nick cushing",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
