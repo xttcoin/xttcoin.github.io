@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T17:01:11.940661+00:00",
-  "total": 2468,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-18T17:31:09.897253+00:00",
+  "total": 2481,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -3700,7 +3700,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3790,7 +3790,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3817,7 +3817,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3837,6 +3837,141 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester united transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playstation plus",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blackhawks vs senators",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sinkhole brooklyn",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uic basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cártel de jalisco nueva generación",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frosinone - lazio",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ming tsai",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frosinone vs lazio",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scarlett johansson netflix sci-fi movie",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gemini helium",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nice vs toulouse",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "capital",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frosinone vs lazio",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tana ramsay",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10572,15 +10707,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "manchester united transfer news",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ind vs sl",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -15910,15 +16036,6 @@
     },
     {
       "keyword": "2 hour delay",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 03:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "playstation plus",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
