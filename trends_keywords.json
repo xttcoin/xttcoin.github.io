@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T13:31:09.330495+00:00",
-  "total": 2388,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-18T14:01:06.305042+00:00",
+  "total": 2400,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2926,7 +2926,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2953,7 +2953,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3063,6 +3063,132 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world chess",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crime",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "netflix",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hbomax",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stranger things",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam altman",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sky",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cornwall live",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louise millington",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is will best hosting itv's this morning",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessica biel",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vera",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colchester united f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke smith",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5853,15 +5979,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "world chess",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11207,15 +11324,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "10000+",
-      "published": "Wed, 16 Dec 2026 07:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "crime",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
