@@ -45,7 +45,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add google_suggestions.json google_suggestions.csv
+          git add google_suggestions.json
+          git add google_suggestions.csv
+          git add google_suggestions_processed_seeds.json
 
           git diff --cached --quiet || \
             git commit -m "Update Google long-tail keywords"
