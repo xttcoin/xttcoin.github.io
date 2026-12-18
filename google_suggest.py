@@ -89,7 +89,7 @@ def save(path, records, gl, hl):
 
 TRENDS_URL = (
     "https://raw.githubusercontent.com/xttcoin/"
-    "xttcoin.github.io/refs/heads/master/trends_keywords.json"
+    "xttcoin.github.io/refs/heads/master/trends_keywords1.json"
 )
 
 
