@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-17T23:31:08.667621+00:00",
-  "total": 2113,
-  "new_count": 19,
-  "update_count": 1,
+  "updated_at": "2026-12-18T00:01:14.488330+00:00",
+  "total": 2128,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "sentry",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter wright",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john simpson",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "endrick",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fallon sherrock",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maple leafs vs devils",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Thu, 17 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "veterans act",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavericks - 76ers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Thu, 17 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fda new weight loss medication",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doomsday cast",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philip rivers 2.3 million house",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heather brown morning news departure",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doomsday trailer",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers movies in order",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unaccustomed earth netflix",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard glossip",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leonardo dicaprio",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanessa kirby",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simu liu",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bill gates",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "pluribus",
       "country": "US",
@@ -66,15 +246,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Wed, 16 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sentry",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 14:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5318,33 +5489,6 @@
     {
       "keyword": "when is secret wars coming out",
       "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "peter wright",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "john simpson",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "endrick",
-      "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "200+",
@@ -13791,15 +13935,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fallon sherrock",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
