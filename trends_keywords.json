@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T11:01:09.363470+00:00",
-  "total": 2330,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-18T11:31:10.402898+00:00",
+  "total": 2338,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2260,7 +2260,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "2000+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2269,7 +2269,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2278,7 +2278,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2422,7 +2422,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2451,6 +2451,105 @@
       "last_seen": "2026-12-18",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather miami",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "school closings ky",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "covid symptoms",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cory booker",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google play store",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strands hint",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "willie geist",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pick 3",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ms now",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mining",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk tv licence fee prosecution",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4659,15 +4758,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "weather miami",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "thursday night football this week",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -4701,15 +4791,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "school closings ky",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18191,15 +18272,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "100+",
-      "published": "Mon, 14 Dec 2026 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "covid symptoms",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 01:30:00 -0800",
       "source": "Google Trends RSS"
     },
