@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T21:01:09.957093+00:00",
-  "total": 2562,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-18T21:31:09.076347+00:00",
+  "total": 2572,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -4564,7 +4564,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4717,7 +4717,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4744,7 +4744,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4791,6 +4791,123 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael van gerwen",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tiempo mañana",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the beast the chase",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniela amodei net worth",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "johnny depp new netflix project",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trae'shawn brown",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lanisha cole",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brittany mahomes faux bob",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sylvester stallone",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bre tiesi",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connor wilson masterchef",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "udta teer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tulsa king season 5",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16116,15 +16233,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "michael van gerwen",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "uk ev sales target reduction",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -18880,15 +18988,6 @@
     },
     {
       "keyword": "oscars shortlists",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tiempo mañana",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
@@ -21710,15 +21809,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the beast the chase",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
