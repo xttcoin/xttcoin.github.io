@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T05:31:08.509339+00:00",
-  "total": 2235,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-18T06:01:09.070813+00:00",
+  "total": 2238,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -1243,7 +1243,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1315,7 +1315,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1353,6 +1353,51 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hiddleston",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kendall jenner",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dexter resurrection season 2 episode 8",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "byu vs indiana",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "200+",
+      "published": "Thu, 17 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roblox replay",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "traffic": "100+",
+      "published": "Thu, 17 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7575,15 +7620,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "tom hiddleston",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jayson kent",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -7679,15 +7715,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kendall jenner",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
