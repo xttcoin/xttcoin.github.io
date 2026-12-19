@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T01:01:26.176577+00:00",
-  "total": 2672,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-19T01:31:05.676247+00:00",
+  "total": 2682,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -444,6 +444,123 @@
       "last_seen": "2026-12-19",
       "traffic": "10000+",
       "published": "Fri, 18 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steven spielberg",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "top 5 news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skyy clark",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "turbo richard",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hurricanes vs avalanche",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "north crowley football",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nz vs aus",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "magic",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ajay mitchell",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greg mcelroy",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uber",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics vs jazz",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hornets vs thunder",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1303,15 +1420,6 @@
     },
     {
       "keyword": "nicole scherzinger",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "steven spielberg",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
@@ -6276,15 +6384,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Wed, 16 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "top 5 news",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19447,15 +19546,6 @@
     },
     {
       "keyword": "christopher laneve",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "skyy clark",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
