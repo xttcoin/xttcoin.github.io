@@ -49,7 +49,9 @@ jobs:
           git add google_suggestions.csv
           git add google_suggestions_processed_seeds.json
 
-          git diff --cached --quiet || \
-            git commit -m "Update Google long-tail keywords"
+          git diff --cached --quiet || git commit -m "Update Google suggestions"
+
+          git fetch origin master
+          git rebase origin/master
 
           git push
