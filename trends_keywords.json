@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T07:31:14.761167+00:00",
-  "total": 2777,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-19T07:38:54.499367+00:00",
+  "total": 2780,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -1749,6 +1749,33 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessica alba",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryce harper",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "product recall",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
