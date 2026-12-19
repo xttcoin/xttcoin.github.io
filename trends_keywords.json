@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T00:31:08.058022+00:00",
-  "total": 2663,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-19T01:01:26.176577+00:00",
+  "total": 2672,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -354,6 +354,96 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba league pass",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steve young",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie becker",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aday mara",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charles iii",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "made in america david muir tonight",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richmond basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "indiana football schedule",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lidom",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfp",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Fri, 18 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6019,15 +6109,6 @@
     },
     {
       "keyword": "alabama vs south florida",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nba league pass",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
