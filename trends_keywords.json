@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T08:31:29.426834+00:00",
-  "total": 2801,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-19T09:01:06.909367+00:00",
+  "total": 2811,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -2010,6 +2010,123 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry brook",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "icc",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scarlett johansson",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "invincible",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dalai lama",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "burna boy",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wwe smackdown results",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "yvette cooper",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the other bennet sister star",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfb",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sl vs ind",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Sat, 19 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8655,15 +8772,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "spacex",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "uhaul",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -10002,15 +10110,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harry brook",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14421,15 +14520,6 @@
       "last_seen": "2026-12-16",
       "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "icc",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
