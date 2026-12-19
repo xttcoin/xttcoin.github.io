@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T18:01:20.050319+00:00",
-  "total": 3102,
-  "new_count": 18,
-  "update_count": 2,
+  "updated_at": "2026-12-19T18:31:07.871242+00:00",
+  "total": 3114,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -4780,7 +4780,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-19",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4798,7 +4798,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4807,7 +4807,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4953,6 +4953,159 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark chapman",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "milos kerkez",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian pulisic",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spurs game",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy robertson",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mr irrelevant",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cody gakpo",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south carolina vs maryland",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "montana tech football",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "virgil van dijk",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ferris state football game today",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florian wirtz",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris kavanagh",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william kate family trip 2027",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alan carr",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ksw",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galatasaray",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9709,15 +9862,6 @@
     },
     {
       "keyword": "boat",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 13:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mark chapman",
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
@@ -22416,15 +22560,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "milos kerkez",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 06:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "rangers v hearts team news",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -23781,15 +23916,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christian pulisic",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27366,15 +27492,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "spurs game",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "semi ajayi",
       "country": "GB",
       "first_seen": "2026-12-14",
@@ -27390,15 +27507,6 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "andy robertson",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
