@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T03:31:10.247605+00:00",
-  "total": 2716,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-19T04:01:19.149539+00:00",
+  "total": 2725,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -568,7 +568,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-19",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -685,7 +685,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 17:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -793,7 +793,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1002,6 +1002,105 @@
       "last_seen": "2026-12-19",
       "traffic": "500+",
       "published": "Fri, 18 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "austin reaves",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "timberwolves",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin durant",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "smackdown results",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boston blue",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ladera ranch cancer cluster",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wild hockey",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iona basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elizabeth olsen",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eternals",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heat vs clippers",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7257,15 +7356,6 @@
       "last_seen": "2026-12-17",
       "traffic": "20000+",
       "published": "Wed, 16 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "austin reaves",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17364,15 +17454,6 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "timberwolves",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "10000+",
-      "published": "Mon, 14 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
