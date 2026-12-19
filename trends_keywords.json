@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T18:31:07.871242+00:00",
-  "total": 3114,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-19T19:01:11.485400+00:00",
+  "total": 3130,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -5023,7 +5023,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5077,7 +5077,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5106,6 +5106,159 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nico de boinville",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "malik willis",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strait of hormuz",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kiyan anthony",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iowa coach",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amber alert florida",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "montana tech football game",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "myron gardner",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "smithson valley football score",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "signal iduna park",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "olly murs",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amanda holden",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark and kelly",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "best steam winter sale games",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carrier flight deck drone launch",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamie redknapp",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cacace vs ball",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8107,15 +8260,6 @@
     },
     {
       "keyword": "old firm",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nico de boinville",
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
