@@ -7,6 +7,7 @@ import csv
 import json
 import random
 import re
+import subprocess
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -125,9 +126,43 @@ def save(path, records, gl, hl):
     tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     tmp.replace(p)
 
+
+def save_csv(path, records):
+    p = Path(path)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with p.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=["keyword", "seed", "collected_at", "source"])
+        writer.writeheader()
+        writer.writerows({
+            "keyword": x.get("keyword", ""),
+            "seed": x.get("seed", ""),
+            "collected_at": x.get("collected_at", ""),
+            "source": x.get("source", "google_autocomplete"),
+        } for x in records)
+
+
+def git_checkpoint(files, branch="master"):
+    """将当前检查点提交并推送到 GitHub；要求 Actions checkout 已配置持久化凭据。"""
+    subprocess.run(["git", "add", "--", *files], check=True)
+    diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
+    if diff.returncode == 0:
+        print("Git 检查点：没有文件变化，无需提交。")
+        return
+    if diff.returncode != 1:
+        raise RuntimeError("检查暂存区变化失败。")
+
+    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+    subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+    subprocess.run(["git", "commit", "-m", "Update Google suggestions checkpoint"], check=True)
+    subprocess.run(["git", "fetch", "origin", branch], check=True)
+    subprocess.run(["git", "rebase", f"origin/{branch}"], check=True)
+    subprocess.run(["git", "push", "origin", f"HEAD:{branch}"], check=True)
+    print("Git 检查点：已成功推送到 GitHub。")
+
+
 TRENDS_URL = (
     "https://raw.githubusercontent.com/xttcoin/"
-    "xttcoin.github.io/refs/heads/master/trends_keywords1.json"
+    "xttcoin.github.io/refs/heads/master/trends_keywords.json"
 )
 
 
@@ -183,6 +218,8 @@ def main():
     ap.add_argument("--delay", type=float, default=1.0, help="请求间隔秒数")
     ap.add_argument("--timeout", type=int, default=20)
     ap.add_argument("--max-seeds", type=int, default=0, help="最多处理种子数，0=全部")
+    ap.add_argument("--commit-every", type=int, default=50, help="每完成多少个 seed 自动提交并 Push，默认 50；0 表示只在结束时提交")
+    ap.add_argument("--branch", default="master", help="GitHub 目标分支，默认 master")
     args = ap.parse_args()
 
     seeds = read_seeds_from_url(TRENDS_URL)
@@ -200,6 +237,8 @@ def main():
     session = requests.Session()
     added, failed, requests_count = 0, 0, 0
     stamp = datetime.now(timezone.utc).isoformat()
+    completed_since_push = 0
+    checkpoint_files = [args.output, args.csv, args.processed_seeds]
     modifiers = ["how", "what", "why", "when", "where", "which",
                  "best", "top", "review", "price", "vs", "near me"]
 
@@ -264,7 +303,14 @@ def main():
             state["completed"] = True
             state["seed"] = seed
             save_processed_seeds(args.processed_seeds, processed_seeds)
+            completed_since_push += 1
             print(f"  seed 已保存为完成状态：{seed}")
+            if args.commit_every > 0 and completed_since_push >= args.commit_every:
+                current_rows = sorted(existing.values(), key=lambda x: norm(x.get("keyword", "")))
+                save(args.output, current_rows, args.gl, args.hl)
+                save_csv(args.csv, current_rows)
+                git_checkpoint(checkpoint_files, args.branch)
+                completed_since_push = 0
         else:
             state["completed"] = False
             save_processed_seeds(args.processed_seeds, processed_seeds)
@@ -272,15 +318,9 @@ def main():
 
     rows = sorted(existing.values(), key=lambda x: norm(x.get("keyword", "")))
     save(args.output, rows, args.gl, args.hl)
-    with open(args.csv, "w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=["keyword", "seed", "collected_at", "source"])
-        writer.writeheader()
-        writer.writerows({
-            "keyword": x.get("keyword", ""),
-            "seed": x.get("seed", ""),
-            "collected_at": x.get("collected_at", ""),
-            "source": x.get("source", "google_autocomplete"),
-        } for x in rows)
+    save_csv(args.csv, rows)
+    # 正常结束时，把不足一个 50-seed 批次的剩余进度也推送。
+    git_checkpoint(checkpoint_files, args.branch)
 
     print("\n完成！")
     print(f"本次新增：{added}；累计去重：{len(rows)}；请求：{requests_count}；失败：{failed}")
