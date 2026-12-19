@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T04:01:19.149539+00:00",
-  "total": 2725,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-19T04:31:09.051096+00:00",
+  "total": 2733,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1104,6 +1104,96 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "michelle pfeiffer",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "guardians of the galaxy",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba standings",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la clippers vs miami heat",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peach bowl",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sacramento kings vs new orleans pelicans",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter storm",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rainmaker season 3",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kurt russell",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brand new day",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Fri, 18 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "peter wright",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -1977,15 +2067,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "michelle pfeiffer",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ai mode",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -2802,15 +2883,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "guardians of the galaxy",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
