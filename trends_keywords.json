@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T00:01:08.826139+00:00",
-  "total": 2647,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-19T00:31:08.058022+00:00",
+  "total": 2663,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -183,6 +183,177 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason momoa",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "euro lottery results",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 3",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "georgia state vs pittsburgh",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bulls vs spurs",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockets vs grizzlies",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clippers vs heat",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "suns vs bucks",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ducks vs wild",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings vs pelicans",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bill zonnon",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football bowl games",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pat mcafee",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chi mcbride",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wizards vs knicks",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "violent night 2",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isobella perrie sullivan",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coronation street",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "madison brooks",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7481,15 +7652,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 00:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jason momoa",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -20031,15 +20193,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "euro lottery results",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tv license",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -20145,15 +20298,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dune 3",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
