@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T16:01:10.907823+00:00",
-  "total": 3029,
-  "new_count": 18,
-  "update_count": 2,
+  "updated_at": "2026-12-19T16:31:12.080673+00:00",
+  "total": 3045,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -4204,7 +4204,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4213,7 +4213,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4278,6 +4278,150 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonee robinson",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruins vs devils",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "candace parker",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aja wilson",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george macintyre",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "erling haaland",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tennessee football schedule",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knoxville tn weather",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull city",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc sport ni",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al qadsiah vs al-ahli",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antónio silva",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greenock morton vs arbroath",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonee robinson",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "partick thistle",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india cricket",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
