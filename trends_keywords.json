@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T10:31:09.924434+00:00",
-  "total": 2846,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-19T11:01:08.008133+00:00",
+  "total": 2859,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2269,7 +2269,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 01:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2386,7 +2386,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-19",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2496,6 +2496,150 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rangers f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eileen gu",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thames valley police",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "venezuelan oil shipments to china",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake now",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "50000+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake los angeles",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake simi valley",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake now near los angeles, ca",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lax airport ground stop",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pavan rathnayake",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tell me the latest news about princess eugenie moving to dubai with her family.",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "restaurant",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk festive cinema releases critiqued",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the inbetweeners 3",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what happened to danny john-jules and how is his condition following his car accident",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5015,15 +5159,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rangers f.c.",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "20000+",
       "published": "Fri, 18 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -13776,15 +13911,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "eileen gu",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "amber alert",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -18803,15 +18929,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "thames valley police",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
       "published": "Mon, 14 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
