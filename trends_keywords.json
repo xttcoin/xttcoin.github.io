@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T21:01:29.069873+00:00",
-  "total": 3203,
-  "new_count": 19,
-  "update_count": 1,
+  "updated_at": "2026-12-19T21:31:09.833646+00:00",
+  "total": 3219,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -5946,6 +5946,186 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "cher",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julia roberts",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "helen skelton",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "line of duty",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack nicklaus",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cam coleman",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stephenville football",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryan battle",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wisconsin vs auburn",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harding football",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will muschamp",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeremiyah love",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south florida basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "at&t stadium",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles vs seahawks",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "susan storm",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "french cup",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hugh grant",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lottery result today",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jimmy van schie",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "peter wright",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -8952,15 +9132,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "cher",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "naza",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -11523,15 +11694,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Wed, 16 Dec 2026 16:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "julia roberts",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -15393,15 +15555,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 12:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "helen skelton",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22782,15 +22935,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "line of duty",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
