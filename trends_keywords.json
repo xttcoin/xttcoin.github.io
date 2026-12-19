@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T14:31:08.011660+00:00",
-  "total": 2975,
-  "new_count": 20,
-  "update_count": 0,
+  "updated_at": "2026-12-19T15:01:09.325736+00:00",
+  "total": 2992,
+  "new_count": 17,
+  "update_count": 3,
   "failed_countries": [],
   "keywords": [
     {
@@ -3601,7 +3601,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Sat, 19 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3774,6 +3774,177 @@
       "last_seen": "2026-12-19",
       "traffic": "500+",
       "published": "Sat, 19 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philadelphia weather",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "freida pinto",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "judge",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham vs qpr",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "valencia vs espanyol",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norwich city vs wolves",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mainz vs köln",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "valencia c. f. - rcd espanyol",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "student loan news",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swindon town vs tranmere",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "motherwell vs dundee",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc wimbledon vs oxford utd",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m61",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leyton orient vs notts county",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rochdale vs bristol rovers",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stockport vs mk dons",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "port vale vs rotherham",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stormers vs lions",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "airline",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20400,15 +20571,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "philadelphia weather",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 02:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wane 15",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -24658,15 +24820,6 @@
     },
     {
       "keyword": "becky lynch",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "freida pinto",
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
