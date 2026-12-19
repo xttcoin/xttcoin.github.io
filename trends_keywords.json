@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T07:38:54.499367+00:00",
-  "total": 2780,
-  "new_count": 3,
-  "update_count": 17,
+  "updated_at": "2026-12-19T08:01:09.549032+00:00",
+  "total": 2788,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1540,7 +1540,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-19",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1657,7 +1657,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-19",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1720,7 +1720,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1776,6 +1776,87 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india national cricket team vs sri lanka national cricket team players",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jjk season 4 release date",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mardi gras 2027",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jenna ortega",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blake lively",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris hemsworth wife",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlotte dujardin",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian horner",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13503,15 +13584,6 @@
       "last_seen": "2026-12-16",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "india national cricket team vs sri lanka national cricket team players",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
