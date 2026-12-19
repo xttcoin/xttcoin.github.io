@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T05:01:06.995036+00:00",
-  "total": 2740,
+  "updated_at": "2026-12-19T05:31:09.248879+00:00",
+  "total": 2747,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -1284,6 +1284,78 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "simu liu",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who won?",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "내일 날씨",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marvel secret wars release date",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matt weiner",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kagurabachi",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the middle",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google ai",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "peter wright",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -2478,15 +2550,6 @@
       "last_seen": "2026-12-18",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "simu liu",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
