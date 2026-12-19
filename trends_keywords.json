@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T06:01:11.124910+00:00",
-  "total": 2753,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-19T06:31:05.645527+00:00",
+  "total": 2760,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -595,7 +595,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-19",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1425,6 +1425,105 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hiddleston",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris hemsworth",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "owen wilson",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ms marvel",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "battleworld marvel",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trevor bauer",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "smiths",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hayley atwell",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doomsday budget",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snoqualmie pass weather",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris smith",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2697,15 +2796,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "tom hiddleston",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kendall jenner",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -2927,15 +3017,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "chris hemsworth",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3170,15 +3251,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
       "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "owen wilson",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -8260,15 +8332,6 @@
     },
     {
       "keyword": "gifts for dad",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ms marvel",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
