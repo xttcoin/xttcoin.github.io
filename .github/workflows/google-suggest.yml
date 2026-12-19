@@ -22,6 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: master
+          persist-credentials: true
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -36,22 +37,9 @@ jobs:
           python google_suggest.py \
             --output google_suggestions.json \
             --csv google_suggestions.csv \
+            --processed-seeds google_suggestions_processed_seeds.json \
             --gl US \
             --hl en \
-            --delay 1
-
-      - name: Commit results
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add google_suggestions.json
-          git add google_suggestions.csv
-          git add google_suggestions_processed_seeds.json
-
-          git diff --cached --quiet || git commit -m "Update Google suggestions"
-
-          git fetch origin master
-          git rebase origin/master
-
-          git push
+            --delay 1 \
+            --commit-every 50 \
+            --branch master
