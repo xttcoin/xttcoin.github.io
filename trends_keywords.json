@@ -1,17 +1,188 @@
 {
-  "updated_at": "2026-12-18T23:31:06.493720+00:00",
-  "total": 2633,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-19T00:01:08.826139+00:00",
+  "total": 2647,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
       "keyword": "sentry",
       "country": "GB",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanessa kirby",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matt damon",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denis villeneuve",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "narnia",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is luka playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz vs celtics",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "5000+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cavaliers vs pistons",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "magic vs nets",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canadiens vs sabres",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfb games today",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "people",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors - raptors",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chip lindsey",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks - wizards",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew scott",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs warriors",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison ford",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "misfits boxing",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coach",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -156,15 +327,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "vanessa kirby",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5343,15 +5505,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "matt damon",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "warriors vs raptors",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -7239,15 +7392,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "denis villeneuve",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11184,15 +11328,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "narnia",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "perijove covid symptoms",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -14574,15 +14709,6 @@
       "last_seen": "2026-12-16",
       "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 11:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "is luka playing tonight",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
