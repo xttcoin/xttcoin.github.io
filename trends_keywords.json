@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T09:01:06.909367+00:00",
-  "total": 2811,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-19T09:31:14.285300+00:00",
+  "total": 2822,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -1900,7 +1900,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2127,6 +2127,123 @@
       "last_seen": "2026-12-19",
       "traffic": "10000+",
       "published": "Sat, 19 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kathryn newton",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dan lawrence",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rocket launch today",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sl vs ind",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Sat, 19 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russia nato",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "squishy fidget toy in a 2026 craze",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john higgins scottish open semi-finals",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "live cricket score",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "noah wyle",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "black sea",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham a.f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd transfer",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ship grounding",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3495,15 +3612,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kathryn newton",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8994,15 +9102,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dan lawrence",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
