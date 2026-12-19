@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T09:31:14.285300+00:00",
-  "total": 2822,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-19T10:01:07.635500+00:00",
+  "total": 2834,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2247,6 +2247,132 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "end game",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stranger things",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saturday night live timothee chalamet / charli xcx",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rattle",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy serkis",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "finance",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess eugenie",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan gauld",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "calvert lewin",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epstein files transparency act ii",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma stone",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supervolcano",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "banksy artwork newport shop wall",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ralf schumacher",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "peter wright",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -3549,15 +3675,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "end game",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5124,15 +5241,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "stranger things",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
