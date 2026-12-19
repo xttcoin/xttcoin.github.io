@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T03:01:08.945625+00:00",
-  "total": 2708,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-19T03:31:10.247605+00:00",
+  "total": 2716,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -912,6 +912,96 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen suggs",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lax ground stop",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new mexico vs uc irvine",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "200+",
+      "published": "Fri, 18 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spiderman brand new day",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "10000+",
+      "published": "Fri, 18 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iowa state basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oklahoma city thunder vs charlotte hornets",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "20000+",
+      "published": "Fri, 18 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matt entz",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "2000+",
+      "published": "Fri, 18 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who won the circle",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon ingram",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "traffic": "500+",
+      "published": "Fri, 18 Dec 2026 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6591,15 +6681,6 @@
       "last_seen": "2026-12-17",
       "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ryan seacrest",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 16:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16711,15 +16792,6 @@
     },
     {
       "keyword": "alex highsmith",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jalen suggs",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
