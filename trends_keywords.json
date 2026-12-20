@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T03:01:09.837723+00:00",
-  "total": 3369,
+  "updated_at": "2026-12-20T03:31:09.981744+00:00",
+  "total": 3379,
   "new_count": 10,
   "update_count": 10,
   "failed_countries": [],
@@ -568,7 +568,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -703,7 +703,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 17:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -712,7 +712,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -829,7 +829,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -939,6 +939,105 @@
       "last_seen": "2026-12-20",
       "traffic": "10000+",
       "published": "Sat, 19 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper flagg stats",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper flagg",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "macaulay culkin",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavs",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baylor basketball",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavs game",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "byu vs san diego st",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fred warner",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st john's basketball",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter tv series",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buffalo bills",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14780,15 +14879,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 03:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cooper flagg stats",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
       "published": "Thu, 17 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
