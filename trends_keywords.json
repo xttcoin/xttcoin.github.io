@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T05:01:09.812116+00:00",
-  "total": 3404,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-20T05:31:27.436479+00:00",
+  "total": 3413,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -829,7 +829,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1198,7 +1198,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1308,6 +1308,114 @@
       "last_seen": "2026-12-20",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "내일 날씨",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper flagg",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "san jose sharks",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "howard lutnick",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dinghy",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deadpool",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miami coach",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miami head coach",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dampier",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colman domingo",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ashley padilla",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "free spins no deposit",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2568,15 +2676,6 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "내일 날씨",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8673,15 +8772,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "cooper flagg",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "chris hemsworth",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -13961,15 +14051,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "2000+",
-      "published": "Wed, 16 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "san jose sharks",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
