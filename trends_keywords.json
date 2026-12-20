@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T15:31:09.196677+00:00",
-  "total": 3636,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-20T16:01:10.587378+00:00",
+  "total": 3654,
+  "new_count": 18,
+  "update_count": 2,
   "failed_countries": [],
   "keywords": [
     {
@@ -3900,6 +3900,186 @@
       "last_seen": "2026-12-20",
       "traffic": "100+",
       "published": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison armstrong",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bernie sanders",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon aiyuk",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paris fc vs sochaux",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iron man return secret wars",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bigg boss telugu season 10 winner",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beşiktaş vs rizespor",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "senator john kennedy",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paris fc",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal vs man utd",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-nassr vs al kholood",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brennan johnson",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paris fc",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uta arad - „u” cluj",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crystal palace f.c. standings",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "castanet vs marseille",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beşiktaş vs rizespor",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "go ahead eagles vs ajax",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "economy",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vince vaughn",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19356,15 +19536,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "harrison armstrong",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "mu stock",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -25405,15 +25576,6 @@
     },
     {
       "keyword": "josh hines-allen",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bernie sanders",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
