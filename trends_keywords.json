@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T01:31:20.166714+00:00",
-  "total": 3335,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-20T02:01:06.393918+00:00",
+  "total": 3349,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -588,6 +588,141 @@
       "last_seen": "2026-12-20",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer garner",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gary trent jr",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dj moore",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "melissa fumero",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "directv",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the night before",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sean mcdermott",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "landon jackson",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south carolina vs ucla",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hailee steinfeld",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears vs bills",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aew worlds end 2026",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bills",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 17:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chicago bears",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl scores",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1190,15 +1325,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "2000+",
-      "published": "Fri, 18 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jennifer garner",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
