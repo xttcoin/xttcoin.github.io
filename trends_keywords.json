@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T13:01:15.035807+00:00",
-  "total": 3554,
-  "new_count": 18,
-  "update_count": 2,
+  "updated_at": "2026-12-20T13:31:23.276647+00:00",
+  "total": 3571,
+  "new_count": 17,
+  "update_count": 3,
   "failed_countries": [],
   "keywords": [
     {
@@ -3025,7 +3025,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3034,7 +3034,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3099,6 +3099,159 @@
       "last_seen": "2026-12-20",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunderland vs palace",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nottm forest vs everton",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brighton vs ipswich town",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "국적",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marco rubio",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "country music",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "caroline jurevicius",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mirra andreeva",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "malaysia",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delta a321neo severe turbulence diversion",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brighton vs ipswich town",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bigg boss 20 winner",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunderland vs palace",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nottm forest vs everton",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ian white darts",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonio nusa arsenal rumors",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m1",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
