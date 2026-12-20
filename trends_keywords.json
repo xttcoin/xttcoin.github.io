@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-19T23:31:05.989736+00:00",
-  "total": 3286,
-  "new_count": 19,
-  "update_count": 1,
+  "updated_at": "2026-12-20T00:01:10.721554+00:00",
+  "total": 3296,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "prince",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hornets vs trail blazers",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers secret wars cast",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "free weekend games december 2026",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john higgins",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seahawks",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rainbow",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roblox 2026 wrapped",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nascar",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st. louis cardinals",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ridley scott",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xavier vs marquette",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coby white",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas tech vs miami fl",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "20000+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arkansas vs arizona",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper kupp",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supreme court of the united states",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas tech football",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "20000+",
+      "published": "Sat, 19 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "serbia explosion russia",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 3 cast",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "sentry",
       "country": "GB",
@@ -6708,78 +6888,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "prince",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hornets vs trail blazers",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "avengers secret wars cast",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "free weekend games december 2026",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "john higgins",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "seahawks",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rainbow",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "roblox 2026 wrapped",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14064,15 +14172,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nascar",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "weather new york",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -16346,15 +16445,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "st. louis cardinals",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
