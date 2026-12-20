@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T15:01:10.723679+00:00",
-  "total": 3622,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-20T15:31:09.196677+00:00",
+  "total": 3636,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3628,7 +3628,7 @@
       "country": "US",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3691,7 +3691,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3756,6 +3756,150 @@
       "last_seen": "2026-12-20",
       "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack grealish",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zendaya",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-20",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rayo vallecano vs málaga cf standings",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nws",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colts vs titans",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who is mackenzie scott",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks mikal bridges trade rumors",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crystal palace",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darío osorio",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drew barrymore",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta vi frame generation",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rachel weisz",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk icy conditions warning motorists",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ilt20",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "diego gómez",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "freiburg fc",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19221,15 +19365,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jack grealish",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "mu stock",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -25752,15 +25887,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "zendaya",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
