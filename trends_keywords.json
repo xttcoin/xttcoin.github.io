@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T01:01:10.477695+00:00",
-  "total": 3323,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-20T01:31:20.166714+00:00",
+  "total": 3335,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -444,6 +444,150 @@
       "last_seen": "2026-12-20",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fantastic four",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan majors",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers doomsday box office",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-20",
+      "traffic": "100+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jj watt",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baker mayfield",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "500+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south carolina gamecocks women's basketball",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeffery simmons",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears record",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paramount+",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs nuggets",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russell wilson",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "creighton basketball",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl tonight",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavericks vs bulls",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 2",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dinghy",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "traffic": "200+",
+      "published": "Sat, 19 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1236,15 +1380,6 @@
       "last_seen": "2026-12-19",
       "traffic": "500+",
       "published": "Fri, 18 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fantastic four",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10977,15 +11112,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jonathan majors",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 10:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "bayern vs werder",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -17043,15 +17169,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "avengers doomsday box office",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "what are neil jones's new career plans and coaching gigs after leaving strictly come dancing",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -22750,15 +22867,6 @@
     },
     {
       "keyword": "marlo thomas",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jj watt",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
