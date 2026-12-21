@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:01:09.870361+00:00",
-  "total": 4015,
+  "updated_at": "2026-12-21T05:31:09.430952+00:00",
+  "total": 4024,
   "new_count": 9,
   "update_count": 11,
   "failed_countries": [],
@@ -1189,8 +1189,116 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Sun, 20 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "내일 날씨",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew scott",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google ai",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pike",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pge power outage",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad bird",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazzy davidson",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hospital",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "reno weather",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vikings nfl standings",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200000+",
+      "published": "Sun, 20 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl playoff odds",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "síndrome respiratorio de oriente medio",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2451,15 +2559,6 @@
       "last_seen": "2026-12-20",
       "traffic": "500+",
       "published": "Sat, 19 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "내일 날씨",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7836,15 +7935,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "andrew scott",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "raptors vs warriors",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -8940,15 +9030,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "google ai",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
