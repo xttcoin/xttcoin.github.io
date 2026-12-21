@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T20:31:09.874266+00:00",
-  "total": 4318,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-21T21:01:16.154213+00:00",
+  "total": 4332,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -4339,7 +4339,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4348,7 +4348,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4440,6 +4440,159 @@
       "last_seen": "2026-12-21",
       "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather tomorrow",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
+      "traffic": "50000+",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben affleck",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epl",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "payton gendron",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "post office closed federal holidays",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will howard steelers",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kanye west",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "49ers chiefs week 16 preview",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taxpayers",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jean-philippe mateta",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "poziții cs universitatea craiova vs oțelul galați",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "space x",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex launch",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nicolas jackson",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "levi colwill",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor harwood-bellis",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9903,15 +10056,6 @@
       "last_seen": "2026-12-20",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather tomorrow",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "traffic": "50000+",
-      "published": "Sun, 20 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16027,15 +16171,6 @@
     },
     {
       "keyword": "héctor fort",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ben affleck",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
@@ -34409,15 +34544,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 11:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "donald trump",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
