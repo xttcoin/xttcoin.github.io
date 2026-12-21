@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T02:01:07.217560+00:00",
-  "total": 3966,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-21T02:31:25.314083+00:00",
+  "total": 3978,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -388,7 +388,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -505,7 +505,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -514,7 +514,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -637,6 +637,123 @@
     },
     {
       "keyword": "king charles christmas speech location",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la granja vip",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rudolph the red nosed reindeer",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michigan",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david boreanaz",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john grisham",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pacers vs clippers",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st brown",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin jefferson",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio state vs stanford",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jahmyr gibbs",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics vs pistons",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow forecast",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "white",
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
@@ -32312,15 +32429,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "200000+",
-      "published": "Sun, 13 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "la granja vip",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
       "published": "Sun, 13 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
