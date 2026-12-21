@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T10:01:08.929483+00:00",
-  "total": 4086,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-21T10:31:10.321660+00:00",
+  "total": 4091,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1990,7 +1990,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 01:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2026,7 +2026,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2037,6 +2037,60 @@
       "last_seen": "2026-12-21",
       "traffic": "5000+",
       "published": "Mon, 21 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will best",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick frost",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is josie gibson pregnant",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barcola breaks salah record liverpool",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william tyrrell",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cardiff city f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 01:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31872,15 +31926,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "will best",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
