@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T03:31:11.263304+00:00",
-  "total": 3992,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-21T04:01:11.703588+00:00",
+  "total": 4000,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -514,7 +514,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -910,8 +910,107 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nevada basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beyoncé",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colorado avalanche",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelvin sheppard",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "byron murphy",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barry sanders",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "openai bsd conjecture",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norwegian cruise line",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor sheridan tulsa king spin-off",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dementia jab",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3081,15 +3180,6 @@
       "last_seen": "2026-12-20",
       "traffic": "100+",
       "published": "Sun, 20 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "prince",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18187,15 +18277,6 @@
     },
     {
       "keyword": "palworld removed epic games store",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nevada basketball",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
@@ -35391,15 +35472,6 @@
       "last_seen": "2026-12-14",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "beyoncé",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
