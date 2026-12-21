@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T01:31:30.962242+00:00",
-  "total": 3957,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-21T02:01:07.217560+00:00",
+  "total": 3966,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -543,6 +543,105 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Sun, 20 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michelle pfeiffer",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neuromancer apple tv",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan mason",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "devin white",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirk cousins",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "detroit lions vs minnesota vikings match player stats",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "niu vs iowa",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bobby wagner",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kyler murray",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jared goff wife",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "king charles christmas speech location",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1263,15 +1362,6 @@
       "last_seen": "2026-12-20",
       "traffic": "500+",
       "published": "Sat, 19 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michelle pfeiffer",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14420,15 +14510,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "neuromancer apple tv",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
