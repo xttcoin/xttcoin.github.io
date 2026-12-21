@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T09:01:11.116859+00:00",
-  "total": 4070,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-21T09:31:21.682512+00:00",
+  "total": 4078,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1792,7 +1792,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1828,7 +1828,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1857,6 +1857,87 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather forecast",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Mon, 21 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adam sandler",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adhd",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leto ii",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mers",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m5 traffic",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lockerbie bombing",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alejandro garnacho",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaguar i-pace charging restriction",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25301,15 +25382,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather forecast",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
