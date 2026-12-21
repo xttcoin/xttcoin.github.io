@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T22:01:11.774343+00:00",
-  "total": 4361,
+  "updated_at": "2026-12-21T22:31:08.966948+00:00",
+  "total": 4374,
   "new_count": 13,
   "update_count": 7,
   "failed_countries": [],
@@ -4771,7 +4771,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "traffic": "5000+",
+      "traffic": "50000+",
       "published": "Mon, 21 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4789,7 +4789,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4902,6 +4902,159 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "nascar",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanderbilt basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nike stock",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lauren boebert",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chalamet",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spider-man: brand new day",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "san diego state aztecs football",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark cuban",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter gallagher",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nathan aspinall",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lord smith of finsbury",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what are the details of angela pleasence's £1m will and estate distribution",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chido obi",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin durant",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ritchie edhouse",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chelsea manager",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barco chelsea",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "prince",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -4971,15 +5124,6 @@
       "last_seen": "2026-12-20",
       "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nascar",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22020,15 +22164,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "vanderbilt basketball",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "missouri vs indiana",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -26250,15 +26385,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nike stock",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "regal cinemas",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -26800,15 +26926,6 @@
     },
     {
       "keyword": "bill pullman",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lauren boebert",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
