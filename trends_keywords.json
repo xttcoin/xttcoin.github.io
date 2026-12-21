@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T19:31:30.406437+00:00",
-  "total": 4287,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-21T20:01:13.847086+00:00",
+  "total": 4305,
+  "new_count": 18,
+  "update_count": 2,
   "failed_countries": [],
   "keywords": [
     {
@@ -4042,7 +4042,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Mon, 21 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4134,6 +4134,177 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "costco tariff refunds lower prices",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spcx",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gj kinne",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "survivor 52",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travis hunter historic nfl stat",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what is a trump account",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "toddler",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "north florida vs texas a&m",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "le moyne vs notre dame",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fifa council",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam rockwell",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goliath",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "janet street porter",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "opus 5.6",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ursid meteor shower tonight",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mi6",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joão félix",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maple leafs vs capitals",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "troy deeney",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14785,15 +14956,6 @@
     },
     {
       "keyword": "iowa dolly parton",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "costco tariff refunds lower prices",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
