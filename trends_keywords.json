@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T19:01:09.821135+00:00",
-  "total": 4276,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-21T19:31:30.406437+00:00",
+  "total": 4287,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -3916,7 +3916,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3925,7 +3925,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3943,7 +3943,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4026,6 +4026,114 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter storm warning",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "200000+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "athletic - real betis",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boston college hockey",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marshals",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple siri class action deadline",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hannah brown",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "athletic vs betis",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "catherine tyldesley",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trabzonspor vs kocaelispor standings",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "destroyer",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil refinery",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rob brydon",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11082,15 +11190,6 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "winter storm warning",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
