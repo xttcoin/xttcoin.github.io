@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T21:01:16.154213+00:00",
-  "total": 4332,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-21T21:31:09.194023+00:00",
+  "total": 4348,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -4593,6 +4593,168 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex launch",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Mon, 21 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "porto fc",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tulsa basketball",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "danny welbeck",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rio ave f.c. vs benfica standings",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "edoardo mapelli mozzi",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iraq",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bradley brooks",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man city appeal hearing ends",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew gilding",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rio ave f.c. vs benfica standings",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dynamo",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pedro neto",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rare disease",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "athletic bilbao",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emiliano martínez",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "redbridge fc",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13026,15 +13188,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "spacex launch",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37182,15 +37335,6 @@
       "last_seen": "2026-12-14",
       "traffic": "500+",
       "published": "Mon, 14 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "stock",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
