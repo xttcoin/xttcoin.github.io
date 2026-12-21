@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T06:01:09.475053+00:00",
-  "total": 4030,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-21T06:31:31.433689+00:00",
+  "total": 4034,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1189,7 +1189,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Sun, 20 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1207,7 +1207,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1225,7 +1225,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1234,7 +1234,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1306,7 +1306,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1324,7 +1324,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1371,6 +1371,51 @@
       "last_seen": "2026-12-21",
       "traffic": "10000+",
       "published": "Sun, 20 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nz vs aus",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul atreides",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "open ai",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan pryce",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mirror",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3224,15 +3269,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-20",
       "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nz vs aus",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
