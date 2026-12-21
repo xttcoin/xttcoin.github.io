@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T11:31:33.273715+00:00",
-  "total": 4109,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-21T12:01:35.367732+00:00",
+  "total": 4119,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -2224,7 +2224,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2251,7 +2251,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2260,7 +2260,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2269,7 +2269,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2316,6 +2316,123 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather forecast",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pick 3",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wnba",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dallas weather",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim mulkey",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "20000+",
+      "published": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is christmas eve a federal holiday",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weekend box office",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watkins to manchester united rumors",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather forecast snow storm",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200000+",
+      "published": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "caretaker un secretary general appointment",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "krzysztof stanowski",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "treaty protest melbourne",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "protect bank accounts cyber attacks",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13731,15 +13848,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "weather forecast",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "10000+",
-      "published": "Sat, 19 Dec 2026 10:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "barcelona vs real sociedad",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -17124,15 +17232,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "pick 3",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ms now",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -17157,15 +17256,6 @@
       "last_seen": "2026-12-18",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wnba",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
