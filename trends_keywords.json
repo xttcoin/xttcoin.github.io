@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T17:01:24.399844+00:00",
-  "total": 4226,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-21T17:31:10.993700+00:00",
+  "total": 4235,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3412,7 +3412,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3439,7 +3439,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3475,7 +3475,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3484,7 +3484,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3502,7 +3502,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3531,6 +3531,96 @@
       "last_seen": "2026-12-21",
       "traffic": "5000+",
       "published": "Mon, 21 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gerwyn price",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "space x stock price",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hubble exploding star photo",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "capital one cars.com acquisition",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kamario taylor",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "free steam games december",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamie laing",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mauritius",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dead ringers",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-ittihad vs al-shabab",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13827,15 +13917,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "gerwyn price",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
