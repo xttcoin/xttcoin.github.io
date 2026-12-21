@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T18:31:21.473893+00:00",
-  "total": 4262,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-21T19:01:09.821135+00:00",
+  "total": 4276,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3745,7 +3745,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3763,7 +3763,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3826,7 +3826,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3844,7 +3844,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3891,6 +3891,141 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clavicular",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isabel may",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brittany mahomes",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "summer house trailer",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "usc upstate vs miami fl",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "opus 5.6",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dungeon crawler carl production update",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeff probst",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin ellison",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scarlett johansson",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "o'sullivan higgins williams snooker streak",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "former prince andrew testimony",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eamonn holmes uk television presenter",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "furious",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 250 index",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -23025,15 +23160,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "clavicular",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
