@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T10:31:10.321660+00:00",
-  "total": 4091,
+  "updated_at": "2026-12-21T11:01:11.079487+00:00",
+  "total": 4096,
   "new_count": 5,
   "update_count": 15,
   "failed_countries": [],
@@ -1945,7 +1945,7 @@
       "country": "US",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2053,7 +2053,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2071,7 +2071,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2091,6 +2091,87 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow storm weather forecast",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Mon, 21 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epstein files released",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richarlison",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael strahan",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "易炼红",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "president trump",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gallows",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eid 2027",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter (tv series)",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3579,15 +3660,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "snow storm weather forecast",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
-      "traffic": "20000+",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sicario",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -4529,15 +4601,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "epstein files released",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -13110,15 +13173,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "richarlison",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 09:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "devils vs bruins",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -14803,15 +14857,6 @@
     },
     {
       "keyword": "coronavirus",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael strahan",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
