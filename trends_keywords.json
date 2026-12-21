@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T03:01:10.300578+00:00",
-  "total": 3985,
+  "updated_at": "2026-12-21T03:31:11.263304+00:00",
+  "total": 3992,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -739,7 +739,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -784,7 +784,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Sun, 20 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -849,6 +849,69 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elsbeth - season 4",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter gallagher",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gilded age season 5",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ivanka trump praises giants player",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Sun, 20 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hbo series returning after hiatus",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nep vs kuw",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lance henriksen",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
