@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T07:31:12.695828+00:00",
-  "total": 4049,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-21T08:01:11.395655+00:00",
+  "total": 4057,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1441,7 +1441,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1531,7 +1531,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "100+",
       "published": "Sun, 20 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1567,7 +1567,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1605,6 +1605,96 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Sun, 20 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ms marvel",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "susie fowler watt",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia stock unusual market trend",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galactus",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is today the shortest day of the year",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traffic enforcement camera",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matthew fisher",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "child",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cambridge",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunrise today",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3252,15 +3342,6 @@
       "last_seen": "2026-12-20",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 21:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ms marvel",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18318,15 +18399,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "susie fowler watt",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
