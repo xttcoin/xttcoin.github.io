@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:31:07.715472+00:00",
-  "total": 3932,
+  "updated_at": "2026-12-21T01:01:09.626485+00:00",
+  "total": 3943,
   "new_count": 11,
   "update_count": 9,
   "failed_countries": [],
@@ -64,7 +64,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -181,7 +181,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -190,7 +190,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-21",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -291,6 +291,123 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lions schedule",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russo brothers",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "broncos nfl standings",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200000+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl standings rams",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skip bayless",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south carolina vs notre dame",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "20000+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl games tonight",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "50000+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bills vs broncos",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "max shikenjanski",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jets standings nfl",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "10000+",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eurostar cyber attack",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the other bennet sister mrs hayward",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dallas cowboys",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1514,15 +1631,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lions schedule",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -23443,15 +23551,6 @@
     },
     {
       "keyword": "carter bryant",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "russo brothers",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
