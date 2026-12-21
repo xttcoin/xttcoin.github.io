@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T21:31:09.194023+00:00",
-  "total": 4348,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-21T22:01:11.774343+00:00",
+  "total": 4361,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4755,6 +4755,150 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma paton",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin durant",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "traffic": "5000+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meteo di domani",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rashod bateman",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirby smart",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cliff bleszinski",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jim hiller",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia spacex anthropic stock outlook",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barco",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gilded age",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "usdc",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chelsea f.c. games",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "valentin barco",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyrone mings",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pl",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hacker",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9663,15 +9807,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "emma paton",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wayne mardle",
       "country": "GB",
       "first_seen": "2026-12-14",
@@ -12090,15 +12225,6 @@
       "last_seen": "2026-12-19",
       "traffic": "5000+",
       "published": "Fri, 18 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kevin durant",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -35368,15 +35494,6 @@
     },
     {
       "keyword": "revenge club",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "meteo di domani",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
