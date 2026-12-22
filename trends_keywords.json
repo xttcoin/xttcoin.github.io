@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T20:31:21.212304+00:00",
-  "total": 4807,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-22T21:01:13.129815+00:00",
+  "total": 4820,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4573,7 +4573,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4591,7 +4591,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4692,6 +4692,150 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather tomorrow",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "100000+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "henry coates",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima para amanhã",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sheridan refunded jennifer lawrence lessons",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blizzard warning",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bank",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris johnson",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "morgan freeman",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "annabel bowlen",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daisy tomlinson",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "essex police",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "killing castro",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stuart maconie",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thunderball results",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luton town fc",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sporting cp",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8895,15 +9039,6 @@
       "last_seen": "2026-12-21",
       "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather tomorrow",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-21",
-      "traffic": "50000+",
-      "published": "Mon, 21 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24423,15 +24558,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "henry coates",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "2000+",
-      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "enzo maresca",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -39292,15 +39418,6 @@
     },
     {
       "keyword": "gerónimo rulli",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "clima para amanhã",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
