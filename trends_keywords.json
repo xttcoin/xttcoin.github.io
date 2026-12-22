@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T09:31:32.906797+00:00",
-  "total": 4576,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-22T10:01:10.286264+00:00",
+  "total": 4582,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1864,7 +1864,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "100+",
       "published": "Tue, 22 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1981,7 +1981,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2109,6 +2109,87 @@
       "last_seen": "2026-12-22",
       "traffic": "5000+",
       "published": "Tue, 22 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake now",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake near me",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquakes today",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "moon",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "london marathon",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chelmsford",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "poundland",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fake forests hiding russian bases",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -15612,24 +15693,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "earthquake now",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "50000+",
-      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "earthquake",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "10000+",
-      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "earthquake los angeles",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -15726,15 +15789,6 @@
       "last_seen": "2026-12-19",
       "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "earthquake near me",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
