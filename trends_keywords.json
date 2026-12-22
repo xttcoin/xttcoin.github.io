@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T19:01:11.321900+00:00",
-  "total": 4768,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-22T19:31:12.981303+00:00",
+  "total": 4780,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -4177,7 +4177,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4195,7 +4195,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4260,6 +4260,159 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd mauricio pochettino news",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "catherine tyldesley",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts tonight",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "theft",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raymond van barneveld",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock market",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy dalton passes joe montana",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers doomsday audience scores drop",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess charlotte pink manicure",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cody campbell texas tech ncaa",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kentucky basketball",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan harry family outing london",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inter vs lazio",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barnet vs leicester city",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mansfield town vs leyton orient",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dirk van duijvenbode",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celebrity escape to the country",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7188,15 +7341,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "man utd mauricio pochettino news",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tottenham penalty denied at liverpool",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -8148,15 +8292,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "catherine tyldesley",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14132,15 +14267,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-20",
       "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts tonight",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20",
-      "traffic": "2000+",
       "published": "Sun, 20 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -33000,15 +33126,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "theft",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "disneyplus",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -34432,15 +34549,6 @@
     },
     {
       "keyword": "linda carter eastenders",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "raymond van barneveld",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
