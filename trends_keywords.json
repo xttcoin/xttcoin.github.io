@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T15:01:11.809597+00:00",
-  "total": 4688,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-22T15:31:30.671128+00:00",
+  "total": 4697,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3241,7 +3241,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3259,7 +3259,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published": "Tue, 22 Dec 2026 06:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3313,7 +3313,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3331,7 +3331,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3432,6 +3432,105 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grand theft auto vi",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin hood",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shang-chi sequel after doomsday",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bmw us instrument panel recall",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rare stock market warning signal",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jake garrison",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coinbase",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william, prince of wales",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunset",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eltham stabbing",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goa vs mohun bagan",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31947,15 +32046,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "grand theft auto vi",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "10000+",
-      "published": "Wed, 16 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "погода",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -36722,15 +36812,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "5000+",
-      "published": "Tue, 15 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "justin hood",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
