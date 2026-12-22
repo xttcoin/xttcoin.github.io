@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T22:01:19.415887+00:00",
-  "total": 4844,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-22T22:31:17.525219+00:00",
+  "total": 4857,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4996,7 +4996,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5059,7 +5059,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5068,7 +5068,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5079,6 +5079,150 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "claudia schiffer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nasdaq composite",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc darts",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mississippi valley state delta devils men's basketball vs ohio state buckeyes men's basketball",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "max johnson",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brian burns",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "school closings mn",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "social security benefit cuts forecast",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "full moon december",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roberto clemente",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy cohen",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matthew macfadyen",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brittany bell",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthony mackie",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tragedy khadafi",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rob owen",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -26790,15 +26934,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "claudia schiffer",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "gypsy rose",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -31263,15 +31398,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nasdaq composite",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "martin expands seven kingdoms franchise",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -31363,15 +31489,6 @@
     },
     {
       "keyword": "pdc order of merit",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bbc darts",
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
