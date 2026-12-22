@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T22:31:17.525219+00:00",
-  "total": 4857,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-22T23:01:12.046616+00:00",
+  "total": 4866,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -5050,7 +5050,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5221,8 +5221,107 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper flagg stats",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney sweeney",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tony stewart",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon horst",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is curry playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "50 cent",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "december cold moon supermoon",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ole miss basketball",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick folk",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 story expansion rumors",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ebola",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11118,15 +11217,6 @@
       "last_seen": "2026-12-20",
       "traffic": "10000+",
       "published": "Sat, 19 Dec 2026 16:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cooper flagg stats",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25194,15 +25284,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 05:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sydney sweeney",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
