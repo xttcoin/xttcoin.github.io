@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T23:01:12.046616+00:00",
-  "total": 4866,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-22T23:31:12.139551+00:00",
+  "total": 4878,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -100,8 +100,8 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5194,7 +5194,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5212,7 +5212,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5322,6 +5322,132 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wake forest basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael fassbender",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruins vs islanders",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "devils vs rangers",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial movie",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beyoncé jay-z daughter rumi nfl",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs wizards",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "indiana state vs kansas",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oakland vs mi state",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sabres vs penguins",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blues vs lightning",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sky ferreira",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince harry, duke of sussex",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bam margera",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21678,15 +21804,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "wake forest basketball",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lacey turner injury",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -27205,15 +27322,6 @@
     },
     {
       "keyword": "julia stiles",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael fassbender",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
