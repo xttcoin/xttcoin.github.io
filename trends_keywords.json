@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T07:31:10.980300+00:00",
-  "total": 4546,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-22T08:01:12.529569+00:00",
+  "total": 4556,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1648,7 +1648,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1702,7 +1702,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1731,6 +1731,132 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "latveria",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deadpool",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jude bellingham",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "madison brooks",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "casen carver",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justicia",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snap",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stan lee",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "judge orders detainee freed seattle",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "storm diane spain",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spider man tom holland",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eu entry exit system errors",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kuwait news",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "billy loughnane",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2991,15 +3117,6 @@
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Sun, 20 Dec 2026 21:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "latveria",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8169,15 +8286,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "deadpool",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "miami coach",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -12876,15 +12984,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jude bellingham",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "carlos tevez",
       "country": "GB",
       "first_seen": "2026-12-20",
@@ -13485,15 +13584,6 @@
       "last_seen": "2026-12-19",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 15:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "madison brooks",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
