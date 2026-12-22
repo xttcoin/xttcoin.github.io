@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T12:01:15.617024+00:00",
-  "total": 4616,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-22T12:31:10.244653+00:00",
+  "total": 4628,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2557,7 +2557,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2595,6 +2595,150 @@
       "last_seen": "2026-12-22",
       "traffic": "5000+",
       "published": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate winslet",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma stone",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canada",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adamari lópez",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rob ezell",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weei",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "curtis eddie smith",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charley crockett",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new york knicks",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunrise",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "asml stock",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hmrc bank account deductions 2026",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boxing day horse racing entries",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "subway",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jared kushner",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "20000+",
+      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12633,15 +12777,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kate winslet",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "union berlin vs hoffenheim standings",
       "country": "GB",
       "first_seen": "2026-12-20",
@@ -15104,15 +15239,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 21:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emma stone",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
       "published": "Fri, 18 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -31695,15 +31821,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "canada",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wendell smallwood",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -33681,15 +33798,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "adamari lópez",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
