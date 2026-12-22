@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T04:01:24.369604+00:00",
-  "total": 4490,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-22T04:31:10.430164+00:00",
+  "total": 4501,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -883,7 +883,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -964,7 +964,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1065,6 +1065,132 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robert eggers",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adria arjona",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow squall",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "l'jarius sneed",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mr. irrelevant",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new england",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the citadel bulldogs men's basketball vs north carolina tar heels men's basketball",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "karen gillan",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "demi moore",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "memphis grizzlies vs new orleans pelicans",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spider man brand new day",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hmrc hacked",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Mon, 21 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kansas city chiefs",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "h",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2073,15 +2199,6 @@
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Sun, 20 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "robert eggers",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19599,15 +19716,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "adria arjona",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "grambling state tigers men's basketball vs duke blue devils men's basketball",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -35840,15 +35948,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "snow squall",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
