@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T09:01:24.493625+00:00",
-  "total": 4565,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-22T09:31:32.906797+00:00",
+  "total": 4576,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -1792,7 +1792,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "5000+",
       "published": "Mon, 21 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1864,7 +1864,7 @@
       "country": "US",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1972,7 +1972,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1990,7 +1990,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2001,6 +2001,114 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Tue, 22 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbl",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delaware football",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "margot robbie",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tucson weather",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tottenham transfer window",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tell me more about meghan markle's new instagram video in her cotswolds garden with her dog pula.",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rugby union",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "publicly traded companies",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew hayes",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk winter weather charts snow",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess kate bandana scarf",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -30369,15 +30477,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bbl",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
