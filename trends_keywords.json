@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T07:01:09.017956+00:00",
-  "total": 4539,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-22T07:31:10.980300+00:00",
+  "total": 4546,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1540,7 +1540,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1612,7 +1612,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1621,7 +1621,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1641,6 +1641,96 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "storm",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emmy rossum",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hayley atwell",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "salma hayek",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sasha obama",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Mon, 21 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "omaze",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canada banks cyber attacks",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alzheimer's disease",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nottingham forest f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4119,15 +4209,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "storm",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "national weather service",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -4764,15 +4845,6 @@
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emmy rossum",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14340,15 +14412,6 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hayley atwell",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
