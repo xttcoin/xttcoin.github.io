@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T11:31:09.286292+00:00",
-  "total": 4607,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-22T12:01:15.617024+00:00",
+  "total": 4616,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2359,7 +2359,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2431,7 +2431,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2440,7 +2440,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2468,6 +2468,132 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "orlando health",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philadelphia weather",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuba",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sa-w vs indw",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sa-w vs indw",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wral",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunrise today",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "six flags",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "full moon december 2026 astrology",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "your first home scheme",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "last ps plus update 2026",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael smith",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthony barry",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is xbox down",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
       "published": "Tue, 22 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4836,15 +4962,6 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "orlando health",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17115,15 +17232,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "philadelphia weather",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "freida pinto",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -26547,15 +26655,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "cuba",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 02:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "va lottery",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -30534,15 +30633,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sa-w vs indw",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wandavision",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -30593,15 +30683,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sa-w vs indw",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
