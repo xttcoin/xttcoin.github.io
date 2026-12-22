@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T17:01:09.902774+00:00",
-  "total": 4733,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-22T17:31:11.910211+00:00",
+  "total": 4738,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -3736,7 +3736,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3754,7 +3754,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3772,7 +3772,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3817,7 +3817,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3853,7 +3853,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3882,6 +3882,78 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial intelligence financial institution hacks",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamie laing",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad idzik",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam kerr",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james vowles",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nicole kidman",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cedric doumbe",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ashton muir",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7098,15 +7170,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "artificial intelligence financial institution hacks",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 07:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "amphibious assault ship",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -7302,15 +7365,6 @@
       "last_seen": "2026-12-21",
       "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jamie laing",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14177,15 +14231,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brad idzik",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
