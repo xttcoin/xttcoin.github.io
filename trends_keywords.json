@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T19:31:12.981303+00:00",
-  "total": 4780,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-22T20:01:11.003637+00:00",
+  "total": 4793,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4303,7 +4303,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-22",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4321,7 +4321,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4330,7 +4330,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4413,6 +4413,141 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goliath",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil taylor",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brian wright football",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connor mcdavid",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lubbock weather",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inter - lazio",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jarrod agen",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "davidson basketball",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rachel duffy",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inter - lazio",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arturo ruiz leaves brighton role",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goodison park",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inter vs lazio",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "salmonella",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "turkish cup",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8422,15 +8557,6 @@
     },
     {
       "keyword": "sam rockwell",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
-      "published": "Mon, 21 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "goliath",
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
@@ -34707,15 +34833,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "phil taylor",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
