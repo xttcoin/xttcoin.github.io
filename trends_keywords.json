@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T13:01:14.139087+00:00",
-  "total": 4642,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-22T13:31:08.571490+00:00",
+  "total": 4648,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -2809,7 +2809,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2863,7 +2863,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2919,6 +2919,123 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cryptocurrency",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ind vs sl",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter storm warning",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nancy mace",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daryl gurney",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "angel reese",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 expansion",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jay clayton",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter series fan reactions",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tadej pogačar",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "missile",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rosberg on hamilton and leclerc",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6095,15 +6212,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cryptocurrency",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -15765,15 +15873,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ind vs sl",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "5000+",
-      "published": "Fri, 18 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "moon phase today",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -15885,15 +15984,6 @@
       "keyword": "icc",
       "country": "GB",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "country": "US",
-      "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 00:20:00 -0800",
@@ -22809,15 +22899,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "winter storm warning",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -32604,15 +32685,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nancy mace",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 09:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "gustavo petro",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -36510,15 +36582,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "daryl gurney",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "aldi cheese caterpillar",
       "country": "GB",
       "first_seen": "2026-12-15",
@@ -39994,15 +40057,6 @@
     },
     {
       "keyword": "gma deals and steals today",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 05:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "angel reese",
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
