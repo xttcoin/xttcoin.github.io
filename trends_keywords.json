@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T09:01:11.809676+00:00",
-  "total": 5041,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-23T09:31:09.295098+00:00",
+  "total": 5047,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1927,7 +1927,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1981,7 +1981,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2001,6 +2001,78 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "invincible",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake today",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power outage",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grease",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kitty cafe",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil prices",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eviction",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ethan ampadu",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3363,15 +3435,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "invincible",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 21:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "data breach",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -4116,15 +4179,6 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 02:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "earthquake today",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
