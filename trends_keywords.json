@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T19:31:10.802173+00:00",
-  "total": 5257,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-23T20:01:17.560818+00:00",
+  "total": 5268,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -4240,7 +4240,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4285,7 +4285,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4303,7 +4303,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 23 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4312,7 +4312,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "5000+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4330,7 +4330,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4359,6 +4359,123 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liquidation",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael sheen",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears injury report",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joel huiqui",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom dundon",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lunch winfield",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow storm weather forecast",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ross county vs montrose",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alisha wainwright",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elizabeth debicki",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ayr vs greenock morton",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wessel nijman",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11559,15 +11676,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "liquidation",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25580,15 +25688,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael sheen",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
