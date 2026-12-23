@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:31:12.464543+00:00",
-  "total": 4916,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-23T02:01:16.710047+00:00",
+  "total": 4923,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -64,7 +64,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -507,6 +507,105 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison ford",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aday mara",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wild hockey",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quinn finley",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tmz",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "golden knights vs ducks",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "météo demain",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lehigh vs auburn",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isaiah hartenstein",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ausar thompson",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clint eastwood",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12759,15 +12858,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "harrison ford",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ted bundy",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -17349,15 +17439,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "aday mara",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "charles iii",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -17934,15 +18015,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "wild hockey",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 19:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "iona basketball",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -18147,15 +18219,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "quinn finley",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
