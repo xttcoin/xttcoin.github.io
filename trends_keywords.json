@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-22T23:31:12.139551+00:00",
-  "total": 4878,
+  "updated_at": "2026-12-23T00:01:12.610976+00:00",
+  "total": 4890,
   "new_count": 12,
   "update_count": 8,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "mariah carey net worth",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ebola",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael fassbender",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sky ferreira",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince harry, duke of sussex",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bam margera",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather forecast",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al pacino",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "villanova basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wyoming basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "b-cu vs florida state",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kameron johnson",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william kennedy",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyran stokes",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fp-7",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "craig melvin",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rj barrett",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake san ramon",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wizards vs raptors",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ross smith darts",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "richard portnow",
       "country": "GB",
@@ -93,15 +273,6 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mariah carey net worth",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5316,30 +5487,12 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ebola",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wake forest basketball",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael fassbender",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5421,33 +5574,6 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sky ferreira",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "prince harry, duke of sussex",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bam margera",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7203,15 +7329,6 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather forecast",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
-      "traffic": "5000+",
-      "published": "Mon, 21 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10343,15 +10460,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "al pacino",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
