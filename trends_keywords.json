@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T08:31:09.189630+00:00",
-  "total": 5027,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-23T08:34:31.318917+00:00",
+  "total": 5031,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1711,7 +1711,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Tue, 22 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1801,7 +1801,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1819,7 +1819,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1857,6 +1857,42 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meteorite",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "guardians of the galaxy vol. 3",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rachel burden",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swansea city a.f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
