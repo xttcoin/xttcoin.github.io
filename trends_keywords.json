@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T10:31:11.367138+00:00",
-  "total": 5055,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-23T11:01:13.160758+00:00",
+  "total": 5066,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -2143,7 +2143,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2163,6 +2163,132 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will best",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emmerdale",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather new york",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Wed, 23 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather atlanta",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "melbourne united",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new york",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "defense rankings week 16",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan mulvey",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dillian whyte",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coventry city football club",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "billie jean king",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "export",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lewandowski",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather edinburgh",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4314,15 +4440,6 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "will best",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -23199,15 +23316,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "emmerdale",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "unc basketball",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -31035,15 +31143,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather new york",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
