@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T22:31:12.539689+00:00",
-  "total": 5327,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-23T23:01:10.974521+00:00",
+  "total": 5337,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -4996,7 +4996,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5014,7 +5014,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5086,7 +5086,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5097,6 +5097,132 @@
       "last_seen": "2026-12-23",
       "traffic": "5000+",
       "published": "Wed, 23 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greg davies",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "davante adams",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "butler basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julia roberts",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "northern lights forecast wednesday",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ewan mcgregor",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor sheridan landman season 3",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liberty football",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ratcliffe confronts pulte mar-a-lago",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darwin nunez",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ross county f.c. vs montrose f.c. standings",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "war",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bing crosby",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ayr united f.c. vs greenock morton standings",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6951,15 +7077,6 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "greg davies",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20616,15 +20733,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "davante adams",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "konata mumpfield",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -26205,15 +26313,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "butler basketball",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lacey turner injury",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -26291,15 +26390,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-19",
       "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "julia roberts",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
