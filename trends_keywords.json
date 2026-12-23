@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T06:31:12.181157+00:00",
-  "total": 4992,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-23T07:01:09.042075+00:00",
+  "total": 5000,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1135,7 +1135,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1333,7 +1333,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1423,7 +1423,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-23",
-      "traffic": "10000+",
+      "traffic": "5000+",
       "published": "Tue, 22 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1488,6 +1488,87 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "namor",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pregnancy",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "natal",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather springfield mo",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple security flaw",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather san antonio",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daily record",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "costa",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8076,15 +8157,6 @@
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Sun, 20 Dec 2026 21:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "namor",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
