@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T05:01:12.600006+00:00",
-  "total": 4975,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-23T05:31:08.197208+00:00",
+  "total": 4983,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1036,7 +1036,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "5000+",
+      "traffic": "1000+",
       "published": "Tue, 22 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1135,7 +1135,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1236,6 +1236,105 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "santi aldama",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david letterman",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts results",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alabama state basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniel gafford",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kraken game",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la salle explorers men's basketball vs byu cougars men's basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nwa weather",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "5 news",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruce willis",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24171,15 +24270,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "santi aldama",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "oronde gadsden",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -32298,15 +32388,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "david letterman",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "is there a post credit scene in doomsday",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -33762,15 +33843,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts results",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "5000+",
-      "published": "Tue, 15 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
