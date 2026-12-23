@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T09:31:09.295098+00:00",
-  "total": 5047,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-23T10:01:12.846362+00:00",
+  "total": 5050,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -2017,7 +2017,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2044,7 +2044,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2073,6 +2073,42 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ea",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grindr",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cliff booth",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc online",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 01:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -35503,15 +35539,6 @@
     },
     {
       "keyword": "stellantis stock",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ea",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
