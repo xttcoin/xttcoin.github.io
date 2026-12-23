@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T08:34:31.318917+00:00",
-  "total": 5031,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-23T09:01:11.809676+00:00",
+  "total": 5041,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1675,7 +1675,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1864,7 +1864,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1893,6 +1893,114 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adria arjona",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather near me",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather tornado warning",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "centerpoint outage",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bronson hearn smith",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul newman",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard madeley",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael keane",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "navidad",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uncontacted tribe amazon",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "worst movies of 2026",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a46",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2910,15 +3018,6 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "adria arjona",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39594,15 +39693,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather near me",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
