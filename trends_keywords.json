@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T11:31:08.903346+00:00",
-  "total": 5075,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-23T12:01:09.560976+00:00",
+  "total": 5087,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2242,7 +2242,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2251,7 +2251,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2377,8 +2377,134 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clima",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-23",
+      "traffic": "100000+",
+      "published": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "날씨",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kansas city weather",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "festivus 2026",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ramadan 2027",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas eve eve",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "météo",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cyberattack",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "olivia nelson-ododa",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon schemmel",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nigel farage edi rama feud",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mackenzie scott",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lamine camara",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "overseas citizenship of india",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5042,15 +5168,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-22",
       "traffic": "200000+",
-      "published": "Tue, 22 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "clima",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-22",
-      "traffic": "20000+",
       "published": "Tue, 22 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -39927,15 +40044,6 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "날씨",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
