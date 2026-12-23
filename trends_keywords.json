@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T03:01:13.901098+00:00",
-  "total": 4941,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-23T03:31:14.897435+00:00",
+  "total": 4946,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -496,7 +496,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -604,7 +604,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "20000+",
+      "traffic": "50000+",
       "published": "Tue, 22 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -757,7 +757,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 18:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -849,6 +849,96 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dallas weather",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ivar stenberg",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris hemsworth",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james marsden",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hayden panettiere",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "destroyer",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cutter gauthier",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "evansville basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ilia malinin",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shreveport weather",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8421,15 +8511,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dallas weather",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kim mulkey",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -12206,15 +12287,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-20",
       "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ivar stenberg",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -23862,15 +23934,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 17:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "chris hemsworth",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37599,15 +37662,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "james marsden",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cameron heyward",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -37938,15 +37992,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hayden panettiere",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
