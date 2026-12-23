@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T03:31:14.897435+00:00",
-  "total": 4946,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-23T04:01:07.678298+00:00",
+  "total": 4956,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -739,7 +739,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -829,7 +829,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 18:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -939,6 +939,105 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kendall jenner",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steph curry",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael jordan daughter engaged",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uc davis basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flash flood warning",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bre tiesi before",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple hacked",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather storm forecast",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500000+",
+      "published": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "radar",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kourtney kardashian",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "news",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24420,15 +24519,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kendall jenner",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
