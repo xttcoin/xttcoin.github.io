@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T02:31:11.210959+00:00",
-  "total": 4930,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-23T03:01:13.901098+00:00",
+  "total": 4941,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -397,7 +397,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -714,6 +714,141 @@
       "last_seen": "2026-12-23",
       "traffic": "10000+",
       "published": "Tue, 22 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google ai",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cnn news",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "patrick stewart",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aj dybantsa",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "news on 6",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan fitzpatrick",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick saban",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george clooney",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavericks vs warriors",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruce willis",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "columbus blue jackets",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alisha wainwright",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "betway",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "full moon supermoon",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "won currency",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7233,15 +7368,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "google ai",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "pike",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -13655,15 +13781,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cnn news",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -28320,15 +28437,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "patrick stewart",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "only murders in london",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -37290,15 +37398,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Mon, 14 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "aj dybantsa",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 17:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
