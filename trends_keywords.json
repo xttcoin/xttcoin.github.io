@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T15:31:08.539868+00:00",
-  "total": 5169,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-23T16:01:12.918886+00:00",
+  "total": 5178,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3295,7 +3295,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "10000+",
       "published": "Wed, 23 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3358,7 +3358,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3396,6 +3396,96 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "keke palmer",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "schd dividend growth slowing",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "disney+ marvel series after doomsday",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "werwulf reviews",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "werewulf",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 f1 team name changes",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new xbox games december 23",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-ahli vs al-nassr",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "civil service world",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "werwulf",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31665,15 +31755,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "keke palmer",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
