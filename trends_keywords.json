@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T00:31:17.075892+00:00",
-  "total": 4900,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-23T01:01:11.617685+00:00",
+  "total": 4908,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -46,7 +46,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -300,6 +300,105 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jumanji open world",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "made in america david muir tonight",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba tonight",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "legend bey",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "america vs monterrey femenil",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "netflix movies",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arizona state vs washington",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trae young",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple hack",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "home alone streaming",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Tue, 22 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "channing tatum",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Tue, 22 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -957,15 +1056,6 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jumanji open world",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "2000+",
-      "published": "Mon, 21 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17196,15 +17286,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "made in america david muir tonight",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 16:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "richmond basketball",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -32218,15 +32299,6 @@
     },
     {
       "keyword": "air traffic control",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nba tonight",
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
