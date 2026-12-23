@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T20:31:29.732061+00:00",
-  "total": 5280,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-23T21:01:25.361867+00:00",
+  "total": 5291,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -4384,7 +4384,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4528,7 +4528,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 23 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4564,7 +4564,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4573,7 +4573,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4620,6 +4620,114 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "archie brown",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boise state vs new mexico",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "judge halts somali refugee removal",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uconn men's basketball",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "country music groups breaking up 2026",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "love actually",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lotto results",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "10000+",
+      "published": "Wed, 23 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tractor run hereford",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim allen",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan searle darts",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stranraer vs annan athletic",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liam neeson",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -34058,15 +34166,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "archie brown",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
       "published": "Thu, 17 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
