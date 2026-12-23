@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T21:01:25.361867+00:00",
-  "total": 5291,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-23T21:31:20.303902+00:00",
+  "total": 5305,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -4636,7 +4636,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 23 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4654,7 +4654,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 23 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4728,6 +4728,150 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ray gunn cast",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "poe 2 patch notes",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tank bigsby",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will shipley",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles depth chart 2026",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "legend of vox machina season 5",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saquon barkley",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "why did taylor swift give cash gifts to arrowhead stadium workers",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "love actually cast",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the night before",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "24 hours in police custody",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "macau",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "keane barry",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beyond paradise",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amandaland christmas special 2026",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "searle darts",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -30426,15 +30570,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ray gunn cast",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lecce - inter",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -31710,15 +31845,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 17:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "poe 2 patch notes",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
