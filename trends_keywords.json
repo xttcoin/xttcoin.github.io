@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T07:31:13.000876+00:00",
-  "total": 5470,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-24T08:01:10.506941+00:00",
+  "total": 5479,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -1522,7 +1522,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1632,6 +1632,105 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "news",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard madeley",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "friday",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bishop",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bitcoin zcash price rally anthropic",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "starlink",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hospital ship",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ricky gervais bbc licence fee",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m&s",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben wallace",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2026",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2571,15 +2670,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "news",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cooper flagg",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -3472,15 +3562,6 @@
     },
     {
       "keyword": "paul newman",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 00:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "richard madeley",
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
