@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T18:01:10.163772+00:00",
-  "total": 5701,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-24T18:31:11.464643+00:00",
+  "total": 5709,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -3898,7 +3898,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3907,7 +3907,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4024,7 +4024,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4042,7 +4042,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4051,7 +4051,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4143,6 +4143,123 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "helen mirren",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim allen",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "violent night 2",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crime",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hayley atwell",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skye nicolson",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex singleton",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mizuki hiruta",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chelsea transfer news 2027",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "olivia colman",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "white christmas",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tv schedule tonight",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaguar e-car thermal overload",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7008,15 +7125,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "helen mirren",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 06:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "uncontacted tribe brazil",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -8602,15 +8710,6 @@
     },
     {
       "keyword": "tractor run hereford",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tim allen",
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -25188,15 +25287,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "violent night 2",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "isobella perrie sullivan",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -33108,15 +33198,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "crime",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "netflix",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -35328,15 +35409,6 @@
       "last_seen": "2026-12-17",
       "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hayley atwell",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
