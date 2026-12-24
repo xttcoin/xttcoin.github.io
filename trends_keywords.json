@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T21:31:11.479782+00:00",
-  "total": 5786,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-24T22:01:10.323946+00:00",
+  "total": 5794,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -5032,7 +5032,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5041,7 +5041,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5059,7 +5059,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5068,7 +5068,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5151,6 +5151,132 @@
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Thu, 24 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "happy valley",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bill murray",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coronation street",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "subway",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miranda hart",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "martin short",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ksenia rakhmanchik",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael lewis",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benihana",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "callum turner",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robert pattinson",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katherine ryan",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bob mortimer",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how is mark labbett",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8832,15 +8958,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 09:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "happy valley",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13917,15 +14034,6 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 10:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bill murray",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -26043,15 +26151,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "coronation street",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 15:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nba league pass",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -36969,15 +37068,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "subway",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "2000+",
-      "published": "Wed, 16 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jaden mcdaniels",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -39301,15 +39391,6 @@
     },
     {
       "keyword": "real ávila vs real madrid",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "miranda hart",
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
@@ -45380,15 +45461,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "martin short",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
