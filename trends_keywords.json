@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:31:24.502514+00:00",
-  "total": 5459,
+  "updated_at": "2026-12-24T07:01:10.903273+00:00",
+  "total": 5465,
   "new_count": 6,
   "update_count": 14,
   "failed_countries": [],
@@ -1351,7 +1351,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1414,7 +1414,7 @@
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1468,8 +1468,98 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elsa pataky",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kiyan anthony",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louise haigh",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joan collins",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "costco price reductions tariff refunds",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texans vs eagles",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tulane football",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zohran mamdani",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kieran maguire man city ffp",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emerytura",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18186,15 +18276,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "elsa pataky",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "when will secret wars come out",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -26913,15 +26994,6 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kiyan anthony",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39282,15 +39354,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "louise haigh",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "stellantis stock",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -48765,15 +48828,6 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "joan collins",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
