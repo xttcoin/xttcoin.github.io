@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T13:01:12.543605+00:00",
-  "total": 5586,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-24T13:31:28.132614+00:00",
+  "total": 5598,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2737,7 +2737,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2827,7 +2827,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2836,7 +2836,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2874,6 +2874,150 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tucson weather",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william, prince of wales",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "local news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sports today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jenny marrs",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wfsb",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan gosling film loses theaters",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock market open today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tormenta invernal en estados unidos",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "post-credits scene",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sone aluko",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rory mcilroy golf handicap",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lidl closing time today",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "driving home for christmas",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabrizio romano",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5708,15 +5852,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 05:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tucson weather",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -11333,15 +11468,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 07:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "william, prince of wales",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "2000+",
       "published": "Tue, 22 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -39867,15 +39993,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "world magazine",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -44431,15 +44548,6 @@
     },
     {
       "keyword": "claudia sheinbaum",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 02:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "local news",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
