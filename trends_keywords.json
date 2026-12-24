@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T03:01:11.271891+00:00",
-  "total": 5409,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-24T03:31:24.418583+00:00",
+  "total": 5418,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -550,7 +550,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -822,6 +822,105 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espn nba",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deni avdija",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sixers score",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "devin booker",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan markle princess lilibet video",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boston",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mustafa ali",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sonny cumbie",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cleveland cavaliers vs washington wizards",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chicago bulls",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool council christmas market",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22668,15 +22767,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "espn nba",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 18:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sylvester stallone",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -37713,15 +37803,6 @@
       "last_seen": "2026-12-16",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 20:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "deni avdija",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
