@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T16:01:10.592996+00:00",
-  "total": 5653,
+  "updated_at": "2026-12-24T16:31:10.519056+00:00",
+  "total": 5665,
   "new_count": 12,
   "update_count": 8,
   "failed_countries": [],
@@ -3529,7 +3529,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3538,7 +3538,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3556,7 +3556,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3630,6 +3630,141 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john wayne",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pam ferris",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "moderna stock",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trabzonspor vs sebat gençlikspor",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the debut",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mstr stock",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "verrazano bridge",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kamindu mendis",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "compass",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "karolyn grimes",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc tv guide",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trabzonspor vs sebat gençlikspor",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "southampton fc leo scienza",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pontypridd",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "patrick dorgu",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4224,15 +4359,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "john wayne",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7913,15 +8039,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-23",
       "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pam ferris",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -36768,15 +36885,6 @@
       "last_seen": "2026-12-17",
       "traffic": "2000+",
       "published": "Thu, 17 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "moderna stock",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
