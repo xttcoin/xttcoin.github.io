@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T02:31:09.580223+00:00",
-  "total": 5402,
+  "updated_at": "2026-12-24T03:01:11.271891+00:00",
+  "total": 5409,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -676,7 +676,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -685,7 +685,7 @@
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -703,7 +703,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Wed, 23 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -712,7 +712,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "5000+",
+      "traffic": "20000+",
       "published": "Wed, 23 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -759,6 +759,69 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors vs clippers",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "10000+",
+      "published": "Wed, 23 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason eck",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vince vaughn",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hugh grant",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial intelligence labor market data",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia 2030 stock valuation forecast",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
