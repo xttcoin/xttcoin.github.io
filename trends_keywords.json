@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T17:01:31.272462+00:00",
-  "total": 5674,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-24T17:31:19.939041+00:00",
+  "total": 5687,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -3664,7 +3664,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3826,7 +3826,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3882,6 +3882,132 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hanks",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay arnold",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john wick star netflix thriller",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vijayakanth viyaskanth",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "market close today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "labour mansion tax pensioners",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maggie smith",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kieran culkin",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tv times",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lanzarote weather",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "terence crawford middleweight title offer",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fleetwood town f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raf akrotiri",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alan shearer",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -33698,15 +33824,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tom hanks",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
