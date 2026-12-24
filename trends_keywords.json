@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T08:33:38.926528+00:00",
-  "total": 5492,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-24T09:01:24.951244+00:00",
+  "total": 5500,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1738,7 +1738,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1765,7 +1765,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1774,7 +1774,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1810,7 +1810,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1856,6 +1856,78 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power outage near me",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "am",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "las vegas weather",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "no-fly zone",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "westfield stratford",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "legal and general share price",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sir ben wallace",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "big bash league",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
