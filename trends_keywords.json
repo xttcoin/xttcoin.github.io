@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T04:31:08.923715+00:00",
-  "total": 5434,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-24T05:01:10.637375+00:00",
+  "total": 5443,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -1045,7 +1045,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1054,7 +1054,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1108,7 +1108,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1126,7 +1126,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 23 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1137,6 +1137,96 @@
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stock market today",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luka doncic injury",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "general hospital",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darius garland injury",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockstar games gta vi",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miami heat dancer seizure",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ziaire williams",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "yanic konan niederhauser",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blake griffin",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gas prices",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17363,15 +17453,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 20:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "stock market today",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
