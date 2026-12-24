@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T05:01:10.637375+00:00",
-  "total": 5443,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-24T05:31:07.297648+00:00",
+  "total": 5447,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1226,6 +1226,87 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bronny james",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers score",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bing",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luka doncic",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william hill",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben sasse",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings game",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "did clint eastwood really pass away",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "10000+",
       "published": "Wed, 23 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -6738,15 +6819,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "bronny james",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "robert downey jr",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -7788,15 +7860,6 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 21:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lakers score",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12567,15 +12630,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bing",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -33405,15 +33459,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "luka doncic",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "10000+",
-      "published": "Wed, 16 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "scottie barnes",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -38086,15 +38131,6 @@
     },
     {
       "keyword": "trail blazers vs nuggets",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "william hill",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
