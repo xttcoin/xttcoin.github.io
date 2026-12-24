@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T02:01:12.046524+00:00",
-  "total": 5395,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-24T02:31:09.580223+00:00",
+  "total": 5402,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -442,7 +442,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -541,7 +541,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -678,6 +678,87 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jude law",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amen thompson",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavericks vs kings",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nuggets vs lakers",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "love actually cast",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthropic shadow company ai",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alperen sengun",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kalen deboer dl coach hire",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sga",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -28473,15 +28554,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jude law",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "the last of us",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -32565,15 +32637,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 16:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "amen thompson",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 16:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
