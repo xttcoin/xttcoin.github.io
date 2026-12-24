@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T19:01:08.675171+00:00",
-  "total": 5724,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-24T19:31:10.878713+00:00",
+  "total": 5734,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -4285,7 +4285,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4294,7 +4294,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4303,7 +4303,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Thu, 24 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4413,6 +4413,132 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bruce willis",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael sheen",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears injury report",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scarlett johansson netflix sci-fi movie",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ford suv toxic fumes recall",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "msp airport",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool fc transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carol of the bells",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buzz home alone",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lamine yamal arsenal transfer rumors",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "larry lamb",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cast of home alone",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shops open now",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christopher eccleston",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5619,15 +5745,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bruce willis",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8553,24 +8670,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael sheen",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 11:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bears injury report",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17256,15 +17355,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "scarlett johansson netflix sci-fi movie",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
