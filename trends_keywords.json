@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T00:01:09.447926+00:00",
-  "total": 5361,
+  "updated_at": "2026-12-24T00:31:12.713455+00:00",
+  "total": 5372,
   "new_count": 11,
   "update_count": 9,
   "failed_countries": [],
@@ -183,6 +183,132 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flash flood warning",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bulls vs heat",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan majors",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs grizzlies",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "yana wilson",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "timberwolves vs bucks",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thunder vs pelicans",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lake effect snow warning",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mcdonnell douglas f/a-18 hornet",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nocturne season 2",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spacex starlink ukraine",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Wed, 23 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "covid 19 vaccine",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Wed, 23 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kourtney kardashian",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marine le pen",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Wed, 23 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1146,15 +1272,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "flash flood warning",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5592,15 +5709,6 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bulls vs heat",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "2000+",
-      "published": "Mon, 21 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -15897,15 +16005,6 @@
       "last_seen": "2026-12-20",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 16:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jonathan majors",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
