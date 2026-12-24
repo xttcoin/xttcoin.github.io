@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T11:31:09.919945+00:00",
-  "total": 5550,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-24T12:01:10.875144+00:00",
+  "total": 5562,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2463,6 +2463,177 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "météo",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thời tiết",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "天气",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stephen nolan",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter tv series",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick frost",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow totals mn",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sec struggles against big ten",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iowa road conditions",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zohran mamdani",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gmc typhoon",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "10000+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "الطقس",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthony joshua rematch callout boxing",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who is the grinch on this morning today",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull city liverpool match updates",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clint eastwood cause of passing",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "haywards heath burst water main",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump aid argentina falklands claim",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "mariah carey net worth",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -4767,15 +4938,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "météo",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cyberattack",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -4839,30 +5001,12 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "thời tiết",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "fencing",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "погода",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4903,15 +5047,6 @@
     },
     {
       "keyword": "jamie raskin",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "天气",
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
@@ -11585,15 +11720,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 10:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "stephen nolan",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
       "published": "Tue, 22 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -41397,15 +41523,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "harry potter tv series",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "bayern de múnich - barcelona",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -49169,15 +49286,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "5000+",
-      "published": "Mon, 14 Dec 2026 11:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nick frost",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "1000+",
       "published": "Mon, 14 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
