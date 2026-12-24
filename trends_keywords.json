@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T14:01:09.161837+00:00",
-  "total": 5609,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-24T14:31:11.487511+00:00",
+  "total": 5619,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -2971,7 +2971,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3025,7 +3025,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-24",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published": "Thu, 24 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3034,7 +3034,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3135,6 +3135,114 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gen x",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ind vs sl",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "10000+",
+      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ageing",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mortgage rates",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "surf adaptado",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "powerball numbers",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oklahoma sooners football",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "t-mobile 2026 recap news",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oklahoma vs wisconsin bowl opt-outs",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harriet",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "itv news west country",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stoke city f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9651,15 +9759,6 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "gen x",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25410,15 +25509,6 @@
       "last_seen": "2026-12-19",
       "traffic": "5000+",
       "published": "Sat, 19 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ind vs sl",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
