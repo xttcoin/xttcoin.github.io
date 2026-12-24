@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T15:01:08.864089+00:00",
-  "total": 5626,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-24T15:31:11.913415+00:00",
+  "total": 5641,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3333,6 +3333,177 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mauricio pochettino",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin mccallister",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl game today",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc radio 4",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "5000+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paige spiranac",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunkin bears tote",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bridgerton season 5",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james o'halloran price is right",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paapa essiedu",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tinubu",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess kate royal bond christmas",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "turkey",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lox pratt",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shreyas iyer",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "co op christmas opening times 2026",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nativity",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paapa essiedu",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tv today",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11068,15 +11239,6 @@
     },
     {
       "keyword": "your first home scheme register",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mauricio pochettino",
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
@@ -23325,15 +23487,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kevin mccallister",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "napoli",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -30093,15 +30246,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nfl game today",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "digital disruption checklist canada",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -35796,15 +35940,6 @@
       "last_seen": "2026-12-17",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bbc radio 4",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
