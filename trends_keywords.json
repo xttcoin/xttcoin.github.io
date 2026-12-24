@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T08:31:11.589396+00:00",
-  "total": 5490,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-24T08:33:38.926528+00:00",
+  "total": 5492,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -1657,7 +1657,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1839,6 +1839,24 @@
       "last_seen": "2026-12-24",
       "traffic": "5000+",
       "published": "Wed, 23 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "consumers energy",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blade",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
