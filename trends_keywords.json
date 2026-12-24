@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T15:31:11.913415+00:00",
-  "total": 5641,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-24T16:01:10.592996+00:00",
+  "total": 5653,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3394,7 +3394,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3504,6 +3504,132 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john wayne",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers doomsday post credits scene",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "musician",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "terence crawford middleweight title offer",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl football today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "songwriter",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stephanie vaquer",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "former raiders coach antonio pierce",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "consejo mundial de boxeo",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hbo max",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bridgerton season 5",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vijayakanth viyaskanth",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premier league footballer house sale",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sbahle mpisane",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5025,15 +5151,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "john wayne",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11469,15 +11586,6 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "avengers doomsday post credits scene",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
