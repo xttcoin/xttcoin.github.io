@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T18:31:11.464643+00:00",
-  "total": 5709,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-24T19:01:08.675171+00:00",
+  "total": 5724,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -866,7 +866,7 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 19:00:00 -0800",
+      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4195,7 +4195,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4260,6 +4260,159 @@
       "last_seen": "2026-12-24",
       "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the night before",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gen z years",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bitcoin zcash price rally anthropic",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pete hegseth",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba games today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xo kitty season 4",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ceramica cleopatra vs al ahly",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norad response to peta",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "standard deduction changes 2027",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ceramica cleopatra vs al ahly",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas games",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "macaulay culkin net worth",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thomas brodie-sangster",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate middleton",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skye nicolson",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "catherine ohara",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "call the midwife christmas special 2026",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8822,15 +8975,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the night before",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
       "published": "Wed, 23 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -34842,15 +34986,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "gen z years",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
