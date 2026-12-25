@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T19:31:09.484344+00:00",
-  "total": 6201,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-25T20:01:10.363619+00:00",
+  "total": 6214,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4326,6 +4326,168 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "russian ukraine war",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buzz home alone",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mr. irrelevant",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "detención",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hilary swank",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ollie gordon",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kay adams",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manti te'o",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan clark",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chad ochocinco",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wednesday season 3",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "movies",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hilary swank",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirsten dunst",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael aspel",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mog's bad thing",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "euro millions",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wemby",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "home alone streaming",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -5996,15 +6158,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "10000+",
-      "published": "Thu, 24 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "russian ukraine war",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -8575,15 +8728,6 @@
     },
     {
       "keyword": "carol of the bells",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "buzz home alone",
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
@@ -15446,15 +15590,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mr. irrelevant",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -30423,15 +30558,6 @@
       "last_seen": "2026-12-19",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "detención",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48647,15 +48773,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hilary swank",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
       "published": "Mon, 14 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
