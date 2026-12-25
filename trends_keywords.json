@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T15:01:10.677402+00:00",
-  "total": 6089,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-25T15:31:29.794872+00:00",
+  "total": 6100,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -2872,7 +2872,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2890,7 +2890,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2908,7 +2908,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2982,6 +2982,141 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelly ripa",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "idris elba",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warwick davis",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arabella stanton",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robert irwin",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "reese witherspoon",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clarence munyai",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mookie betts",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david attenborough",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniel radcliffe",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince andrew",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "touched by the bbc song",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess diana",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince harry",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeremy clarkson",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6118,15 +6253,6 @@
     },
     {
       "keyword": "500000 scratch off sold before christmas",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kelly ripa",
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
@@ -12656,15 +12782,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "idris elba",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
       "published": "Wed, 23 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -38004,15 +38121,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "warwick davis",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lecce - inter",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -46429,15 +46537,6 @@
     },
     {
       "keyword": "man city vs austria wien",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "arabella stanton",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
