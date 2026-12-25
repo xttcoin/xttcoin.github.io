@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T00:01:28.286471+00:00",
-  "total": 5842,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-25T00:31:12.475246+00:00",
+  "total": 5851,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -73,7 +73,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-25",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Thu, 24 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -145,7 +145,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -163,7 +163,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -183,6 +183,96 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epic games december 24 freebie",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tanner mckee",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ice online detainee locator ruling",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traffic",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denise richards",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "countdown to christmas",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louis page",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "countdown",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas 2026 eve",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -46578,15 +46668,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christmas",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
