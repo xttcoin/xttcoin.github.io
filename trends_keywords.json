@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T17:01:11.306260+00:00",
-  "total": 6130,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-25T17:31:11.565374+00:00",
+  "total": 6142,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3367,7 +3367,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "100+",
       "published": "Fri, 25 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3484,7 +3484,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3494,6 +3494,132 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abc",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "5000+",
+      "published": "Fri, 25 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benihana",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200000+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wemby",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seth rollins",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quinta brunson",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vbl codes",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks game today",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who plays voldemort in new harry potter",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears vs packers",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "professor severus snape",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas eve traffic delays",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer gray",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wham christmas songs",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "20000+",
       "published": "Fri, 25 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -8349,15 +8475,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "abc",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "apple emergency iphone security update",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -8516,15 +8633,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 13:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "benihana",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 13:20:00 -0800",
       "source": "Google Trends RSS"
     },
