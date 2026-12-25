@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T14:01:09.796814+00:00",
-  "total": 6070,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-25T14:31:36.504950+00:00",
+  "total": 6076,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -2656,7 +2656,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2674,7 +2674,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2683,7 +2683,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2692,7 +2692,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Fri, 25 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2782,8 +2782,80 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "musician",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "5000+",
+      "published": "Fri, 25 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas music",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen brunson",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john stamos wife",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nocturne episode 10",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is boxing day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc schedule",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marvel lego",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6483,15 +6555,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 08:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "musician",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36480,15 +36543,6 @@
       "last_seen": "2026-12-18",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christmas music",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
