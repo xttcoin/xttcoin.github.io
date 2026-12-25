@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T12:31:10.170028+00:00",
-  "total": 6033,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-25T13:01:11.563357+00:00",
+  "total": 6049,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -2382,6 +2382,177 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "general hospital",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denver weather",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple iphone update security",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "actor",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas day parade",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "floyd mayweather jr",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "survivor 51",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meijer christmas hours",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google play",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jb gill",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "victoria secret",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "films to watch on tv",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steel and sons cup final 2026",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james martin",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pope leo",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars old republic remake",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boss",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniel kinahan",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "home alone streaming",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -3468,15 +3639,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "general hospital",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14829,15 +14991,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "xbox",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 03:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nebraska volleyball player returning",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -14848,15 +15001,6 @@
     },
     {
       "keyword": "togo",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "denver weather",
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
