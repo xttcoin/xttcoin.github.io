@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T08:31:12.392106+00:00",
-  "total": 5967,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-25T08:48:59.721986+00:00",
+  "total": 5973,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1297,7 +1297,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1423,7 +1423,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1567,7 +1567,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1585,7 +1585,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1623,6 +1623,69 @@
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ps5",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ferrari new team principal candidate",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is gmb live on christmas day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nocturne episode 10",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shark cryoglow mask",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin bieber",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -47091,15 +47154,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ps5",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
