@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T13:31:09.705405+00:00",
-  "total": 6057,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-25T14:01:09.796814+00:00",
+  "total": 6070,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2476,7 +2476,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2485,7 +2485,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2494,7 +2494,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2647,8 +2647,143 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "100+",
       "published": "Fri, 25 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "china",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl games today",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "20000+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fox news politics",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eviction",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hank williams jr fan prayers",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flash flooding",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500000+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the hacker news",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russia serbia",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is giant eagle open on christmas",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is price chopper open on christmas day",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc radio 1",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boxing day sales 2026",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is wetherspoons open on christmas day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "landlord",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george clooney",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20436,15 +20571,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "china",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 05:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nscale",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -33951,15 +34077,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nfl games today",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "50000+",
-      "published": "Sat, 19 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
