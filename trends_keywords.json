@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T00:31:12.475246+00:00",
-  "total": 5851,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-25T01:01:12.531073+00:00",
+  "total": 5863,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -190,7 +190,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-25",
-      "traffic": "2000+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -273,6 +273,141 @@
       "last_seen": "2026-12-25",
       "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan fitzpatrick",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard sherman",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dennis rodman",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "falkland islands",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "givespree lucy guo",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xavier hutchinson",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "laura bozzo",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "are the texans eliminated from the playoffs",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chinese new year 2027",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas tv christmas eve",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles vs texans",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas tree",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "khabib nurmagomedov",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma watson",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6572,15 +6707,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ryan fitzpatrick",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
       "published": "Tue, 22 Dec 2026 18:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -27168,15 +27294,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ryan seacrest",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 11:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lax ground stop",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -32385,15 +32502,6 @@
       "last_seen": "2026-12-18",
       "traffic": "10000+",
       "published": "Thu, 17 Dec 2026 16:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "richard sherman",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
