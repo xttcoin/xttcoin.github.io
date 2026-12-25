@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T12:01:13.909613+00:00",
-  "total": 6021,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-25T12:31:10.170028+00:00",
+  "total": 6033,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2179,7 +2179,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2188,7 +2188,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2197,7 +2197,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "2000+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2244,6 +2244,141 @@
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben sasse",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "finland",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nyt spelling bee",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "police officer",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greg abbott",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stop and shop christmas hours",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is stop and shop open on christmas",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coffee places open on christmas day",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delta flight status",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the guardian",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "openai",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abba",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "now",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ricky martin",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is coop open on christmas day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3459,15 +3594,6 @@
       "last_seen": "2026-12-24",
       "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ben sasse",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10793,15 +10919,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "finland",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
       "published": "Wed, 23 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -43986,15 +44103,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nyt spelling bee",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
