@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T06:31:12.472227+00:00",
-  "total": 5932,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-25T07:01:17.003837+00:00",
+  "total": 5938,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1189,7 +1189,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1234,7 +1234,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1270,8 +1270,71 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celine dion",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bowl game",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nintendo",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "breaking news",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sun",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "latest news",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -34959,15 +35022,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "celine dion",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
