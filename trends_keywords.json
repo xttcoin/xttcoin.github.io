@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T16:31:10.242655+00:00",
-  "total": 6119,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-25T17:01:11.306260+00:00",
+  "total": 6130,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -3295,7 +3295,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3360,6 +3360,141 @@
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traitors",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "earthquake san ramon",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shaq",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "netflix",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "5000+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rhode",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "draftkings",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tennis bracelet",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espn unlimited",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russian cruise missiles",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elizabeth hurley",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump christmas post",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "66 goals boxing day 1963",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "10000+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ludwig",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amandaland",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl games",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8295,15 +8430,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "traitors",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "julian clary",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -8931,15 +9057,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "earthquake san ramon",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "10000+",
-      "published": "Tue, 22 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14385,15 +14502,6 @@
       "last_seen": "2026-12-22",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "shaq",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37092,15 +37200,6 @@
       "last_seen": "2026-12-18",
       "traffic": "500+",
       "published": "Fri, 18 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "netflix",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "10000+",
-      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
