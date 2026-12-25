@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-24T23:31:13.456017+00:00",
-  "total": 5830,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-25T00:01:28.286471+00:00",
+  "total": 5842,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "christine baranski",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ksi",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate beckinsale",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "logan paul",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frank ocean",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lea seydoux",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bob woodward",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "karl anthony towns",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kat",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "police dog auction backlash nebraska",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas songs",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather in philadelphia for eagles game",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas vs georgia",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amazon driver saves christmas surprise",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "study resistance ai slop content",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new york weather storm",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inbetweeners",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "glen hansard",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam allardyce",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shah rukh khan",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "home alone streaming",
       "country": "US",
@@ -651,15 +831,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christine baranski",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5523,24 +5694,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ksi",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kate beckinsale",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
-      "traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "arresto",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -5628,33 +5781,6 @@
       "last_seen": "2026-12-24",
       "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "logan paul",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "frank ocean",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lea seydoux",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10695,15 +10821,6 @@
       "last_seen": "2026-12-22",
       "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bob woodward",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -45826,15 +45943,6 @@
     },
     {
       "keyword": "immigration",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "karl anthony towns",
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
