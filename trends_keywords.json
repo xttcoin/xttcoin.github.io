@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T08:48:59.721986+00:00",
-  "total": 5973,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-25T09:01:15.018824+00:00",
+  "total": 5974,
+  "new_count": 1,
+  "update_count": 19,
   "failed_countries": [],
   "keywords": [
     {
@@ -1549,7 +1549,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1686,6 +1686,15 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "terremoto",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
