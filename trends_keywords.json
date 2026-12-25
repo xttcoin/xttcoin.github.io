@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T06:01:18.501308+00:00",
-  "total": 5928,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-25T06:31:12.472227+00:00",
+  "total": 5932,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1090,7 +1090,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1108,7 +1108,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1117,7 +1117,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Thu, 24 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1207,8 +1207,71 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "betfair",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunrise",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc iplayer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jorge ortiz de pinedo",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc tv schedule christmas day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "10000+",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roblox",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "f",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2193,15 +2256,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "betfair",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "darius garland",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -2774,15 +2828,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sunrise",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
       "published": "Wed, 23 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -34374,15 +34419,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bbc iplayer",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
