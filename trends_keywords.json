@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T08:01:09.273393+00:00",
-  "total": 5955,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-25T08:31:12.392106+00:00",
+  "total": 5967,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -1243,7 +1243,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1497,6 +1497,132 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick frost",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the guardian uk",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meta glasses",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shakira",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prison break",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs 76ers",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta vi",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jd",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ukrainian ground drone operated abroad",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epic games december 24 freebie",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hawkstone farmers choir",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man city ffp appeal update",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flash flood warning",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter review",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3931,15 +4057,6 @@
     },
     {
       "keyword": "harry potter tv series",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
-      "traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nick frost",
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-24",
@@ -8669,15 +8786,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the guardian uk",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
