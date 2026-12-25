@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T01:31:17.809868+00:00",
-  "total": 5868,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-25T02:01:26.557579+00:00",
+  "total": 5877,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -388,7 +388,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 16:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -498,6 +498,105 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie north",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drew barrymore",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "greenland",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "foxnews",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper dejean",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texans score",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe mixon",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie season 9 return",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom welling",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will anderson jr",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google gemini",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11900,15 +11999,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 19:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the rookie north",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
       "published": "Mon, 21 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -27578,15 +27668,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-19",
       "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "drew barrymore",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
