@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T20:31:10.775497+00:00",
-  "total": 6231,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2026-12-25T21:01:09.433850+00:00",
+  "total": 6244,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -964,8 +964,8 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 19:50:00 -0800",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4573,7 +4573,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4582,7 +4582,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4600,7 +4600,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4656,6 +4656,150 @@
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nicole kidman",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rj harvey",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics score",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron banks",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goldie hawn",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nsync",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin zeitler",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "falcons depth chart",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trent mcduffie",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockefeller center",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "broncos vs bills",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lee mack",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peter phillips",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nigella lawson",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "euromillions results",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "10000+",
+      "published": "Fri, 25 Dec 2026 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sean bean",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18330,15 +18474,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nicole kidman",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cedric doumbe",
       "country": "GB",
       "first_seen": "2026-12-22",
@@ -29769,15 +29904,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "rj harvey",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "eric rosado franklin lakes nj",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -40786,15 +40912,6 @@
     },
     {
       "keyword": "phoenix suns vs detroit pistons",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "celtics score",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
