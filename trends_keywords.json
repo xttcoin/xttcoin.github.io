@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T15:31:29.794872+00:00",
-  "total": 6100,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-25T16:01:10.161758+00:00",
+  "total": 6106,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -2872,7 +2872,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2881,7 +2881,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3052,7 +3052,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3070,7 +3070,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3117,6 +3117,105 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer grey",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mauricio pochettino",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas games",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl schedule",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nieve",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas music christmas songs",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba starting lineups",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harlan coben netflix thriller comparison",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer lawrence",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "singer",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david walliams",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5181,15 +5280,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jennifer grey",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "życzenia bożonarodzeniowe",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -6306,15 +6396,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "mauricio pochettino",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 07:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kevin mccallister",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -7306,15 +7387,6 @@
     },
     {
       "keyword": "ceramica cleopatra vs al ahly",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 10:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christmas games",
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
@@ -34422,15 +34494,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nfl schedule",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "fc barcelona vs real sociedad standings",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -48954,15 +49017,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nieve",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
