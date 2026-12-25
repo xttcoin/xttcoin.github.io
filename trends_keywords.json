@@ -1,12 +1,9 @@
 {
-  "updated_at": "2026-12-25T11:31:23.289737+00:00",
-  "total": 6008,
-  "new_count": 0,
-  "update_count": 0,
-  "failed_countries": [
-    "US",
-    "GB"
-  ],
+  "updated_at": "2026-12-25T12:01:13.909613+00:00",
+  "total": 6021,
+  "new_count": 13,
+  "update_count": 7,
+  "failed_countries": [],
   "keywords": [
     {
       "keyword": "christine baranski",
@@ -2056,7 +2053,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2085,6 +2082,168 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Fri, 25 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "날씨",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cooper flagg girlfriend",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate middleton",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buffalo weather",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "in",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christmas parade 2026",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michigan wolverines football",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katie timmerman shooting",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather in chicago",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump christmas",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyson fury 34m loss",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "record warm christmas morning uk",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "full moon supermoon 2026",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bristol city target aaron ramsey",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "irandu vaanam",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mateta man utd january move",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "5000+",
+      "published": "Fri, 25 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsène wenger",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4473,15 +4632,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "погода",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "天气",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -4614,15 +4764,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "날씨",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8546,15 +8687,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 20:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cooper flagg girlfriend",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -30231,15 +30363,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kate middleton",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "birmingham vs west ham",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -35700,15 +35823,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "buffalo weather",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
