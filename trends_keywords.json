@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T01:01:12.531073+00:00",
-  "total": 5863,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-25T01:31:17.809868+00:00",
+  "total": 5868,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -379,7 +379,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 24 Dec 2026 16:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -408,6 +408,96 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "top 5 news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "love actually cast",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "5000+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vince vaughn",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen hurts",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-25",
+      "traffic": "1000+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al michaels",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-25",
+      "traffic": "2000+",
+      "published": "Thu, 24 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan mailata",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jimmy movie",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "demeco ryans",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "200+",
+      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles record",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "500+",
+      "published": "Thu, 24 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playstation",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "traffic": "100+",
+      "published": "Thu, 24 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -834,15 +924,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "top 5 news",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "heat vs bulls",
       "country": "GB",
       "first_seen": "2026-12-22",
@@ -1113,15 +1194,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "love actually cast",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "anthropic shadow company ai",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -1182,15 +1254,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 18:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "vince vaughn",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 18:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -32064,15 +32127,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jalen hurts",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "can the eagles still make the playoffs",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -33064,15 +33118,6 @@
     },
     {
       "keyword": "epstein mystery solved by ai",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "al michaels",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
