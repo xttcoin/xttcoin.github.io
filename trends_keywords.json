@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-25T23:31:12.583524+00:00",
-  "total": 6293,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-26T00:01:12.480495+00:00",
+  "total": 6306,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "lea seydoux",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jake laravia",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin hart",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adem bona",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma heming willis",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shops open boxing day",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyrese maxey",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate hudson",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "club américa",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flights canceled",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500000+",
+      "published": "Fri, 25 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tacko fall",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "timothy olyphant",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "druski",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaylen brown",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dj moore",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "whoopi goldberg",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simon pegg",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dar e nijaat episode 41",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs 76ers match player stats",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la lakers",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "christine baranski",
       "country": "US",
@@ -48,15 +228,6 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lea seydoux",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5406,24 +5577,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jake laravia",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kevin hart",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lakers",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -5442,15 +5595,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "adem bona",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "pokemon winds and waves gameplay",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -5466,24 +5610,6 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Fri, 25 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emma heming willis",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "shops open boxing day",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36678,15 +36804,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Thu, 17 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tyrese maxey",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 16:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
