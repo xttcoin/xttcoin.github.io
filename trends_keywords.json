@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T08:31:11.768611+00:00",
-  "total": 6418,
-  "new_count": 0,
-  "update_count": 20,
+  "updated_at": "2026-12-26T09:01:26.888990+00:00",
+  "total": 6423,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1504,7 +1504,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1576,7 +1576,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1585,7 +1585,7 @@
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1641,6 +1641,87 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sone aluko",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eviction",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clavicular",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jofra archer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football games today",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fernando alonso",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc sport cricket",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "un",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sporting life",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9735,15 +9816,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sone aluko",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "rory mcilroy golf handicap",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -13998,15 +14070,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "eviction",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25170,15 +25233,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "clavicular",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "brittany mahomes",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -34455,15 +34509,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jofra archer",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
