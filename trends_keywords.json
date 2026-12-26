@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T15:31:36.615557+00:00",
-  "total": 6575,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-26T16:01:25.284058+00:00",
+  "total": 6584,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3025,7 +3025,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3214,7 +3214,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3342,6 +3342,123 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sports today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sa-w vs indw",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sa-w vs indw",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efc",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james maddison",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coleraine fc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "itfc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipswich manager",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the twin",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hereford fc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipswich town",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luton town",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtic transfer target next move",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11297,15 +11414,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-24",
       "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sports today",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
       "published": "Thu, 24 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -20694,24 +20802,6 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sa-w vs indw",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sa-w vs indw",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -46892,15 +46982,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "efc",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
