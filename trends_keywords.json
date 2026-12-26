@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T16:31:10.110455+00:00",
-  "total": 6597,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-26T17:01:12.339668+00:00",
+  "total": 6611,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3466,7 +3466,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "10000+",
+      "traffic": "20000+",
       "published": "Sat, 26 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3576,6 +3576,150 @@
       "last_seen": "2026-12-26",
       "traffic": "5000+",
       "published": "Sat, 26 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ludwig",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luton town fc",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull vs liverpool",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "black clover final season announcement",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jon gruden",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kaley cuoco",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is chase brown playing today",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south africa vs india",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtic fixtures",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manxman wave heights return douglas",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sale vs gloucester",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "noah sadiki",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gakpo",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tribute",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barcola",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football league one",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6968,15 +7112,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "traffic": "10000+",
-      "published": "Fri, 25 Dec 2026 08:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ludwig",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -22988,15 +23123,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "luton town fc",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
