@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T22:01:10.445224+00:00",
-  "total": 6741,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-26T22:31:11.439608+00:00",
+  "total": 6756,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -5131,7 +5131,7 @@
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5241,6 +5241,159 @@
       "last_seen": "2026-12-26",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "national lottery lotto results",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taskmaster",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lightning vs panthers",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick sirianni",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steelers lineup changes before panthers",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pelicans vs nets",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "game of thrones",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mike tyson",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spencer shrader",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west weeks",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marshall vs central mi",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amitabh bachchan",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who wants to be a millionaire",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boxing day tsunami",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rayan cherki",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessie buckley",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emily in paris cast",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -53313,15 +53466,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "national lottery lotto results",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "scott mctominay",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -54912,15 +55056,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 02:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "taskmaster",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
