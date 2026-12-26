@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T18:01:10.465597+00:00",
-  "total": 6640,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-26T18:31:11.252121+00:00",
+  "total": 6654,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3889,7 +3889,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3999,6 +3999,168 @@
       "last_seen": "2026-12-26",
       "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cher",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "impuesto",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meryl streep",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alexis mac allister",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessica biel",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "walter payton",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deportation",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "air france boeing 777",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nick benedetto",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "50000+",
+      "published": "Sat, 26 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kilmarnock vs rangers",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amazon action movie streaming success",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jo frost",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sophie cunningham omitted viral list",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frimpong",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wizards vs trail blazers",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "air france boeing 777",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rangers",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isak",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39138,15 +39300,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "cher",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "helen skelton",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -41983,15 +42136,6 @@
     },
     {
       "keyword": "xbox game pass",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "impuesto",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
@@ -48588,15 +48732,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "meryl streep",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "thunderball results euromillions",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -51928,15 +52063,6 @@
     },
     {
       "keyword": "munoz",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "alexis mac allister",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
