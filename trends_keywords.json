@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T07:31:12.752759+00:00",
-  "total": 6402,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-26T08:01:11.071038+00:00",
+  "total": 6407,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1405,7 +1405,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-26",
-      "traffic": "20000+",
+      "traffic": "50000+",
       "published": "Fri, 25 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1423,7 +1423,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-26",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Fri, 25 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1443,6 +1443,96 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sa vs eng",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tesla",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "racing post",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kick",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "noah jupe",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seattle mariners",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is aldi open today",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is next open on boxing day",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tot",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -42990,15 +43080,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sa vs eng",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "2000+",
-      "published": "Wed, 16 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "abc7",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -46941,15 +47022,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "tesla",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jarred shaw",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -50406,15 +50478,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "the rookie",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "hailey bieber",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -52212,15 +52275,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "racing post",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -54336,15 +54390,6 @@
       "last_seen": "2026-12-15",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kick",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "2000+",
-      "published": "Mon, 14 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
