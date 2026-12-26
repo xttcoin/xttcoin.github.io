@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T14:31:13.178188+00:00",
-  "total": 6540,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-26T15:01:12.732879+00:00",
+  "total": 6560,
+  "new_count": 20,
+  "update_count": 0,
   "failed_countries": [],
   "keywords": [
     {
@@ -3009,6 +3009,186 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is the stock market open today",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtic vs motherwell",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football today on tv",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthropic",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wolves vs swansea",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west ham vs norwich city",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stoke city vs wrexham",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipswich town vs brentford",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rasean dinkins",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "king charles prince louis christmas",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "notts county vs cambridge united",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peterborough vs wycombe",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stevenage vs reading",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dragons vs cardiff rugby",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunfermline athletic vs raith rovers",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tranmere vs accrington stanley",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mk dons vs leyton orient",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "british airways stewardess compensation tribunal",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barnet vs colchester",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scunthorpe vs altrincham",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
