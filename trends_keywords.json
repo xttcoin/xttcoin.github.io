@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T22:31:11.439608+00:00",
-  "total": 6756,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-26T23:01:09.070647+00:00",
+  "total": 6765,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -5266,7 +5266,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5284,7 +5284,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5293,7 +5293,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Sat, 26 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5394,6 +5394,123 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "inbetweeners",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traitors",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "line of duty season 7",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockstar games",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "streaming movies",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boye mafe",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessica simpson",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al golden",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ginny and georgia season 4 release date",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "southern georgia floods",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox game pass january 2027",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tsunami 2004",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz vs pacers",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5529,15 +5646,6 @@
       "last_seen": "2026-12-25",
       "traffic": "2000+",
       "published": "Thu, 24 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "inbetweeners",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8655,15 +8763,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "traitors",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 08:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "earthquake san ramon",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -9848,15 +9947,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 12:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "line of duty season 7",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
       "published": "Fri, 25 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -55020,15 +55110,6 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rockstar games",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 01:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
