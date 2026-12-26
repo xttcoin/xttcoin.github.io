@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T09:01:26.888990+00:00",
-  "total": 6423,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-26T09:31:10.336294+00:00",
+  "total": 6429,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1450,7 +1450,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-26",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1567,7 +1567,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1675,7 +1675,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-26",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1722,6 +1722,78 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roberto fernández",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "talksport 2",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "j.t. realmuto phillies angels deal",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joao pedro",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "calima lanzarote weather",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heavyweight",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marques ackerman",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9081,15 +9153,6 @@
       "keyword": "pittsburgh weather",
       "country": "US",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "roberto fernández",
-      "country": "GB",
-      "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 02:20:00 -0800",
@@ -39099,15 +39162,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Fri, 18 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "talksport 2",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
