@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T06:01:11.338452+00:00",
-  "total": 6396,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-26T06:31:10.931801+00:00",
+  "total": 6398,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -1297,7 +1297,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 25 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1317,6 +1317,42 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trafford centre",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seth meyers",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charles bassey",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tfl",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8318,15 +8354,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "trafford centre",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -38433,15 +38460,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "seth meyers",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
