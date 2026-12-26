@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T20:01:11.280291+00:00",
-  "total": 6683,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-26T20:31:09.975652+00:00",
+  "total": 6700,
+  "new_count": 17,
+  "update_count": 3,
   "failed_countries": [],
   "keywords": [
     {
@@ -4465,7 +4465,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Sat, 26 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4539,6 +4539,168 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "erling haaland",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tornado warning",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samaje perine",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "haaland",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bengals injury report",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will riley",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "khory spruill",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rhamondre stevenson injury",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nico gonzalez",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cliff booth movie",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zendaya",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donnarumma",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sisters in arms",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elliot anderson",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matias fernandez-pardo",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newcastle manager",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rufus sewell",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim min su",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38171,15 +38333,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 08:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "erling haaland",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
