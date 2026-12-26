@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T15:01:12.732879+00:00",
-  "total": 6560,
-  "new_count": 20,
-  "update_count": 0,
+  "updated_at": "2026-12-26T15:31:36.615557+00:00",
+  "total": 6575,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3016,7 +3016,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3025,7 +3025,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3189,6 +3189,159 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alejandro balde",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dan lawrence",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthropic ai biology hypotheses criticism",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "indonesia",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bill parcells",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "20000+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simple flying",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ted danson",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leicester city vs afc wimbledon",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marshall football",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtic score today",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james maddison",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boreham wood vs wealdstone",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrogate town vs fc halifax town",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south shields fc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "glentoran vs linfield",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "worcester vs cornish pirates",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "yeovil town vs sutton united",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25710,15 +25863,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "alejandro balde",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kelly morrison",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -35013,15 +35157,6 @@
       "last_seen": "2026-12-19",
       "traffic": "500+",
       "published": "Sat, 19 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dan lawrence",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
