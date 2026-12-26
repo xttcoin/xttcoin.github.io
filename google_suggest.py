@@ -1,332 +1,550 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""Google Autocomplete 长尾关键词采集器。pip install requests"""
 
 import argparse
 import csv
 import json
-import random
-import re
+import os
 import subprocess
 import time
-from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
 
-API = "https://suggestqueries.google.com/complete/search"
 
+# =========================
+# 配置
+# =========================
 
-def norm(s):
-    return re.sub(r"\s+", " ", str(s)).strip().casefold()
-
-
-def read_seeds(path):
-    p = Path(path)
-    if not p.exists():
-        raise FileNotFoundError(f"找不到 {path}。请创建文件，每行写一个种子关键词。")
-    result, seen = [], set()
-    for line in p.read_text(encoding="utf-8-sig").splitlines():
-        s = line.strip()
-        if s and not s.startswith("#") and norm(s) not in seen:
-            result.append(s)
-            seen.add(norm(s))
-    return result
-
-
-def load_old(path):
-    p = Path(path)
-    if not p.exists():
-        return {}
-    try:
-        data = json.loads(p.read_text(encoding="utf-8"))
-        rows = data.get("keywords", []) if isinstance(data, dict) else data
-    except (OSError, ValueError):
-        print(f"警告：旧文件 {path} 无法读取，将创建新文件。")
-        return {}
-    old = {}
-    if isinstance(rows, list):
-        for row in rows:
-            if isinstance(row, str):
-                word, record = row.strip(), {"keyword": row.strip(), "seed": ""}
-            elif isinstance(row, dict):
-                word = str(row.get("keyword", "")).strip()
-                record = row
-            else:
-                continue
-            if word:
-                old.setdefault(norm(word), record)
-    return old
-
-
-def load_processed_seeds(path):
-    """读取已处理 seed 及其已成功完成的查询，避免重复请求。"""
-    p = Path(path)
-    if not p.exists():
-        return {}
-    try:
-        data = json.loads(p.read_text(encoding="utf-8"))
-        rows = data.get("processed_seeds", {}) if isinstance(data, dict) else {}
-        if not isinstance(rows, dict):
-            return {}
-        result = {}
-        for key, value in rows.items():
-            if isinstance(value, dict):
-                result[norm(key)] = {
-                    "seed": str(value.get("seed") or key),
-                    "completed": bool(value.get("completed", False)),
-                    "completed_queries": list(value.get("completed_queries", [])),
-                }
-        return result
-    except (OSError, ValueError) as e:
-        print(f"警告：历史 seed 文件 {path} 无法读取：{e}；将创建新文件。")
-        return {}
-
-
-def save_processed_seeds(path, processed):
-    """原子保存 seed 处理进度；每次成功请求后都会调用。"""
-    p = Path(path)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    payload = {
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "total": len(processed),
-        "processed_seeds": processed,
-    }
-    tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(p)
-
-
-def suggest(session, query, hl, gl, timeout):
-    r = session.get(
-        API,
-        params={"client": "firefox", "q": query, "hl": hl, "gl": gl},
-        headers={"User-Agent": "Mozilla/5.0"},
-        timeout=timeout,
-    )
-    r.raise_for_status()
-    data = r.json()
-    if isinstance(data, list) and len(data) > 1 and isinstance(data[1], list):
-        return [x.strip() for x in data[1] if isinstance(x, str) and x.strip()]
-    return []
-
-
-def save(path, records, gl, hl):
-    payload = {
-        "source": "Google Autocomplete",
-        "country": gl,
-        "language": hl,
-        "updated_at": datetime.now(timezone.utc).isoformat(),
-        "total": len(records),
-        "keywords": records,
-    }
-    p = Path(path)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    tmp.replace(p)
-
-
-def save_csv(path, records):
-    p = Path(path)
-    p.parent.mkdir(parents=True, exist_ok=True)
-    with p.open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=["keyword", "seed", "collected_at", "source"])
-        writer.writeheader()
-        writer.writerows({
-            "keyword": x.get("keyword", ""),
-            "seed": x.get("seed", ""),
-            "collected_at": x.get("collected_at", ""),
-            "source": x.get("source", "google_autocomplete"),
-        } for x in records)
-
-
-def git_checkpoint(files, branch="master"):
-    """将当前检查点提交并推送到 GitHub；要求 Actions checkout 已配置持久化凭据。"""
-    subprocess.run(["git", "add", "--", *files], check=True)
-    diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
-    if diff.returncode == 0:
-        print("Git 检查点：没有文件变化，无需提交。")
-        return
-    if diff.returncode != 1:
-        raise RuntimeError("检查暂存区变化失败。")
-
-    subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
-    subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
-    subprocess.run(["git", "commit", "-m", "Update Google suggestions checkpoint"], check=True)
-    subprocess.run(["git", "fetch", "origin", branch], check=True)
-    subprocess.run(["git", "rebase", f"origin/{branch}"], check=True)
-    subprocess.run(["git", "push", "origin", f"HEAD:{branch}"], check=True)
-    print("Git 检查点：已成功推送到 GitHub。")
-
-
-TRENDS_URL = (
+SEED_URL = (
     "https://raw.githubusercontent.com/xttcoin/"
     "xttcoin.github.io/refs/heads/master/trends_keywords.json"
 )
 
+OUTPUT_DIR = "google_suggestions"
+PROCESSED_FILE = "google_suggestions_processed_seeds.json"
 
-def read_seeds_from_url(url):
-    response = requests.get(
-        url,
-        timeout=30,
-        headers={"User-Agent": "Mozilla/5.0"}
+MAX_DEPTH = 2
+MAX_PER_KEYWORD = 10
+SHARD_SIZE = 10000
+
+GOOGLE_SUGGEST_URL = (
+    "https://suggestqueries.google.com/complete/search"
+)
+
+session = requests.Session()
+session.headers.update({
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
     )
+})
+
+
+# =========================
+# 读取 Seed
+# =========================
+
+def load_seeds():
+    print("正在读取 Seed...")
+
+    response = session.get(SEED_URL, timeout=30)
     response.raise_for_status()
 
     data = response.json()
 
-    # 兼容 {"keywords": [...]} 和直接的数组格式
-    rows = data.get("keywords", []) if isinstance(data, dict) else data
+    if isinstance(data, dict):
+        data = data.get("keywords", [])
 
     seeds = []
-    seen = set()
 
-    for item in rows:
+    for item in data:
         if isinstance(item, str):
-            word = item.strip()
+            keyword = item
         elif isinstance(item, dict):
-            word = str(
+            keyword = (
                 item.get("keyword")
                 or item.get("query")
                 or item.get("title")
-                or ""
-            ).strip()
+            )
         else:
             continue
 
-        key = norm(word)
+        if keyword:
+            keyword = str(keyword).strip()
+            if keyword:
+                seeds.append(keyword)
 
-        if word and key not in seen:
-            seen.add(key)
-            seeds.append(word)
+    return list(dict.fromkeys(seeds))
 
-    return seeds
 
-def main():
-    ap = argparse.ArgumentParser(description="采集 Google 自动补全长尾关键词")
-    ap.add_argument("--input", default="seeds.txt", help="每行一个种子关键词")
-    ap.add_argument("--output", default="google_suggestions.json")
-    ap.add_argument("--csv", default="google_suggestions.csv")
-    ap.add_argument("--processed-seeds", default="google_suggestions_processed_seeds.json",
-                    help="已处理 seed 的历史记录，避免重复调用")
-    ap.add_argument("--gl", default="US", help="国家代码：US/GB/JP/CN 等")
-    ap.add_argument("--hl", default="en", help="语言：en/zh-CN/ja 等")
-    ap.add_argument("--alphabet", default="abcdefghijklmnopqrstuvwxyz0123456789")
-    ap.add_argument("--question-words", action="store_true",
-                    help="额外查询 how/what/best/price 等词组")
-    ap.add_argument("--delay", type=float, default=1.0, help="请求间隔秒数")
-    ap.add_argument("--timeout", type=int, default=20)
-    ap.add_argument("--max-seeds", type=int, default=0, help="最多处理种子数，0=全部")
-    ap.add_argument("--commit-every", type=int, default=50, help="每完成多少个 seed 自动提交并 Push，默认 50；0 表示只在结束时提交")
-    ap.add_argument("--branch", default="master", help="GitHub 目标分支，默认 master")
-    args = ap.parse_args()
+# =========================
+# 历史记录
+# =========================
 
-    seeds = read_seeds_from_url(TRENDS_URL)
-    processed_seeds = load_processed_seeds(args.processed_seeds)
-    original_seed_count = len(seeds)
-    seeds = [seed for seed in seeds
-             if not processed_seeds.get(norm(seed), {}).get("completed", False)]
-    if args.max_seeds:
-        seeds = seeds[:args.max_seeds]
-    if not seeds:
-        print(f"没有新 seed。源文件共 {original_seed_count} 个，历史已完成 {len(processed_seeds)} 个。")
+def load_history():
+    if not os.path.exists(PROCESSED_FILE):
+        return set(), set()
+
+    try:
+        with open(PROCESSED_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        return (
+            set(data.get("processed_seeds", [])),
+            set(data.get("processed_queries", []))
+        )
+
+    except Exception as e:
+        print(f"历史记录读取失败: {e}")
+        return set(), set()
+
+
+def save_history(processed_seeds, processed_queries):
+    data = {
+        "processed_seeds": sorted(processed_seeds),
+        "processed_queries": sorted(processed_queries)
+    }
+
+    temp = PROCESSED_FILE + ".tmp"
+
+    with open(temp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+
+    os.replace(temp, PROCESSED_FILE)
+
+
+# =========================
+# JSON 分片管理
+# =========================
+
+class KeywordShards:
+
+    def __init__(self, directory, shard_size):
+        self.directory = Path(directory)
+        self.shard_size = shard_size
+
+        self.directory.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        self.shards = {}
+        self.keywords = set()
+
+        self.load_all()
+
+    def load_all(self):
+        files = sorted(
+            self.directory.glob("*.json")
+        )
+
+        for file in files:
+            try:
+                with open(file, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+
+                if not isinstance(data, list):
+                    continue
+
+                shard_number = int(file.stem)
+
+                values = []
+
+                for item in data:
+                    if not isinstance(item, str):
+                        continue
+
+                    keyword = item.strip()
+
+                    if not keyword or keyword in self.keywords:
+                        continue
+
+                    values.append(keyword)
+                    self.keywords.add(keyword)
+
+                self.shards[shard_number] = values
+
+            except Exception as e:
+                print(f"读取分片失败 {file}: {e}")
+                raise
+
+        # 按文件编号整理
+        self.shards = dict(sorted(self.shards.items()))
+
+        print(f"已有关键词: {len(self.keywords)}")
+        print(f"已有分片文件: {len(self.shards)}")
+
+    def add(self, keyword):
+        keyword = keyword.strip()
+
+        if not keyword or keyword in self.keywords:
+            return False
+
+        # 找到最后一个未满的分片
+        shard_number = None
+
+        for number in sorted(self.shards.keys(), reverse=True):
+            if len(self.shards[number]) < self.shard_size:
+                shard_number = number
+                break
+
+        # 没有可用分片，创建新分片
+        if shard_number is None:
+            shard_number = (
+                max(self.shards.keys(), default=0) + 1
+            )
+
+            self.shards[shard_number] = []
+
+        self.shards[shard_number].append(keyword)
+        self.keywords.add(keyword)
+
+        return True
+
+    def save(self):
+        for number, values in self.shards.items():
+
+            filename = (
+                self.directory /
+                f"{number:03d}.json"
+            )
+
+            temp = str(filename) + ".tmp"
+
+            with open(temp, "w", encoding="utf-8") as f:
+                json.dump(
+                    values,
+                    f,
+                    ensure_ascii=False,
+                    indent=2
+                )
+
+            os.replace(temp, filename)
+
+    def migrate_legacy_file(self, filename):
+        """
+        将旧版 google_suggestions.json
+        自动迁移到分片目录。
+        """
+
+        old_file = Path(filename)
+
+        if not old_file.exists():
+            return
+
+        print("发现旧版关键词文件，开始迁移...")
+
+        with open(old_file, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        if isinstance(data, list):
+            for item in data:
+                if isinstance(item, str):
+                    self.add(item)
+
+        self.save()
+
+        # 迁移成功后删除旧版大文件
+        old_file.unlink()
+
+        print("旧版文件已迁移并清理。")
+
+
+# =========================
+# Google Suggest
+# =========================
+
+def google_suggest(keyword, country, language):
+    params = {
+        "client": "firefox",
+        "q": keyword,
+        "gl": country,
+        "hl": language
+    }
+
+    for attempt in range(3):
+        try:
+            response = session.get(
+                GOOGLE_SUGGEST_URL,
+                params=params,
+                timeout=20
+            )
+
+            response.raise_for_status()
+
+            data = response.json()
+
+            if len(data) < 2:
+                return []
+
+            suggestions = data[1]
+
+            results = []
+
+            for item in suggestions:
+                if isinstance(item, str):
+                    item = item.strip()
+
+                    if item:
+                        results.append(item)
+
+            return list(dict.fromkeys(results))[
+                :MAX_PER_KEYWORD
+            ]
+
+        except Exception as e:
+            print(
+                f"请求失败 {keyword}: "
+                f"{attempt + 1}/3: {e}"
+            )
+
+            if attempt < 2:
+                time.sleep(3)
+
+    return None
+
+
+# =========================
+# Git 自动提交
+# =========================
+
+def run_git(command):
+    result = subprocess.run(
+        command,
+        capture_output=True,
+        text=True
+    )
+
+    if result.returncode != 0:
+        print(result.stdout)
+        print(result.stderr)
+
+        raise RuntimeError(
+            "Git 命令失败: " + " ".join(command)
+        )
+
+    return result.stdout.strip()
+
+
+def git_checkpoint(branch):
+    print("\n开始提交到 GitHub...")
+
+    run_git([
+        "git", "config",
+        "user.name",
+        "github-actions[bot]"
+    ])
+
+    run_git([
+        "git", "config",
+        "user.email",
+        "41898282+github-actions[bot]@users.noreply.github.com"
+    ])
+
+    run_git([
+        "git", "add", "-A",
+        OUTPUT_DIR,
+        PROCESSED_FILE
+    ])
+
+    status = subprocess.run(
+        ["git", "diff", "--cached", "--quiet"]
+    )
+
+    if status.returncode == 0:
+        print("没有新的文件需要提交")
         return
 
-    existing = load_old(args.output)
-    session = requests.Session()
-    added, failed, requests_count = 0, 0, 0
-    stamp = datetime.now(timezone.utc).isoformat()
-    completed_since_push = 0
-    checkpoint_files = [args.output, args.csv, args.processed_seeds]
-    modifiers = ["how", "what", "why", "when", "where", "which",
-                 "best", "top", "review", "price", "vs", "near me"]
+    run_git([
+        "git", "commit",
+        "-m", "Update Google Suggest keyword shards"
+    ])
 
-    print(f"源 seed：{original_seed_count}；本次待处理：{len(seeds)}；已完成 seed：{sum(1 for x in processed_seeds.values() if x.get('completed'))}；历史关键词：{len(existing)}")
-    for i, seed in enumerate(seeds, 1):
-        queries = [seed] + [f"{seed} {c}" for c in args.alphabet]
-        if args.question_words:
-            queries += [f"{seed} {m}" for m in modifiers]
-        queries = list(dict.fromkeys(queries))
+    run_git([
+        "git", "fetch", "origin", branch
+    ])
 
-        seed_key = norm(seed)
-        state = processed_seeds.setdefault(seed_key, {
-            "seed": seed,
-            "completed": False,
-            "completed_queries": [],
-        })
-        completed_queries = set(state.get("completed_queries", []))
-        print(f"\n[{i}/{len(seeds)}] {seed}")
+    run_git([
+        "git", "rebase", f"origin/{branch}"
+    ])
 
-        seed_failed = False
-        for j, query in enumerate(queries, 1):
-            # 已成功调用过的 query 不再重复请求；失败的 query 下次运行会重试。
-            if query in completed_queries:
-                print(f"  {j}/{len(queries)} 跳过已完成：{query}")
-                continue
+    run_git([
+        "git", "push", "origin", f"HEAD:{branch}"
+    ])
 
-            requests_count += 1
-            try:
-                words = suggest(session, query, args.hl, args.gl, args.timeout)
-                fresh = 0
-                for word in words:
-                    key = norm(word)
-                    if key and key not in existing:
-                        existing[key] = {
-                            "keyword": word,
-                            "seed": seed,
-                            "collected_at": stamp,
-                            "source": "google_autocomplete",
-                        }
-                        added += 1
-                        fresh += 1
+    print("GitHub Push 成功！")
 
-                # 成功响应后立即记录该 query，防止中途退出后重复调用。
-                completed_queries.add(query)
-                state["completed_queries"] = sorted(completed_queries)
-                print(f"  {j}/{len(queries)} {query}: {len(words)} 条建议，新增 {fresh}")
 
-                rows = sorted(existing.values(), key=lambda x: norm(x.get("keyword", "")))
-                save(args.output, rows, args.gl, args.hl)
-                save_processed_seeds(args.processed_seeds, processed_seeds)
+# =========================
+# 递归采集
+# =========================
 
-            except (requests.RequestException, ValueError) as e:
-                failed += 1
-                seed_failed = True
-                print(f"  请求失败：{query}：{e}")
+def collect_seed(
+    seed,
+    shards,
+    processed_queries,
+    country,
+    language,
+    delay
+):
+    print(f"\n开始 Seed: {seed}")
 
-            if args.delay > 0:
-                time.sleep(args.delay + random.uniform(0, min(0.3, args.delay)))
+    queue = [(seed, 0)]
+    scheduled = {seed}
 
-        # 只有该 seed 的所有 query 都成功完成，才标记整个 seed 完成。
-        if not seed_failed and all(query in completed_queries for query in queries):
-            state["completed"] = True
-            state["seed"] = seed
-            save_processed_seeds(args.processed_seeds, processed_seeds)
-            completed_since_push += 1
-            print(f"  seed 已保存为完成状态：{seed}")
-            if args.commit_every > 0 and completed_since_push >= args.commit_every:
-                current_rows = sorted(existing.values(), key=lambda x: norm(x.get("keyword", "")))
-                save(args.output, current_rows, args.gl, args.hl)
-                save_csv(args.csv, current_rows)
-                git_checkpoint(checkpoint_files, args.branch)
-                completed_since_push = 0
-        else:
-            state["completed"] = False
-            save_processed_seeds(args.processed_seeds, processed_seeds)
-            print(f"  seed 尚未全部完成；下次只重试失败的 query：{seed}")
+    while queue:
+        keyword, depth = queue.pop(0)
 
-    rows = sorted(existing.values(), key=lambda x: norm(x.get("keyword", "")))
-    save(args.output, rows, args.gl, args.hl)
-    save_csv(args.csv, rows)
-    # 正常结束时，把不足一个 50-seed 批次的剩余进度也推送。
-    git_checkpoint(checkpoint_files, args.branch)
+        if depth >= MAX_DEPTH:
+            continue
 
-    print("\n完成！")
-    print(f"本次新增：{added}；累计去重：{len(rows)}；请求：{requests_count}；失败：{failed}")
-    print(f"JSON：{Path(args.output).resolve()}")
-    print(f"CSV：{Path(args.csv).resolve()}")
-    print(f"Seed 历史：{Path(args.processed_seeds).resolve()}")
+        if keyword in processed_queries:
+            continue
+
+        print(f"查询深度 {depth}: {keyword}")
+
+        suggestions = google_suggest(
+            keyword,
+            country,
+            language
+        )
+
+        if suggestions is None:
+            print(f"请求失败，稍后重试: {keyword}")
+            return False
+
+        # 成功调用后标记查询完成
+        processed_queries.add(keyword)
+
+        for suggestion in suggestions:
+
+            if shards.add(suggestion):
+                print(f"  + {suggestion}")
+
+            if (
+                depth + 1 < MAX_DEPTH
+                and suggestion not in processed_queries
+                and suggestion not in scheduled
+            ):
+                queue.append(
+                    (suggestion, depth + 1)
+                )
+
+                scheduled.add(suggestion)
+
+        # 每次查询成功后立即保存本地进度
+        shards.save()
+
+        time.sleep(delay)
+
+    return True
+
+
+# =========================
+# 主程序
+# =========================
+
+def main():
+
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument("--output-dir", default=OUTPUT_DIR)
+    parser.add_argument("--processed-seeds", default=PROCESSED_FILE)
+    parser.add_argument("--legacy-json", default="google_suggestions.json")
+    parser.add_argument("--gl", default="US")
+    parser.add_argument("--hl", default="en")
+    parser.add_argument("--delay", type=float, default=1)
+    parser.add_argument("--commit-every", type=int, default=50)
+    parser.add_argument("--branch", default="master")
+    parser.add_argument("--shard-size", type=int, default=SHARD_SIZE)
+
+    args = parser.parse_args()
+
+    if args.shard_size < 1:
+        parser.error("--shard-size 必须大于 0")
+
+    if args.commit_every < 0:
+        parser.error("--commit-every 不能小于 0")
+
+    global OUTPUT_DIR, PROCESSED_FILE
+
+    OUTPUT_DIR = args.output_dir
+    PROCESSED_FILE = args.processed_seeds
+
+    shards = KeywordShards(
+        OUTPUT_DIR,
+        args.shard_size
+    )
+
+    # 兼容并迁移旧版单文件
+    shards.migrate_legacy_file(args.legacy_json)
+
+    seeds = load_seeds()
+
+    processed_seeds, processed_queries = load_history()
+
+    print(f"Seed 总数: {len(seeds)}")
+    print(f"已完成 Seed: {len(processed_seeds)}")
+    print(f"已调用查询: {len(processed_queries)}")
+
+    completed_count = 0
+
+    for index, seed in enumerate(seeds, 1):
+
+        if seed in processed_seeds:
+            print(f"[跳过] {seed}")
+            continue
+
+        print(f"\nSeed 进度: {index}/{len(seeds)}")
+
+        success = collect_seed(
+            seed,
+            shards,
+            processed_queries,
+            args.gl,
+            args.hl,
+            args.delay
+        )
+
+        if not success:
+            # 保存当前已经成功取得的关键词和查询记录
+            shards.save()
+            save_history(
+                processed_seeds,
+                processed_queries
+            )
+            continue
+
+        processed_seeds.add(seed)
+
+        shards.save()
+
+        save_history(
+            processed_seeds,
+            processed_queries
+        )
+
+        completed_count += 1
+
+        if (
+            args.commit_every > 0
+            and completed_count % args.commit_every == 0
+        ):
+            git_checkpoint(args.branch)
+
+    # 结束时保存剩余进度
+    shards.save()
+
+    save_history(
+        processed_seeds,
+        processed_queries
+    )
+
+    git_checkpoint(args.branch)
+
+    print("\n采集完成！")
+    print(f"关键词总数: {len(shards.keywords)}")
+    print(f"分片文件数: {len(shards.shards)}")
+    print(f"已完成 Seed: {len(processed_seeds)}")
 
 
 if __name__ == "__main__":
