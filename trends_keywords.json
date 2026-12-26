@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T08:01:11.071038+00:00",
-  "total": 6407,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-26T08:26:50.036071+00:00",
+  "total": 6418,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -1423,7 +1423,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-26",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Fri, 25 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1450,7 +1450,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1486,7 +1486,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-26",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1533,6 +1533,114 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ollie robinson",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial intelligence",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ascendia online codes",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "x-men",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "911",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barry",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football on tv today",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard eckersley",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "artificial intelligence",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espncricinfo",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "100+",
+      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kellie bright on danny dyer",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "20000+",
+      "published": "Fri, 25 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football on tv",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38901,15 +39009,6 @@
       "last_seen": "2026-12-18",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ollie robinson",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
