@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T03:01:08.317234+00:00",
-  "total": 6357,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-26T03:31:11.499952+00:00",
+  "total": 6362,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -831,6 +831,69 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuba",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-26",
+      "traffic": "5000+",
+      "published": "Fri, 25 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jsn",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "byron young",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers secret wars return explanation",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adam driver",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uss hershel woody williams",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "storm flooding",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "10000+",
+      "published": "Fri, 25 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18411,15 +18474,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "cuba",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sa-w vs indw",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -25967,15 +26021,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jsn",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
