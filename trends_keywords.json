@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T02:31:11.154068+00:00",
-  "total": 6351,
+  "updated_at": "2026-12-26T03:01:08.317234+00:00",
+  "total": 6357,
   "new_count": 6,
   "update_count": 14,
   "failed_countries": [],
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 25 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -748,7 +748,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -768,6 +768,69 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "white",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew tate",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "1000+",
+      "published": "Fri, 25 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scott caan",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "500+",
+      "published": "Fri, 25 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason myers",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ty okada",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chris shula",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "2000+",
+      "published": "Fri, 25 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quenton nelson",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "traffic": "200+",
+      "published": "Fri, 25 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6735,15 +6798,6 @@
       "last_seen": "2026-12-24",
       "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "white",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 17:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
