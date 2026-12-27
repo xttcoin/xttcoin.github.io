@@ -3,6 +3,7 @@ import csv
 import sys
 import html
 import json
+import subprocess
 from pathlib import Path
 from nltk.corpus import wordnet
 import nltk
@@ -339,6 +340,63 @@ def save_report(report, report_path):
         writer.writerows(report)
 
 
+
+def run_git(args, cwd):
+    """执行 Git 命令；失败时返回清晰错误，避免误报已推送。"""
+    result = subprocess.run(
+        ["git", *args], cwd=str(cwd), text=True,
+        stdout=subprocess.PIPE, stderr=subprocess.STDOUT
+    )
+    if result.returncode != 0:
+        raise RuntimeError(f"Git 命令失败：git {' '.join(args)}\n{result.stdout.strip()}")
+    return result.stdout.strip()
+
+
+def commit_and_push_outputs(html_path, report_path):
+    """每完成一篇文章，就提交并推送该篇 HTML 和关键词报告。"""
+    # 定位真正的 Git 仓库根目录，兼容 main.py 放在子目录。
+    try:
+        repo_root = Path(run_git(["rev-parse", "--show-toplevel"], BASE_DIR)).resolve()
+    except RuntimeError as exc:
+        raise RuntimeError(
+            "文章已保存到本地，但当前目录不是 Git 仓库，无法推送到 GitHub。\n"
+            "请在 GitHub Actions checkout 后运行，或在本地仓库目录运行。\n" + str(exc)
+        )
+
+    remote = run_git(["remote", "get-url", "origin"], repo_root)
+    if not remote:
+        raise RuntimeError("文章已保存到本地，但 Git 仓库没有 origin 远程地址，无法推送。")
+
+    # GitHub Actions 与普通本地 Git 均可使用；Actions 需要 checkout 持有写入凭据。
+    run_git(["config", "user.name", "github-actions[bot]"], repo_root)
+    run_git(["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], repo_root)
+
+    files = [html_path, report_path]
+    relative_files = []
+    for file_path in files:
+        if file_path.exists():
+            relative_files.append(str(file_path.resolve().relative_to(repo_root)))
+    if not relative_files:
+        print("没有可提交的输出文件。")
+        return
+
+    run_git(["add", "--", *relative_files], repo_root)
+    # 没有暂存区变更时，不创建空提交。
+    diff = subprocess.run(
+        ["git", "diff", "--cached", "--quiet"], cwd=str(repo_root)
+    )
+    if diff.returncode == 0:
+        print("Git：输出文件没有变化，无需重复提交。")
+        return
+    if diff.returncode != 1:
+        raise RuntimeError("检查 Git 暂存区状态失败。")
+
+    message = f"Add optimized HTML: {html_path.stem}"
+    run_git(["commit", "-m", message], repo_root)
+    # HEAD 会推送当前 checkout 的分支，适用于 master/main 等分支名。
+    output = run_git(["push", "origin", "HEAD"], repo_root)
+    print("GitHub 推送成功：" + (output or "; ".join(relative_files)))
+
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     print("加载 NLP 模型...")
@@ -378,11 +436,13 @@ def main():
         report_path = OUTPUT_DIR / f"{source_path.stem}_keyword_report.csv"
         save_html(result, html_path)
         save_report(report, report_path)
+        print(f"已保存 HTML：{html_path}")
+        # 每篇完成后立即独立提交并推送，后续文章失败也不会丢失已推送成果。
+        commit_and_push_outputs(html_path, report_path)
 
         included = sum(1 for item in report if item["included"])
         inserted = sum(1 for item in report if item["included"] and item["status"] == "段落内补充")
         print(f"计划包含：{target} | 成功包含：{included} | 新增融合：{inserted}")
-        print(f"已保存 HTML：{html_path}")
 
     print(f"\n全部处理结束。HTML 文件目录：{OUTPUT_DIR}")
 
