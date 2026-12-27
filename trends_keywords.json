@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T08:01:12.004385+00:00",
-  "total": 6900,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-27T08:31:28.212725+00:00",
+  "total": 6910,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1486,7 +1486,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1513,7 +1513,7 @@
       "country": "US",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1540,7 +1540,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1549,7 +1549,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1559,6 +1559,123 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "noah jupe",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamie smith",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester united transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snl tonight",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zac efron",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ai mathematics",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "windsor",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tiakola",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy burnham",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk euromillions jackpot winner christmas",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "money saving expert",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pension",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mohamed mounir",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2991,15 +3108,6 @@
       "last_seen": "2026-12-26",
       "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "noah jupe",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38562,15 +38670,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jamie smith",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kusal mendis",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -45156,15 +45255,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manchester united transfer news",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
