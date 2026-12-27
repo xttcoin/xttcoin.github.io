@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T07:31:13.081181+00:00",
-  "total": 6894,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-27T08:01:12.004385+00:00",
+  "total": 6900,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1396,7 +1396,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1479,6 +1479,87 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ubisoft",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lewis hamilton",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-27",
+      "traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "criminal minds",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "israeli military",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirsten dunst",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl football playoff picture",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "20000+",
+      "published": "Sat, 26 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fuel bound for cuba confiscated",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brian barry-murphy",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "national rail",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13746,15 +13827,6 @@
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Wed, 23 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ubisoft",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -33846,15 +33918,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lewis hamilton",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "powerball numbers last night",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -47685,15 +47748,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "criminal minds",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
