@@ -1,3 +1,4 @@
+
 name: Generate Sitemap
 
 on:
@@ -32,38 +33,74 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
+          from datetime import datetime, timezone
           from urllib.parse import quote
           import xml.etree.ElementTree as ET
 
           BASE_URL = "https://xttcoin.github.io"
           HTML_DIR = Path("output/optimized")
           SITEMAP_FILE = Path("sitemap.xml")
+
           NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
           ET.register_namespace("", NS)
 
-          root = ET.Element(f"{{{NS}}}urlset")
-          files = sorted(HTML_DIR.rglob("*.html")) if HTML_DIR.exists() else []
+          urlset = ET.Element(f"{{{NS}}}urlset")
 
-          for file in files:
-              relative_path = file.relative_to(Path.cwd()).as_posix()
-              encoded_path = quote(relative_path, safe="/-_.~")
-              url = f"{BASE_URL}/{encoded_path}"
-              entry = ET.SubElement(root, f"{{{NS}}}url")
-              ET.SubElement(entry, f"{{{NS}}}loc").text = url
+          html_files = sorted(
+              HTML_DIR.rglob("*.html")
+          ) if HTML_DIR.is_dir() else []
 
-          tree = ET.ElementTree(root)
+          for file in html_files:
+              # 直接使用相对路径，不再调用 relative_to()
+              relative_path = file.as_posix()
+
+              encoded_path = quote(
+                  relative_path,
+                  safe="/-_.~"
+              )
+
+              url = f"{BASE_URL.rstrip('/')}/{encoded_path}"
+
+              lastmod = datetime.fromtimestamp(
+                  file.stat().st_mtime,
+                  tz=timezone.utc
+              ).date().isoformat()
+
+              entry = ET.SubElement(
+                  urlset,
+                  f"{{{NS}}}url"
+              )
+
+              ET.SubElement(
+                  entry,
+                  f"{{{NS}}}loc"
+              ).text = url
+
+              ET.SubElement(
+                  entry,
+                  f"{{{NS}}}lastmod"
+              ).text = lastmod
+
+          tree = ET.ElementTree(urlset)
           ET.indent(tree, space="  ")
-          tree.write(SITEMAP_FILE, encoding="utf-8", xml_declaration=True)
 
-          print(f"Found {len(files)} HTML files")
-          print(f"Generated {SITEMAP_FILE}")
+          tree.write(
+              SITEMAP_FILE,
+              encoding="utf-8",
+              xml_declaration=True
+          )
+
+          print(f"HTML 文件数量：{len(html_files)}")
+          print(f"Sitemap 已生成：{SITEMAP_FILE}")
           PY
 
       - name: Commit and push sitemap
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add sitemap.xml
+
           if ! git diff --cached --quiet; then
             git commit -m "Update sitemap"
             git push origin HEAD:master
