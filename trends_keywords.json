@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-26T23:31:12.187170+00:00",
-  "total": 6780,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-27T00:01:13.067149+00:00",
+  "total": 6791,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "simon pegg",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox game pass january 2027",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "islanders vs bruins",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jacob elordi",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "türkiye",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark labbett",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samaje perine",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arbeloa",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dexter lawrence",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "minnesota vs ucf",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colts backup qb",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jets vs wild",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "storm",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "landon dupont",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lioness netflix",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denny hamlin",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bozoma saint john honeymoon fall",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tee higgins",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nets vs pelicans",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bristol harbourside marquee",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "lea seydoux",
       "country": "GB",
@@ -146,15 +326,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "simon pegg",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
       "published": "Fri, 25 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5487,15 +5658,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "xbox game pass january 2027",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tsunami 2004",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -5511,15 +5673,6 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "islanders vs bruins",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5597,51 +5750,6 @@
     {
       "keyword": "don coleman",
       "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jacob elordi",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "türkiye",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mark labbett",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "5000+",
-      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "samaje perine",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "arbeloa",
-      "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "200+",
@@ -33960,15 +34068,6 @@
       "last_seen": "2026-12-20",
       "traffic": "2000+",
       "published": "Sun, 20 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dexter lawrence",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
