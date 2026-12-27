@@ -37,7 +37,7 @@ jobs:
           from urllib.parse import quote
           import xml.etree.ElementTree as ET
 
-          BASE_URL = "https://xttcoin.github.io"
+          BASE_URL = "https://doggoog.com"
           HTML_DIR = Path("output/optimized")
           SITEMAP_FILE = Path("sitemap.xml")
 
