@@ -1,314 +1,296 @@
-import csv
-import json
 import re
+import csv
+import sys
+import html
+import json
 from pathlib import Path
-from collections import defaultdict
+from nltk.corpus import wordnet
+import nltk
+import spacy
 
 BASE_DIR = Path(__file__).resolve().parent
-
-# 关键词来源：支持根目录 google_suggestions.json，
-# 也支持 google_suggestions/001.json、002.json 等分片文件。
-KEYWORDS_FILE = BASE_DIR / "google_suggestions.json"
-KEYWORDS_DIR = BASE_DIR / "google_suggestions"
-
-# 文章来源：扫描 output/ 下的 txt、md、html 文件；
-# 自动跳过 output/optimized/，避免重复处理生成结果。
 ARTICLE_DIR = BASE_DIR / "output"
-OPTIMIZED_DIR = ARTICLE_DIR / "optimized"
-REPORT_FILE = OPTIMIZED_DIR / "keyword_report.csv"
+LEGACY_ARTICLE_FILE = BASE_DIR / "input" / "article.txt"
+KEYWORDS_JSON = BASE_DIR / "google_suggestions.json"
+KEYWORDS_SHARD_DIR = BASE_DIR / "google_suggestions"
+LEGACY_KEYWORDS_FILE = BASE_DIR / "input" / "keywords.txt"
+OUTPUT_DIR = BASE_DIR / "output" / "optimized"
 
-SUPPORTED_SUFFIXES = {".txt", ".md"}
+
+def initialize():
+    resources = [("corpora/wordnet", "wordnet"), ("corpora/omw-1.4", "omw-1.4")]
+    for path, package in resources:
+        try:
+            nltk.data.find(path)
+        except LookupError:
+            nltk.download(package, quiet=True)
+    try:
+        return spacy.load("en_core_web_sm")
+    except OSError:
+        print("缺少 spaCy 英文模型，请运行：python -m spacy download en_core_web_sm")
+        sys.exit(1)
 
 
 def normalize(text):
-    return re.sub(r"\s+", " ", str(text).lower()).strip()
-
-
-def keyword_pattern(keyword):
-    # 英文关键词按完整词边界匹配，避免把 cat 错认成 education 中的 cat。
-    escaped = re.escape(keyword.strip())
-    return re.compile(r"(?<![a-zA-Z0-9_])" + escaped + r"(?![a-zA-Z0-9_])", re.I)
+    return re.sub(r"\s+", " ", text.lower()).strip()
 
 
 def contains_keyword(text, keyword):
-    return bool(keyword_pattern(keyword).search(text))
+    pattern = r"(?<![a-zA-Z0-9_])" + re.escape(keyword) + r"(?![a-zA-Z0-9_])"
+    return bool(re.search(pattern, text, re.I))
 
 
-def extract_keywords(data):
-    """兼容 JSON 数组、{'keywords': [...]}、{'suggestions': [...]} 等格式。"""
-    if isinstance(data, list):
-        values = data
-    elif isinstance(data, dict):
-        values = []
-        for key in ("keywords", "suggestions", "data", "items"):
-            if isinstance(data.get(key), list):
-                values = data[key]
-                break
-        if not values:
-            # 兼容 {"keyword": "..."} 形式
-            if isinstance(data.get("keyword"), str):
-                values = [data["keyword"]]
-    else:
-        values = []
-
-    result = []
-    for item in values:
-        if isinstance(item, str):
-            value = item.strip()
-        elif isinstance(item, dict):
-            value = str(item.get("keyword") or item.get("query") or "").strip()
-        else:
+def _clean_keywords(items):
+    result, seen = [], set()
+    for item in items:
+        if not isinstance(item, str):
             continue
-
-        if value and len(value) <= 120:
-            result.append(value)
+        item = item.strip().strip('"').strip("'")
+        if not item:
+            continue
+        key = normalize(item)
+        if key and key not in seen:
+            seen.add(key)
+            result.append(item)
     return result
+
+
+def _read_keyword_json(path):
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    if isinstance(data, list):
+        return data
+    if isinstance(data, dict):
+        for key in ("keywords", "suggestions", "items"):
+            if isinstance(data.get(key), list):
+                return data[key]
+    return []
 
 
 def load_keywords():
-    files = []
-    if KEYWORDS_FILE.exists():
-        files.append(KEYWORDS_FILE)
-    if KEYWORDS_DIR.exists():
-        files.extend(sorted(KEYWORDS_DIR.glob("*.json")))
-
-    if not files:
-        raise FileNotFoundError(
-            "没有找到关键词文件。请放置 google_suggestions.json，"
-            "或将 001.json、002.json 等分片放入 google_suggestions/ 目录。"
-        )
-
-    result = []
-    seen = set()
-    for path in files:
-        try:
-            data = json.loads(path.read_text(encoding="utf-8-sig"))
-            values = extract_keywords(data)
-        except Exception as exc:
-            print(f"警告：读取关键词文件失败，已跳过 {path.name}：{exc}")
-            continue
-
-        for value in values:
-            key = normalize(value)
-            if key and key not in seen:
-                seen.add(key)
-                result.append(value)
-
-    if not result:
-        raise ValueError("关键词文件已找到，但没有读取到有效关键词。")
-    return result
+    collected = []
+    if KEYWORDS_JSON.exists():
+        collected.extend(_read_keyword_json(KEYWORDS_JSON))
+    if KEYWORDS_SHARD_DIR.exists():
+        for path in sorted(KEYWORDS_SHARD_DIR.glob("*.json")):
+            collected.extend(_read_keyword_json(path))
+    if not collected and LEGACY_KEYWORDS_FILE.exists():
+        collected.extend(LEGACY_KEYWORDS_FILE.read_text(encoding="utf-8-sig").splitlines())
+    keywords = _clean_keywords(collected)
+    if not keywords:
+        raise FileNotFoundError("没有读取到关键词。请提供 google_suggestions.json、google_suggestions/*.json 或 input/keywords.txt")
+    return keywords
 
 
 def load_articles():
-    if not ARTICLE_DIR.exists():
-        raise FileNotFoundError(f"文章目录不存在：{ARTICLE_DIR}")
-
+    supported = {".txt", ".md"}
+    files = []
+    if ARTICLE_DIR.exists():
+        files = sorted(p for p in ARTICLE_DIR.rglob("*")
+                       if p.is_file() and p.suffix.lower() in supported
+                       and OUTPUT_DIR not in p.parents)
+    if not files and LEGACY_ARTICLE_FILE.exists():
+        files = [LEGACY_ARTICLE_FILE]
+    if not files:
+        raise FileNotFoundError("output/ 中没有 .txt 或 .md 文章，也没有 input/article.txt")
     articles = []
-    for path in sorted(ARTICLE_DIR.rglob("*")):
-        if not path.is_file() or path.suffix.lower() not in SUPPORTED_SUFFIXES:
-            continue
-        try:
-            path.relative_to(OPTIMIZED_DIR)
-            continue
-        except ValueError:
-            pass
-
+    for path in files:
         content = path.read_text(encoding="utf-8-sig").strip()
         if content:
             articles.append((path, content))
-
-    if not articles:
-        raise ValueError(
-            f"在 {ARTICLE_DIR} 中没有找到非空的 txt 或 md 文章。"
-        )
     return articles
+
+
+def get_tokens(nlp, text):
+    doc = nlp(text)
+    return {t.lemma_.lower() for t in doc if t.is_alpha and not t.is_stop}
+
+
+def get_synonyms(words):
+    found = set()
+    for word in words:
+        for synset in wordnet.synsets(word):
+            for lemma in synset.lemmas():
+                value = lemma.name().replace("_", " ").lower()
+                if len(value) > 2:
+                    found.add(value)
+    return found
+
+
+def keyword_features(nlp, keyword):
+    words = get_tokens(nlp, keyword)
+    return {"words": words, "synonyms": get_synonyms(words)}
+
+
+def paragraph_score(paragraph, features, nlp):
+    p_words = get_tokens(nlp, paragraph)
+    words = features["words"]
+    if not words:
+        return 0.0
+    direct = len(words & p_words)
+    related = len(features["synonyms"] & p_words)
+    score = direct * 3 + related * 0.5
+    if len(words) > 1:
+        score += (direct / len(words)) * 2
+    return score
 
 
 def split_paragraphs(article):
     return [p.strip() for p in re.split(r"\n\s*\n", article) if p.strip()]
 
 
-def words(text):
-    return re.findall(r"[a-zA-Z0-9]+(?:['’-][a-zA-Z0-9]+)*", text.lower())
-
-
-def auto_keyword_target(article, keyword_count):
-    """
-    根据文章长度自动计算目标数量。
-    这是目标数量，不是每段固定数量；关键词库不足时以实际可用数量为上限。
-    """
-    word_count = len(words(article))
-
-    if word_count < 150:
-        target = 1
-    elif word_count < 400:
-        target = 2
-    elif word_count < 800:
-        target = 4
-    elif word_count < 1500:
-        target = 7
+def calculate_target(article, keywords):
+    """按文章长度自动确定本篇需要处理的关键词数量。"""
+    words = re.findall(r"\b[\w'-]+\b", article)
+    count = len(words)
+    if count < 150:
+        ratio = 0.01
+    elif count < 500:
+        ratio = 0.018
+    elif count < 1200:
+        ratio = 0.022
     else:
-        target = min(30, max(8, word_count // 150))
-
-    return min(target, keyword_count)
-
-
-def keyword_score(paragraph, keyword):
-    """简单、稳定的相关度排序；相关度只决定优先级，不再作为过滤门槛。"""
-    p = set(words(paragraph))
-    k = words(keyword)
-    if not k:
-        return 0.0
-
-    if contains_keyword(paragraph, keyword):
-        return 1000.0
-
-    overlap = sum(1 for token in set(k) if token in p)
-    coverage = overlap / max(1, len(set(k)))
-    phrase_bonus = 2.0 if len(k) > 1 and all(token in p for token in k) else 0.0
-    return coverage * 10 + phrase_bonus
+        ratio = 0.025
+    target = max(1, round(count * ratio)) if keywords else 0
+    return min(target, len(keywords))
 
 
-def choose_keywords(article, keywords, target):
-    already = [kw for kw in keywords if contains_keyword(article, kw)]
-    already_norm = {normalize(kw) for kw in already}
-
-    remaining_needed = max(0, target - len(already))
-    candidates = [kw for kw in keywords if normalize(kw) not in already_norm]
-
-    # 相关度高的优先；没有相关度的词也会进入候选队列，确保强制达到目标数量。
-    candidates.sort(
-        key=lambda kw: max(
-            (keyword_score(p, kw) for p in split_paragraphs(article)),
-            default=0.0
-        ),
-        reverse=True
-    )
-    selected = already + candidates[:remaining_needed]
-    return selected, already_norm
-
-
-def best_paragraph_index(paragraphs, keyword, loads):
-    scores = [keyword_score(p, keyword) for p in paragraphs]
-    # 相关度优先；相同相关度时分配给当前关键词较少的段落。
-    return max(
-        range(len(paragraphs)),
-        key=lambda i: (scores[i] - loads[i] * 0.7, -loads[i])
-    )
-
-
-def make_addition(keyword):
-    # 使用明确、语法完整的补充句；关键词保持原样，方便最终精确核验。
-    return f"This section also discusses {keyword}."
-
-
-def integrate_article(article, keywords):
-    paragraphs = split_paragraphs(article)
-    if not paragraphs:
-        return article, [], 0
-
-    target = auto_keyword_target(article, len(keywords))
-    selected, already_norm = choose_keywords(article, keywords, target)
-
-    assignments = defaultdict(list)
-    loads = [0] * len(paragraphs)
-
-    new_keywords = [
-        kw for kw in selected
-        if normalize(kw) not in already_norm
-    ]
-
-    for keyword in new_keywords:
-        index = best_paragraph_index(paragraphs, keyword, loads)
-        assignments[index].append(keyword)
-        loads[index] += 1
-
-    output_paragraphs = []
-    for index, paragraph in enumerate(paragraphs):
-        additions = assignments.get(index, [])
-        if additions:
-            # 分句插入在对应段落内部，不把关键词统一堆到全文末尾。
-            paragraph = paragraph.rstrip() + " " + " ".join(
-                make_addition(kw) for kw in additions
-            )
-        output_paragraphs.append(paragraph)
-
-    result = "\n\n".join(output_paragraphs)
-
-    # 最终核验：仅将确实出现在最终文章中的关键词计为成功。
-    report = []
-    for keyword in selected:
-        included = contains_keyword(result, keyword)
-        if normalize(keyword) in already_norm:
-            status = "原文已包含"
-        elif included:
-            status = "强制插入成功"
+def allocate_keywords(paragraphs, keywords, nlp, target):
+    assignments = {i: [] for i in range(len(paragraphs))}
+    pending = []
+    for keyword in keywords:
+        found = next((i for i, p in enumerate(paragraphs) if contains_keyword(p, keyword)), None)
+        if found is not None:
+            assignments[found].append({"keyword": keyword, "status": "原文已包含"})
         else:
-            status = "插入失败"
-        report.append({
-            "keyword": keyword,
-            "status": status,
-            "included": included
-        })
+            pending.append(keyword)
 
-    success_count = sum(1 for row in report if row["included"])
-    return result, report, success_count
+    # 已经在原文中的词也计入目标数量；新增词按相关度排序，达到目标即停止。
+    existing_count = sum(len(v) for v in assignments.values())
+    need = max(0, target - existing_count)
+    features = {k: keyword_features(nlp, k) for k in pending}
+    ranked = []
+    for keyword in pending:
+        scores = [paragraph_score(p, features[keyword], nlp) for p in paragraphs]
+        ranked.append((keyword, scores))
+    ranked.sort(key=lambda x: max(x[1], default=0), reverse=True)
+
+    for keyword, scores in ranked[:need]:
+        # 不设置段落容量上限；优先相关度高且当前分配较少的段落。
+        best = max(range(len(paragraphs)), key=lambda i: (scores[i] - len(assignments[i]) * 0.25, -len(assignments[i])))
+        assignments[best].append({"keyword": keyword, "status": "待融合"})
+    return assignments
+
+
+def build_integration_sentence(keywords):
+    if len(keywords) == 1:
+        return f"This section also considers {keywords[0]}."
+    if len(keywords) == 2:
+        joined = f"{keywords[0]} and {keywords[1]}"
+    else:
+        joined = ", ".join(keywords[:-1]) + f", and {keywords[-1]}"
+    return f"Related topics discussed here include {joined}."
+
+
+def integrate(paragraphs, assignments):
+    output, report = [], []
+    for index, paragraph in enumerate(paragraphs):
+        items = assignments[index]
+        existing = [x["keyword"] for x in items if x["status"] == "原文已包含"]
+        pending = [x["keyword"] for x in items if x["status"] == "待融合"]
+        if pending:
+            paragraph = paragraph.rstrip() + " " + build_integration_sentence(pending)
+        output.append(paragraph)
+        for keyword in existing:
+            report.append({"keyword": keyword, "status": "原文已包含", "paragraph": index + 1, "included": True})
+        for keyword in pending:
+            report.append({"keyword": keyword, "status": "段落内补充", "paragraph": index + 1, "included": contains_keyword(paragraph, keyword)})
+    return "\n\n".join(output), report
+
+
+def save_html(article_text, destination):
+    """保存完整、可直接用浏览器打开的 HTML 页面。"""
+    paragraphs = [p.strip() for p in article_text.split("\n\n") if p.strip()]
+    body = "\n".join(f"    <p>{html.escape(p)}</p>" for p in paragraphs)
+    document = f'''<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optimized Article</title>
+  <style>
+    body {{ max-width: 860px; margin: 40px auto; padding: 0 22px; color: #222; background: #fff; font: 17px/1.85 Arial, sans-serif; }}
+    article {{ overflow-wrap: anywhere; }}
+    p {{ margin: 0 0 1.25em; }}
+  </style>
+</head>
+<body>
+  <main><article>
+{body}
+  </article></main>
+</body>
+</html>
+'''
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    # 立即写入临时文件，再原子替换，避免中途失败留下半份 HTML。
+    temp = destination.with_suffix(destination.suffix + ".tmp")
+    temp.write_text(document, encoding="utf-8")
+    temp.replace(destination)
+
+
+def save_report(report, report_path):
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    with report_path.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=["keyword", "status", "paragraph", "included"])
+        writer.writeheader()
+        writer.writerows(report)
 
 
 def main():
-    OPTIMIZED_DIR.mkdir(parents=True, exist_ok=True)
-
-    print("正在读取关键词库……")
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    print("加载 NLP 模型...")
+    nlp = initialize()
+    print("读取关键词库和文章...")
     keywords = load_keywords()
-    print(f"读取到去重关键词：{len(keywords)}")
-
-    print("正在扫描文章……")
     articles = load_articles()
-    print(f"找到文章：{len(articles)} 篇")
-
-    all_report = []
-    total_target = 0
-    total_success = 0
-
+    print(f"关键词库数量：{len(keywords)}")
+    # 已生成对应 HTML 的文章视为完成；再次运行时自动跳过，避免重复融合。
+    pending_articles = []
+    skipped = 0
     for source_path, article in articles:
-        target = auto_keyword_target(article, len(keywords))
-        result, report, success = integrate_article(article, keywords)
+        html_path = OUTPUT_DIR / f"{source_path.stem}.html"
+        if html_path.exists():
+            skipped += 1
+            print(f"跳过已融合文章：{source_path.name}（{html_path.name} 已存在）")
+            continue
+        pending_articles.append((source_path, article))
 
-        relative = source_path.relative_to(ARTICLE_DIR)
-        output_path = OPTIMIZED_DIR / relative
-        output_path.parent.mkdir(parents=True, exist_ok=True)
-        output_path.write_text(result + "\n", encoding="utf-8")
+    print(f"发现文章：{len(articles)} 篇 | 已融合跳过：{skipped} 篇 | 本次待处理：{len(pending_articles)} 篇")
 
-        total_target += target
-        total_success += success
+    for number, (source_path, article) in enumerate(pending_articles, 1):
+        print(f"\n[{number}/{len(pending_articles)}] 正在处理：{source_path.name}")
+        paragraphs = split_paragraphs(article)
+        if not paragraphs:
+            print("跳过：文章内容为空")
+            continue
 
-        for row in report:
-            all_report.append({
-                "article": str(relative),
-                **row
-            })
+        target = calculate_target(article, keywords)
+        assignments = allocate_keywords(paragraphs, keywords, nlp, target)
+        result, report = integrate(paragraphs, assignments)
+        for item in report:
+            item["included"] = contains_keyword(result, item["keyword"])
 
-        print(
-            f"\n文章：{relative}\n"
-            f"计划包含：{target} | 成功包含：{success} | "
-            f"未包含：{max(0, target - success)}"
-        )
-        print(f"输出：{output_path}")
+        # 每篇文章融合完成后立即保存 HTML；下一篇失败不会影响已保存的文件。
+        html_path = OUTPUT_DIR / f"{source_path.stem}.html"
+        report_path = OUTPUT_DIR / f"{source_path.stem}_keyword_report.csv"
+        save_html(result, html_path)
+        save_report(report, report_path)
 
-    with REPORT_FILE.open("w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["article", "keyword", "status", "included"]
-        )
-        writer.writeheader()
-        writer.writerows(all_report)
+        included = sum(1 for item in report if item["included"])
+        inserted = sum(1 for item in report if item["included"] and item["status"] == "段落内补充")
+        print(f"计划包含：{target} | 成功包含：{included} | 新增融合：{inserted}")
+        print(f"已保存 HTML：{html_path}")
 
-    print("\n========== 全部处理完成 ==========")
-    print(f"文章数量：{len(articles)}")
-    print(f"计划包含关键词总数：{total_target}")
-    print(f"成功包含：{total_success}")
-    print(f"未包含：{max(0, total_target - total_success)}")
-    print(f"详细报告：{REPORT_FILE}")
+    print(f"\n全部处理结束。HTML 文件目录：{OUTPUT_DIR}")
 
 
 if __name__ == "__main__":
