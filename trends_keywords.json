@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T00:31:14.052098+00:00",
-  "total": 6801,
+  "updated_at": "2026-12-27T01:01:13.143375+00:00",
+  "total": 6811,
   "new_count": 10,
   "update_count": 10,
   "failed_countries": [],
@@ -300,6 +300,105 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jacob elordi",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colts nfl standings",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron jones",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drake lindsey",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "redskins",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kendall milton",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonathan owens",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mn vikings game",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avión cisterna",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonio williams",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vikings vs commanders",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -35651,15 +35750,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "2000+",
-      "published": "Sun, 20 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jacob elordi",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 14:40:00 -0800",
       "source": "Google Trends RSS"
     },
