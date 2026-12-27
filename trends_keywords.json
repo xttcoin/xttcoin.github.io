@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T06:31:16.129728+00:00",
-  "total": 6884,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-27T07:01:10.813680+00:00",
+  "total": 6890,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1335,6 +1335,78 @@
       "last_seen": "2026-12-27",
       "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sicario",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lotto results national lottery results",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "traffic": "5000+",
+      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snl tonight host",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california lottery",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seahawks no 6 seed chances",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shah rukh khan",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "australia vs new zealand",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbcnews",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -32253,15 +32325,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sicario",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "anya taylor joy",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -46568,15 +46631,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lotto results national lottery results",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
       "published": "Wed, 16 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
