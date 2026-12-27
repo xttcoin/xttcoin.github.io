@@ -56,28 +56,122 @@ def _clean_keywords(items):
 
 
 def _read_keyword_json(path):
-    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    """兼容标准 JSON、JSONL，以及每行一个关键词的文本格式。"""
+    raw = path.read_text(encoding="utf-8-sig").strip()
+    if not raw:
+        return []
+
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError:
+        # 兼容一行一个关键词，或逐行 JSON 字符串的文件。
+        values = []
+        for line in raw.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                item = json.loads(line)
+                if isinstance(item, str):
+                    values.append(item)
+                elif isinstance(item, list):
+                    values.extend(item)
+            except json.JSONDecodeError:
+                values.append(line.strip('"\\\''))
+        return values
+
     if isinstance(data, list):
         return data
+    if isinstance(data, str):
+        return [data]
     if isinstance(data, dict):
-        for key in ("keywords", "suggestions", "items"):
-            if isinstance(data.get(key), list):
-                return data[key]
+        for key in ("keywords", "suggestions", "items", "data", "results"):
+            value = data.get(key)
+            if isinstance(value, list):
+                return value
+            if isinstance(value, dict):
+                for nested_key in ("keywords", "suggestions", "items"):
+                    if isinstance(value.get(nested_key), list):
+                        return value[nested_key]
     return []
+
+
+def _project_roots():
+    """从脚本目录、当前工作目录及其上级目录寻找仓库根目录。"""
+    roots = []
+    for base in (BASE_DIR, Path.cwd()):
+        # 最多检查当前目录及两级上级，避免误扫整个系统磁盘。
+        candidate = base
+        for _ in range(3):
+            if candidate not in roots:
+                roots.append(candidate)
+            if candidate.parent == candidate:
+                break
+            candidate = candidate.parent
+    return roots
 
 
 def load_keywords():
     collected = []
-    if KEYWORDS_JSON.exists():
-        collected.extend(_read_keyword_json(KEYWORDS_JSON))
-    if KEYWORDS_SHARD_DIR.exists():
-        for path in sorted(KEYWORDS_SHARD_DIR.glob("*.json")):
-            collected.extend(_read_keyword_json(path))
-    if not collected and LEGACY_KEYWORDS_FILE.exists():
-        collected.extend(LEGACY_KEYWORDS_FILE.read_text(encoding="utf-8-sig").splitlines())
+    checked = []
+    roots = _project_roots()
+
+    # 先按常规路径查找，再递归搜索同名文件，兼容脚本放在子目录的情况。
+    candidate_files = []
+    for root in roots:
+        for candidate in (
+            root / "google_suggestions.json",
+            root / "google_suggestions",
+            root / "input" / "keywords.txt",
+        ):
+            if candidate.is_file():
+                candidate_files.append(candidate)
+            elif candidate.is_dir() and candidate.name == "google_suggestions":
+                candidate_files.extend(sorted(candidate.glob("*.json")))
+
+    # 有些仓库将 main.py 放在 scripts/ 等子目录，关键词库仍在仓库根目录。
+    for root in roots:
+        try:
+            candidate_files.extend(root.rglob("google_suggestions.json"))
+            candidate_files.extend(root.rglob("google_suggestions/*.json"))
+        except (PermissionError, OSError):
+            pass
+
+    unique_files = []
+    seen_paths = set()
+    for path in candidate_files:
+        try:
+            resolved = path.resolve()
+        except OSError:
+            resolved = path
+        if resolved in seen_paths or not path.is_file():
+            continue
+        # 避免扫描虚拟环境、Git 内部对象等无关目录。
+        if any(part in {".git", ".venv", "venv", "node_modules", "__pycache__"} for part in path.parts):
+            continue
+        seen_paths.add(resolved)
+        unique_files.append(path)
+
+    for path in unique_files:
+        checked.append(str(path))
+        try:
+            if path.suffix.lower() == ".txt":
+                collected.extend(path.read_text(encoding="utf-8-sig").splitlines())
+            else:
+                collected.extend(_read_keyword_json(path))
+        except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+            print(f"警告：关键词文件读取失败：{path}：{exc}")
+
     keywords = _clean_keywords(collected)
     if not keywords:
-        raise FileNotFoundError("没有读取到关键词。请提供 google_suggestions.json、google_suggestions/*.json 或 input/keywords.txt")
+        locations = "\n".join(f"  - {x}" for x in checked) if checked else "  - 没有找到任何候选文件"
+        raise FileNotFoundError(
+            "没有读取到关键词。程序已检查以下位置：\n"
+            f"{locations}\n"
+            "请确认关键词文件已提交到 GitHub 仓库，并且文件内容是 JSON 数组、"
+            "包含 keywords/suggestions/items 数组的 JSON 对象，或每行一个关键词的文本。"
+        )
+    print(f"关键词来源文件：{len(unique_files)} 个")
     return keywords
 
 
