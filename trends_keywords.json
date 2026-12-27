@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T02:01:11.560403+00:00",
-  "total": 6832,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-27T02:31:20.702630+00:00",
+  "total": 6840,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -397,7 +397,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "1000+",
+      "traffic": "10000+",
       "published": "Sat, 26 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -496,7 +496,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -505,7 +505,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -514,7 +514,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -627,6 +627,105 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "druski",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hugh grant",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ausar thompson",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "golden knights vs sharks",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mandy moore",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mammoth vs kings",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hagrid actor",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vikings standings",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new orleans pelicans vs brooklyn nets",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sat, 26 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star trek picard sequel update",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david suchet ludwig christmas special",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "lea seydoux",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -727,15 +826,6 @@
     },
     {
       "keyword": "timothy olyphant",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "druski",
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -12165,15 +12255,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "hugh grant",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 18:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "artificial intelligence labor market data",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -17053,15 +17134,6 @@
     },
     {
       "keyword": "isaiah hartenstein",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ausar thompson",
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
