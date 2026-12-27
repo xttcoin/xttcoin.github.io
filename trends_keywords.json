@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T22:01:11.883269+00:00",
-  "total": 7194,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-27T22:31:13.593480+00:00",
+  "total": 7210,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -5212,7 +5212,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-27",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Sun, 27 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5284,7 +5284,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Sun, 27 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5313,6 +5313,168 @@
       "last_seen": "2026-12-27",
       "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian bale",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eddy pineiro",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wizards vs cavaliers",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hornets vs heat",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bucks vs magic",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz vs kings",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who is mr irrelevant about",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kittle",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oilers vs blue jackets",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "short lived cbs television shows",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nets vs knicks",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sun, 27 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler girlfriend",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travis kelce",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beau greaves wife",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts prize money",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world darts championship prize money",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lucien laviscount",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alastair stout",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10236,15 +10398,6 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christian bale",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -45812,15 +45965,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "eddy pineiro",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
