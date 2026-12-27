@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T04:01:10.348589+00:00",
-  "total": 6859,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-27T04:31:13.438905+00:00",
+  "total": 6867,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -397,7 +397,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -984,6 +984,105 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "h",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sat, 26 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brook lopez",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vikings nfl standings",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sat, 26 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kristen bell",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new york giants",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfc east",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "giants record",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "netflix mature thriller weekly views",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "k'lavon chaisson",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cam spencer",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "are the commanders out of the playoffs",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sat, 26 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7332,15 +7431,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "h",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 17:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "michael strahan",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -12936,15 +13026,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brook lopez",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27345,15 +27426,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "vikings nfl standings",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200000+",
-      "published": "Sun, 20 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
