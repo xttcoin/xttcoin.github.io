@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T13:31:30.797176+00:00",
-  "total": 6982,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-27T14:01:12.733987+00:00",
+  "total": 6992,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -2548,7 +2548,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-27",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Sun, 27 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2674,7 +2674,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2703,6 +2703,141 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elsa pataky",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabrizio romano",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vaibhav sooryavanshi",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ind vs sl",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-27",
+      "traffic": "10000+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lawsuit",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espncricinfo",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miranda hart",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "devin cochran detroit lions return",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gio lopez",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iftar",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "татьяна тарасова",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "modena vs palermo",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kennedy space center",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gawlas vs wattimena live updates",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ronnie o'sullivan",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14586,15 +14721,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "elsa pataky",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kiyan anthony",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -15945,15 +16071,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "fabrizio romano",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 04:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "north korea",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -16008,15 +16125,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "vaibhav sooryavanshi",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kyle sinckler",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -16041,15 +16149,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 06:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ind vs sl",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-24",
-      "traffic": "10000+",
-      "published": "Thu, 24 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39818,15 +39917,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lawsuit",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
       "published": "Sat, 19 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
