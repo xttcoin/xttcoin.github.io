@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T09:01:11.462049+00:00",
-  "total": 6915,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-27T09:31:10.206974+00:00",
+  "total": 6922,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1567,7 +1567,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-27",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1693,7 +1693,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-27",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1803,6 +1803,132 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prison break",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emerytura",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nicki minaj",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "death notice",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts schedule",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry brook",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "halle berry",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "khloe kardashian new kittens",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the queen's gambit",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "next sale in store",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maxwel cornet",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dividend yield",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "polacy",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanguard",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8754,15 +8880,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "prison break",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 23:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lakers vs 76ers",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -13857,27 +13974,9 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "emerytura",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 21:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "remodeling",
       "country": "US",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nicki minaj",
-      "country": "US",
-      "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 23:10:00 -0800",
@@ -33657,15 +33756,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "death notice",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "rosenborg fc",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -35728,15 +35818,6 @@
     },
     {
       "keyword": "liverpool bid real madrid player",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 10:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts schedule",
       "country": "GB",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
@@ -38388,15 +38469,6 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 00:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harry brook",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48180,15 +48252,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "halle berry",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
