@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T20:01:11.572217+00:00",
-  "total": 7139,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-27T20:31:12.368849+00:00",
+  "total": 7155,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -4614,6 +4614,168 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "sisters in arms",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rebecca ferguson",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "patriots playoff chances",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "100000+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyreek hill",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alcorn vs lsu",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kyle hamilton",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "josiah trotter",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elijah sarratt",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adonai mitchell",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marcus freeman",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tamyra mensah stock",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david krumholtz",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockets vs thunder",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saliba",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack drayton darts",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "osorio crystal palace",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "best films 2026",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "munster vs leinster",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "lea seydoux",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -9092,15 +9254,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sisters in arms",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -38801,15 +38954,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-20",
       "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rebecca ferguson",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
       "published": "Sun, 20 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
