@@ -4,7 +4,7 @@ from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
-BASE_URL = "https://xttcoin.github.io"
+BASE_URL = "https://doggoog.com"
 
 HTML_DIR = ROOT / "output" / "optimized"
 SITEMAP_FILE = ROOT / "sitemap.xml"
