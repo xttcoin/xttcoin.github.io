@@ -3,10 +3,7 @@ from datetime import datetime, timezone
 from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
-# 自动识别 GitHub Actions 或本地运行时的仓库根目录
 ROOT = Path(__file__).resolve().parent
-
-# 网站域名：如使用自定义域名，请修改这里
 BASE_URL = "https://xttcoin.github.io"
 
 HTML_DIR = ROOT / "output" / "optimized"
@@ -17,15 +14,13 @@ ET.register_namespace("", NS)
 
 urlset = ET.Element(f"{{{NS}}}urlset")
 
-if HTML_DIR.exists():
-    html_files = sorted(HTML_DIR.rglob("*.html"))
-else:
-    html_files = []
+html_files = sorted(HTML_DIR.rglob("*.html")) if HTML_DIR.is_dir() else []
 
 for file in html_files:
-    # ROOT 与 file 都是绝对路径，因此 relative_to 不会发生路径类型错误
-    relative_path = file.resolve().relative_to(ROOT).as_posix()
-    encoded_path = quote(relative_path, safe="/-_.~")
+    # 只相对于 HTML_DIR 计算，不与仓库根目录比较，避免相对/绝对路径冲突
+    relative_path = file.relative_to(HTML_DIR).as_posix()
+    site_path = f"output/optimized/{relative_path}"
+    encoded_path = quote(site_path, safe="/-_.~")
     url = f"{BASE_URL.rstrip('/')}/{encoded_path}"
 
     lastmod = datetime.fromtimestamp(
@@ -33,9 +28,9 @@ for file in html_files:
         tz=timezone.utc
     ).date().isoformat()
 
-    item = ET.SubElement(urlset, f"{{{NS}}}url")
-    ET.SubElement(item, f"{{{NS}}}loc").text = url
-    ET.SubElement(item, f"{{{NS}}}lastmod").text = lastmod
+    entry = ET.SubElement(urlset, f"{{{NS}}}url")
+    ET.SubElement(entry, f"{{{NS}}}loc").text = url
+    ET.SubElement(entry, f"{{{NS}}}lastmod").text = lastmod
 
 tree = ET.ElementTree(urlset)
 ET.indent(tree, space="  ")
