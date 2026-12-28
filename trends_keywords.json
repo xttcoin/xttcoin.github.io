@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T07:01:12.649914+00:00",
-  "total": 7331,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-28T07:31:11.435871+00:00",
+  "total": 7337,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1342,7 +1342,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1360,7 +1360,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1389,6 +1389,78 @@
       "last_seen": "2026-12-28",
       "traffic": "500+",
       "published": "Sun, 27 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "breaking news",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool fc news",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "杭州车祸",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dez bryant",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "space telescope",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuba news",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "10000+",
+      "published": "Sun, 27 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "call the midwife dr turner first wife",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stranger things",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13443,15 +13515,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "breaking news",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sun",
       "country": "GB",
       "first_seen": "2026-12-25",
@@ -18623,15 +18686,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "liverpool fc news",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
