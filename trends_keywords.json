@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T19:31:22.282680+00:00",
-  "total": 7594,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-28T20:01:12.951934+00:00",
+  "total": 7603,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -4348,7 +4348,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4366,7 +4366,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Mon, 28 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4447,7 +4447,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-28",
-      "traffic": "5000+",
+      "traffic": "10000+",
       "published": "Mon, 28 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4465,7 +4465,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "500+",
+      "traffic": "5000+",
       "published": "Mon, 28 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4512,6 +4512,132 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "penelope cruz",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "channel 5",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roberto fernández",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fireworks",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "demar derozan",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rose bowl",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pop tart bowl",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe mixon seahawks debut",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cody gakpo tottenham transfer decision",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ralph fiennes",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay and craig foreman",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "50000+",
+      "published": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "voldemort actor",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "niels zonneveld",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simon cowell",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8745,15 +8871,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "penelope cruz",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 10:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "darío osorio",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -8868,15 +8985,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "channel 5",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11433,15 +11541,6 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "roberto fernández",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16206,15 +16305,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "fireworks",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "miami heat dancer collapse",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -20898,15 +20988,6 @@
       "keyword": "walker kessler",
       "country": "US",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "demar derozan",
-      "country": "US",
-      "first_seen": "2026-12-16",
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Wed, 23 Dec 2026 19:40:00 -0800",
