@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T03:01:12.895706+00:00",
-  "total": 7290,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-28T03:31:12.401272+00:00",
+  "total": 7298,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -739,7 +739,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -831,6 +831,105 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "druski",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nancy guthrie",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Sun, 27 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jorge ortiz de pinedo",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lily collins weight",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traitors",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessie bates iii",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vinícius júnior",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 state minimum wage increases",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "islanders",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael buble",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pdc world darts championship",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100000+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1452,15 +1551,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "druski",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12615,15 +12705,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nancy guthrie",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "robin williams",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -12945,15 +13026,6 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Thu, 24 Dec 2026 21:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jorge ortiz de pinedo",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
