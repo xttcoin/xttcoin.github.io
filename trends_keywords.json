@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T05:01:09.185279+00:00",
-  "total": 7315,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-28T05:31:12.617165+00:00",
+  "total": 7321,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -739,7 +739,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -829,7 +829,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1126,7 +1126,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "1000+",
+      "traffic": "100+",
       "published": "Sun, 27 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1191,6 +1191,96 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "terry crews",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "australia vs new zealand",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather los angeles",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "내일 날씨",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isaiah likely",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "army vs virginia tech prediction",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl standings cowboys",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "20000+",
+      "published": "Sun, 27 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaguars nfl standings",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "50000+",
+      "published": "Sun, 27 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "76ers vs la clippers",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lions vs giants",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2049,15 +2139,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "terry crews",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jonathan majors comments on doomsday",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -2522,15 +2603,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "australia vs new zealand",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -27789,15 +27861,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "weather los angeles",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dune 1984",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -32178,15 +32241,6 @@
       "last_seen": "2026-12-21",
       "traffic": "10000+",
       "published": "Sun, 20 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "내일 날씨",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 21:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
