@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T16:01:19.650949+00:00",
-  "total": 7525,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-28T16:31:13.156984+00:00",
+  "total": 7534,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3756,6 +3756,87 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gabriel soto",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carlos gimenez",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mock draft",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hunger games",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harlequins vs northampton",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tale of two cities bbc episodes",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "20000+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "london underground strikes",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "northern bank robbery",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sheffield",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
