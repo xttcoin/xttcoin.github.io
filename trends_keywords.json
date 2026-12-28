@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T14:31:26.855663+00:00",
-  "total": 7486,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-28T15:01:13.510239+00:00",
+  "total": 7502,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -3250,7 +3250,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3279,6 +3279,168 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pltr",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gustavo petro",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "singer",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "20000+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spy stock",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump speech",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tgl broadcast error charlie woods",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "white house",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "duke blue devils rankings projection",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "usar stock",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mp stock",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robert lewandowski",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sutton united vs southend utd",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fc halifax town vs scunthorpe",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "altrincham vs barrow",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "worthing vs aldershot town",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carlisle vs hartlepool",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "poundstretcher news",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bobby kerr",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -50325,15 +50487,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "pltr",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 06:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "egot",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -58890,15 +59043,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "gustavo petro",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
