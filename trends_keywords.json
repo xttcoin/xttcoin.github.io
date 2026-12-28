@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T01:01:15.957695+00:00",
-  "total": 7258,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-28T01:31:13.007673+00:00",
+  "total": 7268,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -334,7 +334,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -417,6 +417,123 @@
       "last_seen": "2026-12-28",
       "traffic": "2000+",
       "published": "Sun, 27 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "todd murphy",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kate beckinsale",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "top 5 news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grizzlies vs lakers",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Sun, 27 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "where to watch cowboys game",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "76ers vs clippers",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "10000+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "human towers 60 minutes",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ricky alvarez",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dak prescott",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Sun, 27 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new stranger things release 2028",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors vs timberwolves",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cowboys vs jaguars",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kick",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1308,15 +1425,6 @@
       "last_seen": "2026-12-27",
       "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "todd murphy",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7764,15 +7872,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kate beckinsale",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dan skelton boxing day runners",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -11802,15 +11901,6 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "top 5 news",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
