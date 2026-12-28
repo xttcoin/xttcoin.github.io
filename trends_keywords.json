@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T16:31:13.156984+00:00",
-  "total": 7534,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-28T17:01:13.307465+00:00",
+  "total": 7546,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3763,7 +3763,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3790,7 +3790,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3799,7 +3799,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3836,6 +3836,123 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "six kings slam 2026",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "american airlines cuba faa ban",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is amon ra going to play",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 player complaints fix",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goldie hawn winter wonderland house",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "six kings slam 2026",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carlos alcaraz",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blue jays vladimir guerrero jr",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anna duggar christmas outfit",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "torquay united",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barrow afc",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron ramsey oxford united",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gary anderson",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "20000+",
       "published": "Mon, 28 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -7270,15 +7387,6 @@
     },
     {
       "keyword": "dasun shanaka",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 08:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "six kings slam 2026",
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
