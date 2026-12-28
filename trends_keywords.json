@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T22:01:13.920391+00:00",
-  "total": 7648,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-28T22:31:12.220356+00:00",
+  "total": 7661,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -5122,7 +5122,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-28",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5131,7 +5131,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "1000+",
+      "traffic": "20000+",
       "published": "Mon, 28 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5196,6 +5196,150 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 13:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "patrick stewart",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emily in paris cast",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "angelina jolie",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "onion bowl",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world juniors",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the onion",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael c hall dexter update",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unofficial gta vi pc version",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julián quiñones wife",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deadpool wolverine in avengers doomsday",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kilauea eruption",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabian rieder",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "parkinson",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaafar jackson",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julian quiñones",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sandra bullock",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14910,15 +15054,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "patrick stewart",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "donnarumma",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -15559,15 +15694,6 @@
     },
     {
       "keyword": "jessie buckley",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emily in paris cast",
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -34922,15 +35048,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "angelina jolie",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
       "published": "Sun, 20 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
