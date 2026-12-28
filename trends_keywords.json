@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T08:01:12.589213+00:00",
-  "total": 7351,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-28T08:31:13.791969+00:00",
+  "total": 7359,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1468,7 +1468,7 @@
       "country": "US",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1612,7 +1612,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1641,6 +1641,123 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wesley fofana",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc news uk",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connections hint today",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nbc",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "npr",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ataque a cuba",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "firefly wedding",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raul castro",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "美国 古巴",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aston villa f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "best overlooked tv shows 2026",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "call the midwife sisters",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4903,15 +5020,6 @@
     },
     {
       "keyword": "boxing day sales nintendo switch games",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wesley fofana",
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
@@ -23667,15 +23775,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "bbc news uk",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "christmas eve eve",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -23853,15 +23952,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "connections hint today",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31944,15 +32034,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nbc",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -53948,15 +54029,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "npr",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
