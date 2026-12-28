@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T05:31:12.617165+00:00",
-  "total": 7321,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2026-12-28T06:01:15.191683+00:00",
+  "total": 7325,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1126,7 +1126,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 20:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1252,7 +1252,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "20000+",
+      "traffic": "50000+",
       "published": "Sun, 27 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1281,6 +1281,42 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blueface",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad pitt streaming movie number one",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe biden",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe russo doomsday credits scene",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
