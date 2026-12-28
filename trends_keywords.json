@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T17:31:13.393913+00:00",
-  "total": 7555,
+  "updated_at": "2026-12-28T18:01:16.967643+00:00",
+  "total": 7564,
   "new_count": 9,
   "update_count": 11,
   "failed_countries": [],
@@ -3961,7 +3961,7 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3970,7 +3970,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4024,7 +4024,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4053,6 +4053,96 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter films",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how did the today show hosts announce emilie ikeda's baby birth",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers 7-2 center acquisition",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "globe soccer awards 2026",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "popular haircuts in 2027",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dorking wanderers",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dwp",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bad sisters",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baller league",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "allegra bambi haines",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7941,15 +8031,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 10:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harry potter films",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "5000+",
-      "published": "Sun, 27 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
