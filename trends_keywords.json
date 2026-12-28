@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T15:01:13.510239+00:00",
-  "total": 7502,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-28T15:31:13.119339+00:00",
+  "total": 7514,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -3376,7 +3376,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3441,6 +3441,177 @@
       "last_seen": "2026-12-28",
       "traffic": "500+",
       "published": "Mon, 28 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jimmy white",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sporting life",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jay clayton",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin hood",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "schd stock",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vgt",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dell stock",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dni",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aldi holiday hours jan 1",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nasdaq index",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avgo",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mack leftwich",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "s and p 500",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fylde vs gateshead",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pete hegseth",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hornchurch vs boreham wood",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "southampton v west ham info",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delta air lines",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "woking vs yeovil town",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5916,15 +6087,6 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 04:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jimmy white",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10411,15 +10573,6 @@
     },
     {
       "keyword": "un",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sporting life",
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -30867,15 +31020,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jay clayton",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 04:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "harry potter series fan reactions",
       "country": "GB",
       "first_seen": "2026-12-22",
@@ -31286,15 +31430,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-22",
       "traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 07:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "justin hood",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
       "published": "Tue, 22 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -35547,15 +35682,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "schd stock",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "what time does the stock market open",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -35733,15 +35859,6 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 06:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "vgt",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -65455,15 +65572,6 @@
     },
     {
       "keyword": "india",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "100+",
-      "published": "Mon, 14 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dell stock",
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
