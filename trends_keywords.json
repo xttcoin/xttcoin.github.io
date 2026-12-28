@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T11:01:13.450704+00:00",
-  "total": 7403,
+  "updated_at": "2026-12-28T11:31:14.548549+00:00",
+  "total": 7413,
   "new_count": 10,
   "update_count": 10,
   "failed_countries": [],
@@ -2107,7 +2107,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2233,7 +2233,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2251,7 +2251,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "5000+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2298,6 +2298,132 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power outage near me",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump approval rating",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rusia",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "state of emergency nj",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "کوبا",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ferry",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy farrell",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emirates",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brisbane heat vs adelaide strikers",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rivals",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spurs news",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kraken",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14739,15 +14865,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "liverpool transfer news",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sydney kings",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -19605,15 +19722,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "power outage near me",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48237,15 +48345,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "trump approval rating",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "skydive chatgpt price",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -56442,15 +56541,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rusia",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
