@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T06:31:10.324998+00:00",
-  "total": 7326,
-  "new_count": 1,
-  "update_count": 19,
+  "updated_at": "2026-12-28T07:01:12.649914+00:00",
+  "total": 7331,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1207,7 +1207,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
-      "traffic": "5000+",
+      "traffic": "2000+",
       "published": "Sun, 27 Dec 2026 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1288,7 +1288,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1297,7 +1297,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1306,7 +1306,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sun, 27 Dec 2026 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1326,6 +1326,69 @@
       "last_seen": "2026-12-28",
       "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam elliott",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fraud",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sacramento weather",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "costco anywhere visa rewards expire",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seahawks nfc 5th seed chances",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buzzfeed",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Sun, 27 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "twitter",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "500+",
+      "published": "Sun, 27 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3405,15 +3468,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sam elliott",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -61540,15 +61594,6 @@
     },
     {
       "keyword": "playstation plus",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fraud",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
