@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T09:01:14.192411+00:00",
-  "total": 7368,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-28T09:31:11.434314+00:00",
+  "total": 7378,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1693,7 +1693,7 @@
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1884,6 +1884,132 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy burnham",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil prices",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iran war",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney fc",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad pitt movies cliff booth",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "venezuela",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "claire sweeney",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "red dead redemption 2",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bobby george",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "death row",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mariska hargitay",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gucci alpine racing name change",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "billy loughnane wolverhampton four timer",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denosh bennett",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3432,15 +3558,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "andy burnham",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24225,15 +24342,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "oil prices",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ethan ampadu",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -31826,15 +31934,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "5000+",
-      "published": "Sun, 20 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "iran war",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 15:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -48378,15 +48477,6 @@
       "last_seen": "2026-12-18",
       "traffic": "500+",
       "published": "Fri, 18 Dec 2026 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sydney fc",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
