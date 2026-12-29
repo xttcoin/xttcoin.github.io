@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T12:01:13.149810+00:00",
-  "total": 7850,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-29T12:31:11.790724+00:00",
+  "total": 7862,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2224,7 +2224,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2314,7 +2314,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2325,6 +2325,141 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south africa vs england",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow storm weather forecast",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "20000+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playstation plus",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bronco sport carbon monoxide risk",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power outages massachusetts",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the good stuff strands",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfc playoff scenarios week 17",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amy robach",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ilhan omar",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nvidia vs anthropic",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "thames water executives 5m payout",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuba us military action trump",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "welsh grand national",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "virus",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "small boat arrivals",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4782,15 +4917,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "south africa vs england",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38211,15 +38337,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "snow storm weather forecast",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "5000+",
-      "published": "Mon, 21 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "epstein files released",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -54156,15 +54273,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "playstation plus",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "traffic": "2000+",
-      "published": "Fri, 18 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
