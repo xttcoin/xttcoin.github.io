@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T03:31:13.609508+00:00",
-  "total": 7740,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-29T04:01:15.131064+00:00",
+  "total": 7747,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -406,7 +406,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -739,7 +739,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "2000+",
+      "traffic": "20000+",
       "published": "Mon, 28 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -748,7 +748,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -813,6 +813,87 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan walsh",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neemias queta",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "unicornio negro",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elle fanning",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kayvon thibodeaux",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam merrill",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cedrick wilson jr.",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "20000+",
+      "published": "Mon, 28 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katherine timmerman",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "twitch",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20868,25 +20949,7 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jordan walsh",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "cairo santos",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "neemias queta",
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
