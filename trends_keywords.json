@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T16:31:13.493343+00:00",
-  "total": 7932,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-29T17:01:19.387666+00:00",
+  "total": 7945,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -3124,7 +3124,7 @@
       "country": "US",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3169,7 +3169,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3178,7 +3178,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3259,7 +3259,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3277,7 +3277,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3333,6 +3333,132 @@
       "last_seen": "2026-12-29",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coronation street spoilers",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bowl game schedule",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "virginia vs clemson prediction",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rachael ray",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter series actor recast",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ricky morton",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "admiral nakhimov sea trials russia",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canelo unfinished business rematch",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google gemini code theft",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dwp state pension",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "yellowstone actor dies",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what is a mog off",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "racingnews365",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryanair pulling out of oslo",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -67876,15 +68002,6 @@
     },
     {
       "keyword": "orian goren",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "coronation street spoilers",
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
