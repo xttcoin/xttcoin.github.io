@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T15:01:27.470990+00:00",
-  "total": 7915,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-29T15:31:12.414528+00:00",
+  "total": 7917,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -2872,7 +2872,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2890,7 +2890,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Tue, 29 Dec 2026 06:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2971,7 +2971,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3034,7 +3034,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3072,6 +3072,51 @@
       "last_seen": "2026-12-29",
       "traffic": "500+",
       "published": "Tue, 29 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelly ripa",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dave chisnall",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben stokes",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emilie kiser",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "well-known english cricket figure linked to spiking and sexual assault allegations",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21417,15 +21462,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kelly ripa",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "idris elba",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -32475,15 +32511,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dave chisnall",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 13:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -61527,15 +61554,6 @@
       "last_seen": "2026-12-16",
       "traffic": "200+",
       "published": "Wed, 16 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ben stokes",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
