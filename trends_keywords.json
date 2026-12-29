@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T09:01:28.636648+00:00",
-  "total": 7810,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-29T09:19:18.137906+00:00",
+  "total": 7814,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1576,7 +1576,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1702,7 +1702,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1792,7 +1792,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1819,8 +1819,62 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emma stone",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snowfall",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "南大碎尸案",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the daily show",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "martin drury",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuban donald trump",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27420,15 +27474,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "emma stone",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 16:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sydney sweeney",
       "country": "GB",
       "first_seen": "2026-12-14",
@@ -46965,15 +47010,6 @@
       "last_seen": "2026-12-19",
       "traffic": "100+",
       "published": "Sat, 19 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "snowfall",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
