@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T21:01:14.637664+00:00",
-  "total": 8042,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-29T21:31:14.648251+00:00",
+  "total": 8049,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -4258,7 +4258,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4447,7 +4447,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4474,7 +4474,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4483,7 +4483,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4501,7 +4501,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4548,6 +4548,114 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paddy mcguinness",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charles dickens",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west bromwich albion f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sufc",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "francesca eastwood",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alexandr wang",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "avengers doomsday 2027 theater version",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "todays football scores",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mitoma",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "selena gomez",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19563,15 +19671,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "paddy mcguinness",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "2000+",
-      "published": "Sat, 26 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "david suchet",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -29172,15 +29271,6 @@
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Thu, 24 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "charles dickens",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -41034,15 +41124,6 @@
       "last_seen": "2026-12-21",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 07:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "west bromwich albion f.c.",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
-      "published": "Mon, 21 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -57039,15 +57120,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sufc",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "susie fowler-watt",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -58647,15 +58719,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 00:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
