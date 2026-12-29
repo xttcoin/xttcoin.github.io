@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T04:01:15.131064+00:00",
-  "total": 7747,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-29T04:31:13.351546+00:00",
+  "total": 7753,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -811,7 +811,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -838,7 +838,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -894,6 +894,114 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isiah pacheco",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peyton manning",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eli manning",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brian burns",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "detroit lions",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 17:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon williams",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warren buffett",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cody williams",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samsung s27 ultra release timeline",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kenny minchey",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nuggets vs timberwolves",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "australia national cricket team vs new zealand national cricket team",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11598,15 +11706,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "isiah pacheco",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "senators vs islanders",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -21534,15 +21633,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "peyton manning",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dj moore",
       "country": "US",
       "first_seen": "2026-12-20",
@@ -31389,15 +31479,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "eli manning",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "patriots schedule",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -35232,15 +35313,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "brian burns",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "school closings mn",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -36372,15 +36444,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Sun, 20 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "detroit lions",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
-      "published": "Sun, 20 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -63326,15 +63389,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brandon williams",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Mon, 14 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
