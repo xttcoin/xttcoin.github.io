@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T17:01:19.387666+00:00",
-  "total": 7945,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-29T17:31:18.085197+00:00",
+  "total": 7956,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -3349,7 +3349,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3367,7 +3367,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3376,7 +3376,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3421,7 +3421,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3459,6 +3459,123 @@
       "last_seen": "2026-12-29",
       "traffic": "500+",
       "published": "Tue, 29 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wesley fofana",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael sheen",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham vs blackburn rovers",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george kittle on kyle shanahan",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "virginia vs clemson",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump administration electricity grid orders",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba trade ideas kyrie irving",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raúl castro",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blizzard warnings heavy snow gusts",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the queen",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrea berta",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham vs blackburn rovers",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aston villa liverpool team news",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5007,15 +5124,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wesley fofana",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27596,15 +27704,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael sheen",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
