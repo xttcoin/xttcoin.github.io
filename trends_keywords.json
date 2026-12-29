@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T13:01:11.892841+00:00",
-  "total": 7873,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-29T13:31:13.954567+00:00",
+  "total": 7885,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2557,7 +2557,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2584,7 +2584,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2595,6 +2595,150 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Tue, 29 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gus atkinson",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "10000+",
+      "published": "Tue, 29 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jofra archer",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arby's",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mongolia",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supreme court reform in the united states",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paige drummond gives sofia present",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "medically frail medicaid exemption lawsuit",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "freezing fog",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "delta air lines",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sony january 2027 ps plus",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jay-z super bowl performer requirements",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "keisha lance bottoms inauguration tickets",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "van gerwen greaves littler darts",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "motorcycle",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gary anderson short press conference",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man lok leung",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10077,15 +10221,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "gus atkinson",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "chinese new year 2027",
       "country": "GB",
       "first_seen": "2026-12-27",
@@ -10227,15 +10362,6 @@
       "last_seen": "2026-12-27",
       "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jofra archer",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -60693,15 +60819,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "arby's",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "amber alert",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -65658,15 +65775,6 @@
       "last_seen": "2026-12-15",
       "traffic": "500+",
       "published": "Tue, 15 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mongolia",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "100+",
-      "published": "Tue, 15 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
