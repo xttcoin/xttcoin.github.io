@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T22:01:15.601218+00:00",
-  "total": 8064,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-29T22:31:14.220943+00:00",
+  "total": 8077,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -47,7 +47,7 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-29",
       "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4836,6 +4836,177 @@
       "last_seen": "2026-12-29",
       "traffic": "500+",
       "published": "Tue, 29 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "drew mestemaker",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "20000+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler girlfriend",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elliot anderson",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mcfc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "javier bardem",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bribery",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ice",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arizona air national guard",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "carlos robles",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russell crowe new action movie",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ray dalio",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shane beamer",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anton stach",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frontier airlines",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tomáš souček",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "government",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premier league table",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "10000+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler net worth",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13497,15 +13668,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "drew mestemaker",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sun, 27 Dec 2026 09:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "harry potter series voldemort actor",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -14865,15 +15027,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "luke littler",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
-      "traffic": "10000+",
-      "published": "Sun, 27 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "demarcus robinson",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -15060,15 +15213,6 @@
       "last_seen": "2026-12-27",
       "traffic": "10000+",
       "published": "Sun, 27 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "luke littler girlfriend",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19446,15 +19590,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "elliot anderson",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "matias fernandez-pardo",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -19775,15 +19910,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mcfc",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 13:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -33969,15 +34095,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "javier bardem",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 13:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
