@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T18:31:11.782224+00:00",
-  "total": 7966,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-29T19:01:21.636040+00:00",
+  "total": 7980,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3682,7 +3682,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "5000+",
       "published": "Tue, 29 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3711,6 +3711,177 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trae young",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "selena gomez",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charles iii",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba trades",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "traffic": "10000+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tony blair",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spurs vs brighton",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull vs leeds",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors schedule",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when does jimmy butler come back",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "state emergencies following cyber attacks",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is jimmy butler coming back",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba trade deadline",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anthony davis",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "forest green vs solihull moors",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "who is the cricketer in the news",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hull vs leeds",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeremy clarkson james blunt",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter series actor recast",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fenerbahçe vs panathinaikos",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18102,15 +18273,6 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 10:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "trae young",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -34836,15 +34998,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "selena gomez",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 00:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "king ramses ii",
       "country": "GB",
       "first_seen": "2026-12-22",
@@ -43266,15 +43419,6 @@
       "last_seen": "2026-12-20",
       "traffic": "1000+",
       "published": "Sat, 19 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "charles iii",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -57291,15 +57435,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nba trades",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 19:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "shams",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -58345,15 +58480,6 @@
     },
     {
       "keyword": "what did arlene phillips say about josh widdicombe and the new strictly come dancing hosts",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tony blair",
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
