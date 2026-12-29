@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T22:31:14.220943+00:00",
-  "total": 8077,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-29T23:01:25.430210+00:00",
+  "total": 8089,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -4987,7 +4987,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "10000+",
       "published": "Tue, 29 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5007,6 +5007,159 @@
       "last_seen": "2026-12-29",
       "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bobby george",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lloyd kelly",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liga portugal",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is wemby playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blake miller",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "where is the pop tart bowl",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "billy evans",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "osu football",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "everton fc contra manchester city",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gamecube emulator ai coding backlash",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "diddy",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hogmanay",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "january uk border changes ireland",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nico o'reilly",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "enzo fernández",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "york city f.c. vs fleetwood town f.c. standings",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6843,15 +6996,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bobby george",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19775,15 +19919,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lloyd kelly",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
       "published": "Sat, 26 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -38464,15 +38599,6 @@
     },
     {
       "keyword": "stony brook basketball",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "liga portugal",
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
@@ -65625,15 +65751,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "is wemby playing tonight",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "warriors vs pacers",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -71989,15 +72106,6 @@
     },
     {
       "keyword": "gta 6 ps5 discount",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "blake miller",
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
