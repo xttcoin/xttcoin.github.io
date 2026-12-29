@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T17:31:18.085197+00:00",
-  "total": 7956,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-29T18:01:10.395303+00:00",
+  "total": 7957,
+  "new_count": 1,
+  "update_count": 19,
   "failed_countries": [],
   "keywords": [
     {
@@ -3367,7 +3367,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3394,7 +3394,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3484,7 +3484,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3493,7 +3493,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3502,7 +3502,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Tue, 29 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3511,7 +3511,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3547,7 +3547,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3556,7 +3556,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3565,7 +3565,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "1000+",
+      "traffic": "5000+",
       "published": "Tue, 29 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3576,6 +3576,42 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess diana",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 250 index",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryson dechambeau",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ken anderson",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 09:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21953,15 +21989,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "princess diana",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
       "published": "Fri, 25 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -40875,15 +40902,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ftse 250 index",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "winter storm warning",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -54506,15 +54524,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bryson dechambeau",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
       "published": "Fri, 18 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
