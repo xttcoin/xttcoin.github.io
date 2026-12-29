@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T07:01:24.740680+00:00",
-  "total": 7780,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-29T07:31:12.713220+00:00",
+  "total": 7786,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1288,7 +1288,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1297,7 +1297,7 @@
       "country": "US",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1369,7 +1369,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1389,6 +1389,114 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "buzzfeed",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la weather",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gervonta davis",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie kirk",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christian bale",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flight",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "10000+",
+      "published": "Mon, 28 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "magnus carlsen",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samsung s27 ultra release timeline",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steve smith",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "silent witness",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "10 downing street",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 22:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2724,15 +2832,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "buzzfeed",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "twitter",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -2883,15 +2982,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "la weather",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3616,15 +3706,6 @@
     },
     {
       "keyword": "raul castro",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "gervonta davis",
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
@@ -32901,15 +32982,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "charlie kirk",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "traffic": "1000+",
-      "published": "Tue, 22 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "selena gomez",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -37209,15 +37281,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "christian bale",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "100+",
-      "published": "Mon, 21 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -65207,15 +65270,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 07:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "flight",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
