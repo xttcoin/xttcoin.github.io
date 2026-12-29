@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T19:01:21.636040+00:00",
-  "total": 7980,
+  "updated_at": "2026-12-29T19:31:15.107741+00:00",
+  "total": 7994,
   "new_count": 14,
   "update_count": 6,
   "failed_countries": [],
@@ -3885,6 +3885,186 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "yaxel lendeborg",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aj dybantsa",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steph curry",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan joyce",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryce harper",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watford vs wolves",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas a&m-cc vs houston",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jamie dimon",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jakarta",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is anthony davis injured",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barnsley vs burton",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cambridge united vs doncaster",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bromley vs oxford utd",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "port vale vs bristol rovers",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rulli",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "walsall vs chesterfield",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc wimbledon vs luton town",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "plymouth vs mk dons",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wigan athletic vs notts county",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "j. k. rowling",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -4889,15 +5069,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-28",
       "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 19:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "yaxel lendeborg",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -10713,15 +10884,6 @@
       "last_seen": "2026-12-27",
       "traffic": "10000+",
       "published": "Sun, 27 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the rookie",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -29589,15 +29751,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "aj dybantsa",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "news on 6",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -29757,15 +29910,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Tue, 22 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "steph curry",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "5000+",
-      "published": "Tue, 22 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31575,15 +31719,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ryan joyce",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48540,15 +48675,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bryce harper",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
