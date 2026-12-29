@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-28T23:31:16.110076+00:00",
-  "total": 7682,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-29T00:01:12.430813+00:00",
+  "total": 7692,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "patrick stewart",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emily in paris cast",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabian rieder",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "parkinson",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaafar jackson",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "julian quiñones",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sienna miller",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stephen bunting",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ana gabriela",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "retirement",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grand theft auto",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 haircut trends",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is super bowl 2027",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pelicans vs raptors",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lions injury report",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wcco on-air staff exits",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks pelicans trade talks",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles coach leaves late season",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Mon, 28 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "riley burruss",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Mon, 28 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts results today",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Mon, 28 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "j. k. rowling",
       "country": "GB",
@@ -5199,24 +5379,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "patrick stewart",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
-      "traffic": "2000+",
-      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "emily in paris cast",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "angelina jolie",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -5295,42 +5457,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fabian rieder",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "parkinson",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jaafar jackson",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "julian quiñones",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5415,15 +5541,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sienna miller",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "fc porto",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -5439,15 +5556,6 @@
       "last_seen": "2026-12-28",
       "traffic": "500+",
       "published": "Mon, 28 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "stephen bunting",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5538,15 +5646,6 @@
       "last_seen": "2026-12-28",
       "traffic": "500+",
       "published": "Mon, 28 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ana gabriela",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13341,15 +13440,6 @@
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 04:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "retirement",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 05:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
