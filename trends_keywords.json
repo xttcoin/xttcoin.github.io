@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T08:01:11.734282+00:00",
-  "total": 7797,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-29T08:31:13.025129+00:00",
+  "total": 7805,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1549,7 +1549,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1603,7 +1603,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Mon, 28 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1650,6 +1650,114 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daredevil",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connections today",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 250",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lloyds share price",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seahawks playoff picture after lions",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sofia vergara",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mlb lockout",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "south africa vs england",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 100",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jesse eisenberg",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Mon, 28 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd striker transfer target",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Mon, 28 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37239,15 +37347,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "daredevil",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 22:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "christmas lights",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -41790,15 +41889,6 @@
       "last_seen": "2026-12-20",
       "traffic": "2000+",
       "published": "Sat, 19 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "connections today",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -56958,15 +57048,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ftse 250",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "chinese gamers hire african players",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -64488,15 +64569,6 @@
       "last_seen": "2026-12-15",
       "traffic": "200+",
       "published": "Tue, 15 Dec 2026 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lloyds share price",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
