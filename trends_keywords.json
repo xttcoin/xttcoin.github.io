@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T20:01:16.290560+00:00",
-  "total": 8012,
+  "updated_at": "2026-12-29T20:31:14.117992+00:00",
+  "total": 8030,
   "new_count": 18,
   "update_count": 2,
   "failed_countries": [],
@@ -4096,7 +4096,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4242,6 +4242,177 @@
       "last_seen": "2026-12-29",
       "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pl",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica vs sporting",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "usc vs wisconsin",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "washington supreme court",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "barry cutler",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "championship",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "x2 roller coaster tear down",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gerónimo rulli",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ps plus january 2027",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc sport football",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc football scores",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lcfc",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james justin",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grimsby town",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pne",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bromley fc",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "benfica vs sporting",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prem",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football scores today",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14164,15 +14335,6 @@
     },
     {
       "keyword": "grant delpit",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pl",
       "country": "US",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
