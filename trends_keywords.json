@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T11:31:12.089702+00:00",
-  "total": 7841,
+  "updated_at": "2026-12-29T12:01:13.149810+00:00",
+  "total": 7850,
   "new_count": 9,
   "update_count": 11,
   "failed_countries": [],
@@ -2179,7 +2179,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2208,6 +2208,123 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Tue, 29 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump approval rating",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the argus",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nieve",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim allen",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new southwest airlines routes list",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wmur",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watch what happens live",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio lottery",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eversource power outage",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ibrahima konaté",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sony january 2027 ps plus",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ex rangers forward leaving team",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4404,15 +4521,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 03:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "trump approval rating",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -14793,15 +14901,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "the argus",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "fox & friends",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -20796,15 +20895,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nieve",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
-      "traffic": "2000+",
-      "published": "Fri, 25 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "christmas music christmas songs",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -26273,15 +26363,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tim allen",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
       "published": "Thu, 24 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
