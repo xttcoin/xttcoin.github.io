@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T18:01:10.395303+00:00",
-  "total": 7957,
-  "new_count": 1,
-  "update_count": 19,
+  "updated_at": "2026-12-29T18:31:11.782224+00:00",
+  "total": 7966,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3475,7 +3475,7 @@
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-29",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3493,7 +3493,7 @@
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3612,6 +3612,105 @@
       "last_seen": "2026-12-29",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "musician",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-29",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba all star voting",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "east carolina vs south carolina",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "10000+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iowa vs illinois",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pablo lyle",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is drew mestemaker playing today",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester united sunderland team news",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spurs vs brighton",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "everton vs man city",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wwe hall of fame",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "open glasgow",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21714,15 +21813,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "musician",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "5000+",
-      "published": "Fri, 25 Dec 2026 05:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "christmas music",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -24024,15 +24114,6 @@
       "last_seen": "2026-12-25",
       "traffic": "20000+",
       "published": "Fri, 25 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "nba all star voting",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
