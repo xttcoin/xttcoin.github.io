@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T23:01:11.233647+00:00",
-  "total": 8504,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-30T23:31:16.008580+00:00",
+  "total": 8516,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -5212,7 +5212,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Wed, 30 Dec 2026 14:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5221,7 +5221,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 14:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5250,6 +5250,132 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william shatner",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maggie oliver",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pelicans vs pistons",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sabres vs panthers",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "st john's vs providence",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football playoffs schedule",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meet the fockers 2026",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mizzou football",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "purdue basketball",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donna mills",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gucci",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "camryn manheim",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fpl price changes",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joyce darts",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18128,15 +18254,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "william shatner",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
       "published": "Sun, 27 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -69203,15 +69320,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "maggie oliver",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
