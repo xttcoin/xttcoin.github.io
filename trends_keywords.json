@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T00:31:15.658535+00:00",
-  "total": 8129,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-30T01:01:11.776859+00:00",
+  "total": 8139,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -163,7 +163,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -289,7 +289,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -298,7 +298,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -309,6 +309,132 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marketwatch",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars: knights of the old republic remake",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dustin hoffman",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iowa state basketball",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seth doege",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "illinois basketball game",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "desmond bane",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyler austin",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college bowl games",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brooklyn pawffice dog found",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joanna gaines family christmas celebration",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pacers vs clippers",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rhys ifans laura linney",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlie hunnam",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13911,15 +14037,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "marketwatch",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 08:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sineth jayawardena",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -15798,15 +15915,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "star wars: knights of the old republic remake",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 14:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18009,15 +18117,6 @@
       "keyword": "x men",
       "country": "US",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dustin hoffman",
-      "country": "GB",
-      "first_seen": "2026-12-14",
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 04:30:00 -0800",
@@ -49431,15 +49530,6 @@
       "last_seen": "2026-12-19",
       "traffic": "10000+",
       "published": "Fri, 18 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "iowa state basketball",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
