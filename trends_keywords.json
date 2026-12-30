@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T20:31:10.506664+00:00",
-  "total": 8448,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-30T21:01:12.482935+00:00",
+  "total": 8458,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -4384,7 +4384,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4393,7 +4393,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4494,6 +4494,123 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc football scores",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manzambi",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor harwood-bellis",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl news",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "epl scores",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pedro pascal film flop",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 11:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hibs",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liam delap",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "owen goodman",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "igor thiago",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david raya",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "novak djokovic",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the wanted man",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8552,15 +8669,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 12:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bbc football scores",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -21630,15 +21738,6 @@
       "last_seen": "2026-12-26",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 04:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manzambi",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -46132,15 +46231,6 @@
     },
     {
       "keyword": "levi colwill",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 12:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "taylor harwood-bellis",
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
