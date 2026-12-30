@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T15:01:10.373090+00:00",
-  "total": 8343,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-30T15:31:09.702270+00:00",
+  "total": 8347,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -2971,7 +2971,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3133,7 +3133,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3151,7 +3151,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 06:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3196,7 +3196,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3205,7 +3205,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Wed, 30 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3225,6 +3225,78 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pltr",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ina garten",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pltr stock",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "minnesota",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fed minutes",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robson green",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay clancy",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dan skelton mets ta ceinture",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11244,15 +11316,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pltr",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -35565,15 +35628,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ina garten",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "devin royal",
       "country": "US",
       "first_seen": "2026-12-23",
@@ -43848,15 +43902,6 @@
       "keyword": "katie miller",
       "country": "US",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pltr stock",
-      "country": "US",
-      "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 06:40:00 -0800",
@@ -70247,15 +70292,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
       "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "minnesota",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
       "published": "Tue, 15 Dec 2026 06:00:00 -0800",
       "source": "Google Trends RSS"
     },
