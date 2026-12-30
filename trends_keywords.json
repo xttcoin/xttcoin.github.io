@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T13:31:11.993331+00:00",
-  "total": 8309,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-30T14:01:12.346691+00:00",
+  "total": 8319,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -2656,7 +2656,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-30",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Wed, 30 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2755,7 +2755,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2773,7 +2773,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "10000+",
       "published": "Wed, 30 Dec 2026 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2802,6 +2802,150 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scuderia ferrari",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "today show",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west bromwich albion f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "20000+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "secretary of state",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m5 traffic",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rob gronkowski",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelce swift first married christmas",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rose bowl weather forecast",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mayweather vs floyd bangkok",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charles leclerc ferrari performance 2026",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pro bowl 2027",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gma",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump promenade construction plan review",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "edinburgh",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bishop auckland burglary gifts returned",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cam crabtree darts",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100000+",
+      "published": "Wed, 30 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5118,15 +5262,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "scuderia ferrari",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
-      "published": "Tue, 29 Dec 2026 04:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nvidia stock forecast 2027",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -5475,15 +5610,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 05:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "today show",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7175,15 +7301,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-29",
       "traffic": "500+",
-      "published": "Tue, 29 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "west bromwich albion f.c.",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -10681,15 +10798,6 @@
     },
     {
       "keyword": "emma raducanu",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "secretary of state",
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
@@ -42621,15 +42729,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "m5 traffic",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 00:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "alejandro garnacho",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -55690,15 +55789,6 @@
     },
     {
       "keyword": "lightning vs maple leafs",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Sat, 19 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rob gronkowski",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
