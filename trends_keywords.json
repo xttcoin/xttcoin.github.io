@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T14:31:14.439782+00:00",
-  "total": 8334,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2026-12-30T15:01:10.373090+00:00",
+  "total": 8343,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2971,7 +2971,7 @@
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2989,7 +2989,7 @@
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3079,7 +3079,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3097,7 +3097,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3126,6 +3126,105 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amad diallo",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "panw stock",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan markle",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple tv sci-fi series axed",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crwd stock",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy kim",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "líder espiritual",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ella purnell",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gucci owner",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the chase death bambi",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gilding darts",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -43485,15 +43584,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "amad diallo",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 04:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dead ringers",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -58448,15 +58538,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "5000+",
-      "published": "Fri, 18 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "panw stock",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
       "published": "Fri, 18 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
