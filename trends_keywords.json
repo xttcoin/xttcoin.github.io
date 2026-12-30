@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T09:01:12.626617+00:00",
-  "total": 8236,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-30T09:09:45.216577+00:00",
+  "total": 8239,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -1783,7 +1783,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1828,7 +1828,7 @@
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1855,7 +1855,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1875,6 +1875,51 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "南大碎尸案",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brisbane bullets",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "defense rankings week 17",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meta glasses",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is monday 4th january 2027 a bank holiday",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3593,15 +3638,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-29",
       "traffic": "1000+",
-      "published": "Tue, 29 Dec 2026 00:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "南大碎尸案",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -37218,15 +37254,6 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Mon, 21 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brisbane bullets",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
