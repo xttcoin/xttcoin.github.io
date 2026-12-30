@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T06:31:10.316501+00:00",
-  "total": 8210,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-30T07:01:11.814557+00:00",
+  "total": 8218,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1342,7 +1342,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1414,7 +1414,7 @@
       "country": "GB",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1459,7 +1459,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1469,6 +1469,105 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a24",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sun",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fresno weather",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers standings",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "10000+",
+      "published": "Tue, 29 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sfgate",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lebron james age",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donnie walsh",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba scores",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philomena lee",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts results yesterday",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "george best",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
       "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2738,15 +2837,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "a24",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
       "published": "Mon, 28 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -23082,15 +23172,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sun",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "latest news",
       "country": "GB",
       "first_seen": "2026-12-25",
@@ -41295,15 +41376,6 @@
       "last_seen": "2026-12-21",
       "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fresno weather",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
