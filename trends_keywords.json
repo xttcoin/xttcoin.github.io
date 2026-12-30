@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T14:01:12.346691+00:00",
-  "total": 8319,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-30T14:31:14.439782+00:00",
+  "total": 8334,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -2949,6 +2949,186 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "harry brook",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "good morning america",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew gilding",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael schumacher",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "estados unidos",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denosh bennett",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heyward reacts steelers culture talk",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mini crossword nyt",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "debt crisis",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kering",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "collin gosselin disputes kate",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connections hint today mashable",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "google hacked",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool fc january striker transfer",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "martin schindler",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m5 closures",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leonel flores",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maida vale fire",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "soutar darts",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uebert angel",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "patrick stewart",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -4776,15 +4956,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "harry brook",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "mona kimura",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -5524,15 +5695,6 @@
     },
     {
       "keyword": "pbs masterpiece shows beyond 2027",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "good morning america",
       "country": "US",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
@@ -10892,15 +11054,6 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-28",
       "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 05:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "andrew gilding",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-28",
-      "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -32277,15 +32430,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael schumacher",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -62364,15 +62508,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "estados unidos",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
