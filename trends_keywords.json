@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T11:31:14.656324+00:00",
-  "total": 8266,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-30T12:01:09.758248+00:00",
+  "total": 8274,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2224,7 +2224,7 @@
       "country": "US",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2262,6 +2262,123 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ali larter",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amy robach",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dougie freedman",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football365",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "philomena lee",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power outages sacramento",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nathan fillion",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dominique wilkins",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter audience score rebound",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maysoule road",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "netflix announces bridgerton season 5",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colchester zoo chimpanzee put down",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 03:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3723,15 +3840,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ali larter",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "el chapo",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -4502,15 +4610,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "1000+",
-      "published": "Tue, 29 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "amy robach",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -9561,15 +9660,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "погода",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31263,15 +31353,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dougie freedman",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 12:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "princess charlotte",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -34302,15 +34383,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "football365",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
