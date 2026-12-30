@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T04:31:11.154467+00:00",
-  "total": 8185,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-30T05:01:08.491486+00:00",
+  "total": 8195,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1018,7 +1018,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1119,6 +1119,114 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Tue, 29 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "australia vs new zealand",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "san jose weather",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brad keselowski",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zach lavine",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california storms flooding",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fred vanvleet",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darius acuff jr.",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wayne gretzky",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "burt reynolds",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "diogenes vinicius",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sengun",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world darts championship darts results",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100000+",
+      "published": "Tue, 29 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2172,15 +2280,6 @@
       "last_seen": "2026-12-29",
       "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 20:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "australia vs new zealand",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21215,15 +21314,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "san jose weather",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
