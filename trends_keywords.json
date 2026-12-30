@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T12:31:15.096009+00:00",
-  "total": 8283,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-30T13:01:10.379665+00:00",
+  "total": 8296,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2440,7 +2440,7 @@
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2458,7 +2458,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2467,7 +2467,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2485,7 +2485,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2523,6 +2523,132 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russia",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan smith",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tax break",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fallout 4 secret ending",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eva longoria",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay clancy",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dylan dreyer",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin trudeau",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west midlands police",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "santos fc",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maxi araujo",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nhs spike in heart attacks",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gucci",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what happens to samson dingle in the latest emmerdale episode on itvx",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -71971,15 +72097,6 @@
     },
     {
       "keyword": "killer whales cardigan bay",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "russia",
       "country": "GB",
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
