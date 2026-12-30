@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T09:31:17.186928+00:00",
-  "total": 8241,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-30T10:01:13.371375+00:00",
+  "total": 8248,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1747,7 +1747,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1837,7 +1837,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1900,7 +1900,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "100+",
       "published": "Wed, 30 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1938,6 +1938,87 @@
       "last_seen": "2026-12-30",
       "traffic": "500+",
       "published": "Wed, 30 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "billy loughnane",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russian ukraine war",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "princess kate",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd striker transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe shorrocks",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "exo",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ronaldo plans manchester united ownership",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "glyn wise big brother",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skatepark",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13818,15 +13899,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sun, 27 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "billy loughnane",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sun, 27 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -26085,15 +26157,6 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Fri, 25 Dec 2026 10:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "russian ukraine war",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
