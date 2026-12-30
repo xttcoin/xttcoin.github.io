@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T15:31:09.702270+00:00",
-  "total": 8347,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-30T16:01:30.176102+00:00",
+  "total": 8362,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3286,7 +3286,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3297,6 +3297,159 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "singer",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "traffic": "20000+",
+      "published": "Wed, 30 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louisville vs auburn",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "20000+",
+      "published": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nebraska football",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "djt stock",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "palantir stock",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "methane",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quinn hughes wild fans message",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isaac teslaa lions benching",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dwp new year payment changes",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark labbett intensive care update",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "organized crime",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scott grubb rugby tribute",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beau greaves world championship exit",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100000+",
+      "published": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oates seth rogen appearance comments",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 07:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oxford mail",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 07:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11325,15 +11478,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "singer",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "20000+",
-      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39306,15 +39450,6 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Tue, 22 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
