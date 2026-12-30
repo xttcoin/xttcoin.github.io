@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T17:31:12.804648+00:00",
-  "total": 8381,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-30T18:01:10.647778+00:00",
+  "total": 8389,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -3691,8 +3691,98 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer grey",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lily rose depp",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donald trump shield of the americas",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eagles jalen hurts offseason future",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dune 3 official release news",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "larry johnson ohio state",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabrizio romano arsenal transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beau greaves 2027 darts warning",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "six kings slam",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd vs sunderland",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -26508,15 +26598,6 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jennifer grey",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -53566,15 +53647,6 @@
     },
     {
       "keyword": "chester police dispersal order",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "100+",
-      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lily rose depp",
       "country": "GB",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
