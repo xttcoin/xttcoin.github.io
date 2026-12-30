@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T03:01:14.849099+00:00",
-  "total": 8172,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-30T03:31:12.281627+00:00",
+  "total": 8179,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -876,6 +876,96 @@
       "last_seen": "2026-12-30",
       "traffic": "100+",
       "published": "Tue, 29 Dec 2026 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jared mccain",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darius acuff",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vanderbilt basketball",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "makhi hughes",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "samford vs alabama",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim hardaway jr",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim hardaway",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katherine heigl",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chicago bulls vs atlanta hawks",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Tue, 29 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baby pygmy hippo richmond zoo",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16413,15 +16503,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "jared mccain",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "senators vs islanders",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -27371,15 +27452,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
       "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darius acuff",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -43707,15 +43779,6 @@
       "last_seen": "2026-12-21",
       "traffic": "200+",
       "published": "Mon, 21 Dec 2026 13:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "vanderbilt basketball",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
