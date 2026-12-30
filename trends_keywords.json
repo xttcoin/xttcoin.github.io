@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T16:31:13.548221+00:00",
-  "total": 8370,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-30T17:01:12.585360+00:00",
+  "total": 8374,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -3331,7 +3331,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "50000+",
+      "traffic": "100000+",
       "published": "Wed, 30 Dec 2026 07:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3457,7 +3457,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-30",
-      "traffic": "1000+",
+      "traffic": "10000+",
       "published": "Wed, 30 Dec 2026 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3484,7 +3484,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 08:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3531,6 +3531,87 @@
       "last_seen": "2026-12-30",
       "traffic": "500+",
       "published": "Wed, 30 Dec 2026 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "six kings slam",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daryl gurney",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "antonio nusa",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india vs south africa",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "india vs south africa",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael schumacher",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meghan markle news",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fireworks",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "apple tv mick herron thriller",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12219,15 +12300,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "six kings slam",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "david moyes",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -13152,15 +13224,6 @@
       "last_seen": "2026-12-28",
       "traffic": "20000+",
       "published": "Mon, 28 Dec 2026 12:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "daryl gurney",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -30242,15 +30305,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-24",
       "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 03:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "antonio nusa",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
       "published": "Thu, 24 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -53061,15 +53115,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "india vs south africa",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "charlotte weather",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -53184,15 +53229,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "india vs south africa",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
