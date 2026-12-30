@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T22:01:11.606864+00:00",
-  "total": 8480,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-30T22:31:14.193234+00:00",
+  "total": 8489,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -37,8 +37,8 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 15:10:00 -0800",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4852,7 +4852,7 @@
       "country": "US",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4861,7 +4861,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4926,6 +4926,150 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dave chisnall",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lotto results national lottery results",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joão pedro",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "x-men",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dominik szoboszlai",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dow jones industrial average",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ronald araújo",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "morgan rogers",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cantante",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "federico chiesa",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amelia gray",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas vs wake forest",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 13:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leoni",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chisnall",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premier league top scorers",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "giovanni leoni",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7770,15 +7914,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 06:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dave chisnall",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-29",
-      "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16152,15 +16287,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lotto results national lottery results",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sat, 26 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "snl tonight host",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -17516,15 +17642,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "joão pedro",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
       "published": "Sun, 27 Dec 2026 06:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -21219,15 +21336,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "x-men",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "barry",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -23789,15 +23897,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-26",
       "traffic": "2000+",
-      "published": "Sat, 26 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dominik szoboszlai",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
       "published": "Sat, 26 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -33879,15 +33978,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dow jones industrial average",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
-      "traffic": "10000+",
-      "published": "Thu, 24 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -68641,15 +68731,6 @@
     },
     {
       "keyword": "linda carter eastenders",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ronald araújo",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
