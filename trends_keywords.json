@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T04:01:12.736961+00:00",
-  "total": 8180,
-  "new_count": 1,
-  "update_count": 19,
+  "updated_at": "2026-12-30T04:31:11.154467+00:00",
+  "total": 8185,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -658,7 +658,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1020,6 +1020,105 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elle fanning",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "magnus carlsen",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark ruffalo",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zac efron",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alperen sengun",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pge power outage",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connections hint dec 29",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bradley basketball",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "haaland new mexico",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "conan o'brien apologizes willem dafoe",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings vs 76ers",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1851,15 +1950,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "elle fanning",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kayvon thibodeaux",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -2445,15 +2535,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "magnus carlsen",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "samsung s27 ultra release timeline",
       "country": "GB",
       "first_seen": "2026-12-29",
@@ -2531,15 +2612,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-29",
       "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mark ruffalo",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
       "published": "Mon, 28 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -12944,15 +13016,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "zac efron",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
       "published": "Sun, 27 Dec 2026 00:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -26979,15 +27042,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "alperen sengun",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 17:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kalen deboer dl coach hire",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -40808,15 +40862,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pge power outage",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
       "published": "Sun, 20 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
