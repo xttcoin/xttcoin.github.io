@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T22:31:14.193234+00:00",
-  "total": 8489,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-30T23:01:11.233647+00:00",
+  "total": 8504,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -5070,6 +5070,186 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alexander isak",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "angelina jolie",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lea seydoux",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe gomez",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cboe volatility index",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football tonight",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "scarlett johansson new sci-fi film",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince george unexpected dance move",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ann lawani",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aston villa vs liverpool f.c. standings",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cj rosser",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brett randle",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florian wirtz",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "giovanni leoni",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year honours",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new years honours list",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year honours list 2027",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premier league top scorers this season",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chisnall darts",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tui data breach",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12588,15 +12768,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "alexander isak",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "elon musk optimus robotaxi bets",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -14799,15 +14970,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 13:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "angelina jolie",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20049,15 +20211,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lea seydoux",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "jake laravia",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -23448,15 +23601,6 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Sat, 26 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "joe gomez",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -61230,15 +61374,6 @@
       "last_seen": "2026-12-18",
       "traffic": "2000+",
       "published": "Fri, 18 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cboe volatility index",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 14:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
