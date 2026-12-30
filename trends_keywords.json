@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T06:01:22.095588+00:00",
-  "total": 8205,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-30T06:31:10.316501+00:00",
+  "total": 8210,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -1018,7 +1018,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 19:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1117,7 +1117,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 19:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1333,7 +1333,7 @@
       "country": "GB",
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1342,7 +1342,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-30",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1360,7 +1360,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1378,7 +1378,7 @@
       "country": "US",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-30",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1398,6 +1398,78 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron taylor johnson",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wielka brytania",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers schedule",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-30",
+      "traffic": "500+",
+      "published": "Tue, 29 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louisville vs auburn prediction",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "2000+",
+      "published": "Tue, 29 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rebecca ferguson",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Tue, 29 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan gosling movies",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eastenders eastenders",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Tue, 29 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ricky morton",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Tue, 29 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12720,15 +12792,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "aaron taylor johnson",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sat, 26 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -64914,15 +64977,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "wielka brytania",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 06:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wendell smallwood",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -67566,15 +67620,6 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Mon, 14 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lakers schedule",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "1000+",
-      "published": "Mon, 14 Dec 2026 19:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
