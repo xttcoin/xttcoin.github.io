@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T10:31:13.625080+00:00",
-  "total": 8258,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-30T11:01:09.946262+00:00",
+  "total": 8262,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -2044,7 +2044,7 @@
       "country": "US",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-30",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2145,6 +2145,69 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "石油",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "johan manzambi",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars: knights of the old republic remake",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "happy new year",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emmerdale belle",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "garvaghy road",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "england rugby world cup projections",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4038,15 +4101,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "石油",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dan lawrence",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -4583,15 +4637,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "johan manzambi",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -9214,15 +9259,6 @@
     },
     {
       "keyword": "kellie bright mick survival eastenders",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 02:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "star wars: knights of the old republic remake",
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
