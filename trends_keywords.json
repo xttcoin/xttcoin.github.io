@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T09:08:03.814286+00:00",
-  "total": 8672,
-  "new_count": 2,
-  "update_count": 18,
+  "updated_at": "2026-12-31T09:31:22.683309+00:00",
+  "total": 8675,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -2044,7 +2044,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2062,7 +2062,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Thu, 31 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2073,6 +2073,60 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ubisoft",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "goldie hawn",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeff bezos",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "minnie driver heist thriller review",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kashmir",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pedro pascal",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3615,15 +3669,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ubisoft",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "stable ronaldo",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -3963,15 +4008,6 @@
       "last_seen": "2026-12-30",
       "traffic": "5000+",
       "published": "Tue, 29 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "goldie hawn",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 01:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20590,15 +20626,6 @@
     },
     {
       "keyword": "laura hamilton",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 09:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jeff bezos",
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
