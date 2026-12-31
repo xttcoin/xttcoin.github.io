@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T03:01:12.506673+00:00",
-  "total": 8589,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-31T03:31:12.273617+00:00",
+  "total": 8595,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -861,6 +861,87 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "lidom",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raúl castro",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "baker mayfield",
+      "country": "US",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "punisher",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "toronto raptors",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cher",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lauri markkanen",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex sarr",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors vs rockets",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "january uk border changes ireland",
       "country": "GB",
       "first_seen": "2026-12-29",
@@ -1659,15 +1740,6 @@
       "last_seen": "2026-12-30",
       "traffic": "500+",
       "published": "Tue, 29 Dec 2026 18:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lidom",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Tue, 29 Dec 2026 18:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9426,15 +9498,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 09:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "raúl castro",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48467,15 +48530,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-20",
       "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "baker mayfield",
-      "country": "US",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
