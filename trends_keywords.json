@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T17:31:07.634138+00:00",
-  "total": 8798,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-31T18:01:18.199438+00:00",
+  "total": 8807,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -3430,7 +3430,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 08:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3493,7 +3493,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3538,7 +3538,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3565,7 +3565,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3574,7 +3574,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3585,6 +3585,105 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "market close today",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftse 100 index",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kaitlyn bristowe",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sandra bullock",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron philo",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abu dhabi",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james pearce jr",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gator game",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andy cohen engaged",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-ittihad vs al-taawoun",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "london fireworks",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36006,15 +36105,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "market close today",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 08:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "labour mansion tax pensioners",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -40548,15 +40638,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 09:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ftse 100 index",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23",
-      "traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
