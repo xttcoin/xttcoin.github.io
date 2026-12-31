@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T22:31:11.146628+00:00",
-  "total": 8924,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2026-12-31T23:01:11.063507+00:00",
+  "total": 8937,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4897,7 +4897,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Thu, 31 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5034,6 +5034,177 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "olivia colman",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elsinore",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuban donald trump",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew scott",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sam houston basketball",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "owen wilson",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kris dunn",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nancy mace lodging reimbursement report",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrea bocelli",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jahmyr gibbs injury",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cleveland clinic anthem",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "s&p 500",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john david baker",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pete golding",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rtve",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rtve directo",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ink film",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "russell brand",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robinio vaz",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 14:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9708,15 +9879,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "olivia colman",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "spfl table",
       "country": "GB",
       "first_seen": "2026-12-20",
@@ -11544,15 +11706,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "elsinore",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "boat",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -11811,15 +11964,6 @@
       "last_seen": "2026-12-29",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 00:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cuban donald trump",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "10000+",
-      "published": "Tue, 29 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -48111,15 +48255,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "andrew scott",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "pike",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -70161,15 +70296,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sam houston basketball",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nuggets vs trail blazers",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -72569,15 +72695,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "owen wilson",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
       "published": "Wed, 16 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
