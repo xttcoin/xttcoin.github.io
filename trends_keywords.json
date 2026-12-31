@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-30T23:31:16.008580+00:00",
-  "total": 8516,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-31T00:01:07.327233+00:00",
+  "total": 8530,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
+    {
+      "keyword": "angelina jolie",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lea seydoux",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tui data breach",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maggie oliver",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "camryn manheim",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fpl price changes",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wizards vs raptors",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oilers vs bruins",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen duren",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hyundai kia 80 million settlement",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin gaethje",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "la habana",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "judge allows trump golf vote",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flooding death valley",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "penn state football coach",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2 world trade center",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul rudd",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts live",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year honours list 2027 full list pdf",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lando norris",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
     {
       "keyword": "january uk border changes ireland",
       "country": "GB",
@@ -5082,24 +5262,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "angelina jolie",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lea seydoux",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "joe gomez",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -5244,30 +5406,12 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "tui data breach",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "william shatner",
       "country": "US",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-30",
       "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "maggie oliver",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5349,24 +5493,6 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "camryn manheim",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
-      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fpl price changes",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
-      "published": "Wed, 30 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
