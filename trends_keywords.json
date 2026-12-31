@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T10:31:06.068055+00:00",
-  "total": 8688,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2026-12-31T11:01:13.060675+00:00",
+  "total": 8695,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -2152,7 +2152,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 01:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2215,7 +2215,7 @@
       "country": "GB",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2251,7 +2251,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2260,7 +2260,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2271,6 +2271,105 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 01:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eva longoria",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sf weather",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "frontier airlines",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chinese new year 2027",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california storm flooding",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saudi pro league",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "réveillon du nouvel an",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "judgment",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 02:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ajunul anului nou",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael appleton",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "réveillon du nouvel an",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4763,15 +4862,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 04:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "eva longoria",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
       "published": "Wed, 30 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -8889,15 +8979,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "sf weather",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "boat",
       "country": "GB",
       "first_seen": "2026-12-18",
@@ -12045,15 +12126,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "frontier airlines",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "5000+",
-      "published": "Tue, 29 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19362,15 +19434,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sun, 27 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "chinese new year 2027",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
