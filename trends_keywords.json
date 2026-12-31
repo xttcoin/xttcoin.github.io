@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T12:31:10.675014+00:00",
-  "total": 8717,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2026-12-31T13:01:14.790420+00:00",
+  "total": 8725,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2512,7 +2512,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2521,7 +2521,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2611,7 +2611,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2631,6 +2631,132 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dylan dreyer",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wcco staff departures",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lamine camara",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "togo",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kyle busch",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year's eve events near me",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump account deadline",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "plane crashed",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "supermarket chain",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power ball",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump iran news",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "max dowman",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex scott",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5127,15 +5253,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dylan dreyer",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 04:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "justin trudeau",
       "country": "US",
       "first_seen": "2026-12-30",
@@ -5258,15 +5375,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "traffic": "100+",
-      "published": "Wed, 30 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "wcco staff departures",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -10047,15 +10155,6 @@
       "last_seen": "2026-12-29",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ryan seacrest",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
-      "published": "Tue, 29 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38481,15 +38580,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lamine camara",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 03:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "overseas citizenship of india",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -42725,15 +42815,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "togo",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
       "published": "Tue, 22 Dec 2026 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -76610,15 +76691,6 @@
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "traffic": "200+",
-      "published": "Mon, 14 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kyle busch",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "100+",
       "published": "Mon, 14 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
