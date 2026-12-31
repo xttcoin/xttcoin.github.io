@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T20:01:10.084381+00:00",
-  "total": 8859,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2026-12-31T20:31:26.017758+00:00",
+  "total": 8873,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -4132,7 +4132,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "10000+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4224,6 +4224,159 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denzel washington",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david mitchell",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon miller",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tennessee vs texas a&m",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dennis schroder",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john daly",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nuggets vs timberwolves",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jake renfro",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe keery",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hawks vs bucks",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cavaliers vs clippers",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ben stiller",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beyonce",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gta 6 new patch",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "priya eastenders",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when does traitors start",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abu dhabi",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 11:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -32343,15 +32496,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "denzel washington",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "greta gerwig",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -37415,15 +37559,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-24",
       "traffic": "1000+",
-      "published": "Thu, 24 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "david mitchell",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
       "published": "Thu, 24 Dec 2026 12:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -56194,15 +56329,6 @@
     },
     {
       "keyword": "justice department comey indictment failure",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brandon miller",
       "country": "US",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
