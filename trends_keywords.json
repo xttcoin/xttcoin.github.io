@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T00:31:09.461120+00:00",
-  "total": 8544,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-31T01:01:14.190256+00:00",
+  "total": 8555,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -280,7 +280,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -313,6 +313,141 @@
     },
     {
       "keyword": "dunnes stores",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael porter jr",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anderson cooper",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "youtube tv",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry hamlin",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe rogan",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter episode 3",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "duke vs georgia tech",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan seacrest face",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tnt",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kansas vs west virginia",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bulls vs celtics",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs wizards",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kenny ortega",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new years eve",
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
@@ -6086,15 +6221,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michael porter jr",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 17:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -21606,15 +21732,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "anderson cooper",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 20:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "stephen amell",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -28755,15 +28872,6 @@
       "keyword": "nfl",
       "country": "GB",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-25",
-      "traffic": "2000+",
-      "published": "Fri, 25 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "youtube tv",
-      "country": "US",
-      "first_seen": "2026-12-19",
       "last_seen": "2026-12-25",
       "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 10:10:00 -0800",
@@ -41664,15 +41772,6 @@
       "last_seen": "2026-12-22",
       "traffic": "20000+",
       "published": "Tue, 22 Dec 2026 06:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harry hamlin",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "500+",
-      "published": "Tue, 22 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
