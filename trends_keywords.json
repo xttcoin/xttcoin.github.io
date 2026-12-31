@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T06:31:10.804474+00:00",
-  "total": 8630,
-  "new_count": 1,
-  "update_count": 19,
+  "updated_at": "2026-12-31T07:01:27.461290+00:00",
+  "total": 8633,
+  "new_count": 3,
+  "update_count": 17,
   "failed_countries": [],
   "keywords": [
     {
@@ -1360,7 +1360,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1405,7 +1405,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 21:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1450,7 +1450,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1487,6 +1487,51 @@
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the office",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daily record",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "australian open",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie cast",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "houston rockets vs golden state warriors",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "20000+",
       "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -17215,15 +17260,6 @@
     },
     {
       "keyword": "jaden daniels",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 17:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the office",
       "country": "US",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
@@ -36830,15 +36866,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "daily record",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
       "published": "Tue, 22 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
