@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T09:01:15.854846+00:00",
-  "total": 8670,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2026-12-31T09:08:03.814286+00:00",
+  "total": 8672,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -1990,7 +1990,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2019,6 +2019,60 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "robbie williams",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seth rogen",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "richard madeley",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "togo",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kickboxing",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump iran",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9165,15 +9219,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "robbie williams",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-29",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -29400,15 +29445,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "seth rogen",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 06:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "idris elba",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -32745,15 +32781,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "richard madeley",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -41889,15 +41916,6 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "togo",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Mon, 21 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
