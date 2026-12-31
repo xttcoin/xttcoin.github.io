@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T00:01:07.327233+00:00",
-  "total": 8530,
+  "updated_at": "2026-12-31T00:31:09.461120+00:00",
+  "total": 8544,
   "new_count": 14,
   "update_count": 6,
   "failed_countries": [],
@@ -37,7 +37,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -46,7 +46,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -183,6 +183,141 @@
       "last_seen": "2026-12-31",
       "traffic": "5000+",
       "published": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is lebron playing tonight",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "braden pegan",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "byu vs georgia",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "morgan scalley",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celtics vs bulls",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steve smith",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steve smith sr",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brazos county",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kaleena smith",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ncaa football today",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ball drop",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pistons vs pelicans",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the secret genius of the traitors",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is new years",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dunnes stores",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11172,15 +11307,6 @@
       "last_seen": "2026-12-28",
       "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "is lebron playing tonight",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
