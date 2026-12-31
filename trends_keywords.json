@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T18:01:18.199438+00:00",
-  "total": 8807,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-31T18:31:09.189248+00:00",
+  "total": 8818,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -3538,7 +3538,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3610,7 +3610,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3684,6 +3684,123 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sandra bullock",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom hanks",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hurricanes vs red wings",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canadiens vs lightning",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "penguins vs senators",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "capitals vs blue jackets",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "smu vs ucla",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tim walz",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nebraska football roster",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james pearce jr",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "best films of 2026",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hogmanay edinburgh",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 10:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 09:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18462,15 +18579,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sandra bullock",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36066,15 +36174,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tom hanks",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Thu, 24 Dec 2026 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
