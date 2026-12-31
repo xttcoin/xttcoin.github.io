@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T04:31:08.083434+00:00",
-  "total": 8611,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2026-12-31T05:01:15.653417+00:00",
+  "total": 8618,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1119,6 +1119,105 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "devin booker",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandin podziemski",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen brunson",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfb",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mikal bridges",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amanda kohberger",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "big 12",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neeraj datta",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "upcoming movies 2027",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "memphis basketball",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "powerball drawing",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7113,15 +7212,6 @@
       "last_seen": "2026-12-29",
       "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "devin booker",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22299,15 +22389,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "brandin podziemski",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 20:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "anya taylor-joy",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -28560,15 +28641,6 @@
       "last_seen": "2026-12-25",
       "traffic": "500+",
       "published": "Fri, 25 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jalen brunson",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -54722,15 +54794,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
       "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cfb",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
       "published": "Sat, 19 Dec 2026 00:20:00 -0800",
       "source": "Google Trends RSS"
     },
