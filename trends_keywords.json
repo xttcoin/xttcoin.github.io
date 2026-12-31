@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T08:01:09.524365+00:00",
-  "total": 8650,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2026-12-31T08:31:06.697229+00:00",
+  "total": 8658,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1621,7 +1621,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1666,7 +1666,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1693,7 +1693,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "1000+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 23:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1776,6 +1776,114 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "invincible",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the middle",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meteorologia",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "austin butler",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gael garcia bernal",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ftd brothers",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "british gas",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "duhan van der merwe",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "equerry",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andrew garfield",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mog battle",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim jong un cuba",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18633,15 +18741,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sun, 27 Dec 2026 02:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "invincible",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 01:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -54681,15 +54780,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "the middle",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ezra frech",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -60019,15 +60109,6 @@
     },
     {
       "keyword": "времето",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "meteorologia",
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
@@ -74982,15 +75063,6 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Sun, 13 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "austin butler",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
