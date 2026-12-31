@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T21:01:06.193387+00:00",
-  "total": 8882,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2026-12-31T21:31:06.812624+00:00",
+  "total": 8893,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -4521,6 +4521,177 @@
       "last_seen": "2026-12-31",
       "traffic": "500+",
       "published": "Thu, 31 Dec 2026 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "william shatner",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hunger games",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "olivia wilde",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "edward norton",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "catherine zeta jones",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james marsden",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pascal siakam",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "qatar",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "grok 5",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "waymond jordan",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james madison basketball",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 13:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "five-star dl kellan hall",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miami fl vs nc state",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "big ten vs sec bowl games 2026",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the are murders",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 13:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil collins",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doha",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ο καιρόσ αύριο",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new years countdown",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9606,15 +9777,6 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "william shatner",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30",
-      "traffic": "1000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17907,15 +18069,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "hunger games",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 08:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "harlequins vs northampton",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -18480,15 +18633,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "olivia wilde",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19191,15 +19335,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "edward norton",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 13:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -25863,15 +25998,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "catherine zeta jones",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tennis",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -28440,15 +28566,6 @@
       "keyword": "katherine ryan",
       "country": "GB",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "james marsden",
-      "country": "GB",
-      "first_seen": "2026-12-18",
       "last_seen": "2026-12-26",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 13:00:00 -0800",
@@ -43491,15 +43608,6 @@
       "last_seen": "2026-12-22",
       "traffic": "500+",
       "published": "Mon, 21 Dec 2026 20:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "pascal siakam",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -63030,15 +63138,6 @@
       "last_seen": "2026-12-18",
       "traffic": "1000+",
       "published": "Fri, 18 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "qatar",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
