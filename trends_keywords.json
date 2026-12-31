@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T15:01:07.676610+00:00",
-  "total": 8756,
-  "new_count": 3,
-  "update_count": 17,
+  "updated_at": "2026-12-31T15:31:10.401937+00:00",
+  "total": 8764,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2854,7 +2854,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2998,7 +2998,7 @@
       "country": "GB",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3061,7 +3061,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3070,7 +3070,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3088,7 +3088,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-31",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 31 Dec 2026 06:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3126,6 +3126,87 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miniseries",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "covid news today",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what college football games are on today",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jay leno",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-kholood club - al-hazm",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "doctor doom",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nfl new years eve game",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gwen campbell",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tank",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39557,15 +39638,6 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "traffic": "2000+",
-      "published": "Wed, 23 Dec 2026 07:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "miniseries",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
       "published": "Wed, 23 Dec 2026 07:00:00 -0800",
       "source": "Google Trends RSS"
     },
