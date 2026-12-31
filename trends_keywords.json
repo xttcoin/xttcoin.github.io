@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T04:01:34.822094+00:00",
-  "total": 8603,
+  "updated_at": "2026-12-31T04:31:08.083434+00:00",
+  "total": 8611,
   "new_count": 8,
   "update_count": 12,
   "failed_countries": [],
@@ -550,7 +550,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 17:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -757,7 +757,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -937,7 +937,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1029,6 +1029,96 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "simone biles",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zoe saldana",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "madonna inn",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dampier utah girlfriend",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "national championship 2027",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vj edgecombe",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dejounte murray",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tucson international airport",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "orange bowl",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zara larsson fight",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17049,15 +17139,6 @@
       "last_seen": "2026-12-27",
       "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 18:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "simone biles",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -67304,15 +67385,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 20:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "zoe saldana",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
