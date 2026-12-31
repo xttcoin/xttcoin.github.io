@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T05:31:12.282723+00:00",
-  "total": 8622,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2026-12-31T06:01:11.889366+00:00",
+  "total": 8629,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -937,7 +937,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 19:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1326,6 +1326,123 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "countdown nye",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "druski",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daredevil",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "catherine, princess of wales",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warriors",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Wed, 30 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather birmingham",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tia chan",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex laferriere",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what day is it",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is today new year's eve",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kiribati",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "跨年夜",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sylwester",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 20:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2991,15 +3108,6 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "countdown nye",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
-      "published": "Tue, 29 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7710,15 +7818,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "druski",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 21:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "denver nuggets",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -8112,15 +8211,6 @@
       "last_seen": "2026-12-29",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "daredevil",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -8967,15 +9057,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "catherine, princess of wales",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 04:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -32043,15 +32124,6 @@
       "last_seen": "2026-12-24",
       "traffic": "5000+",
       "published": "Wed, 23 Dec 2026 20:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "warriors",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "5000+",
-      "published": "Wed, 23 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -59583,15 +59655,6 @@
       "last_seen": "2026-12-18",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 21:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather birmingham",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 20:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
