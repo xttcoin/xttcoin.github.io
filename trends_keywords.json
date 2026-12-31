@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T14:01:08.856497+00:00",
-  "total": 8745,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-31T14:31:10.535268+00:00",
+  "total": 8753,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2737,7 +2737,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2863,7 +2863,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Thu, 31 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2890,7 +2890,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 05:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2982,6 +2982,105 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kelly ripa",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "daniel farke",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "crime",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryant wesco",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sovereign trust guernsey pilot payout",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "soap opera",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "will compton",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the price is right at night",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "boeing",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 05:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10911,15 +11010,6 @@
       "last_seen": "2026-12-29",
       "traffic": "500+",
       "published": "Tue, 29 Dec 2026 06:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kelly ripa",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -38487,15 +38577,6 @@
       "last_seen": "2026-12-23",
       "traffic": "200+",
       "published": "Wed, 23 Dec 2026 00:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "daniel farke",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -73389,15 +73470,6 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "crime",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
