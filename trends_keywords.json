@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T11:01:13.060675+00:00",
-  "total": 8695,
+  "updated_at": "2026-12-31T11:31:07.695290+00:00",
+  "total": 8702,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -2224,7 +2224,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2305,7 +2305,7 @@
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2341,7 +2341,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 02:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2370,6 +2370,96 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 02:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "letitia wright",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beyonce",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abdul el-sayed",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "steelers release michael badgley",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "happy new year eve",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonesboro mayor donya sartor",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fabio wardley",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eamonn holmes",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katherine schwarzenegger",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "foreign tongues",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37563,15 +37653,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "letitia wright",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-23",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "covid test",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -62943,15 +63024,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "beyonce",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 13:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "palworld removed epic games store",
       "country": "US",
       "first_seen": "2026-12-18",
@@ -63727,15 +63799,6 @@
     },
     {
       "keyword": "stick season 2",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 17:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "abdul el-sayed",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
