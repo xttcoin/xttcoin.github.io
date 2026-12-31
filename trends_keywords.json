@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T01:01:14.190256+00:00",
-  "total": 8555,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2026-12-31T01:31:15.795833+00:00",
+  "total": 8565,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -307,7 +307,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 16:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -424,7 +424,7 @@
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -453,6 +453,114 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "idris elba",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "widows bay",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "co state vs wisconsin",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bitcoin",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "louisville vs virginia tech",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new movies to stream",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aew",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "knicks vs jazz",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Wed, 30 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "76ers vs suns",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Wed, 30 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darian mensah",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "2000+",
+      "published": "Wed, 30 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year's eve 2027",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kings honours list",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "10000+",
+      "published": "Wed, 30 Dec 2026 16:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20559,15 +20667,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 13:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "idris elba",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sun, 27 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -41587,15 +41686,6 @@
     },
     {
       "keyword": "tadej pogačar",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "widows bay",
       "country": "US",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
