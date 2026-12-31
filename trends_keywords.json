@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T06:01:11.889366+00:00",
-  "total": 8629,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2026-12-31T06:31:10.804474+00:00",
+  "total": 8630,
+  "new_count": 1,
+  "update_count": 19,
   "failed_countries": [],
   "keywords": [
     {
@@ -1378,7 +1378,7 @@
       "country": "GB",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-31",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1443,6 +1443,51 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Wed, 30 Dec 2026 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "musician",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2026",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adam driver",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul rudd",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hawaii women's basketball",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "200+",
+      "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10032,15 +10077,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "musician",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-29",
-      "traffic": "5000+",
-      "published": "Tue, 29 Dec 2026 09:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "nba all star voting",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -14470,15 +14506,6 @@
     },
     {
       "keyword": "joe craddock",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 06:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "2026",
       "country": "US",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
@@ -22260,15 +22287,6 @@
       "last_seen": "2026-12-26",
       "traffic": "500+",
       "published": "Fri, 25 Dec 2026 19:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "adam driver",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -63434,15 +63452,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "paul rudd",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
