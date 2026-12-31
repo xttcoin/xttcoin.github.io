@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T07:01:27.461290+00:00",
-  "total": 8633,
+  "updated_at": "2026-12-31T07:31:10.577751+00:00",
+  "total": 8636,
   "new_count": 3,
   "update_count": 17,
   "failed_countries": [],
@@ -1360,7 +1360,7 @@
       "country": "GB",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-31",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1450,7 +1450,7 @@
       "country": "GB",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-31",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1533,6 +1533,78 @@
       "last_seen": "2026-12-31",
       "traffic": "20000+",
       "published": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sun",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "claudia winkleman",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "天氣",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 21:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "san diego",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "orai",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "새해 전야",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "100+",
+      "published": "Wed, 30 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "from tv series",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "1000+",
+      "published": "Wed, 30 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pogoda",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "traffic": "500+",
+      "published": "Wed, 30 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -2990,15 +3062,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sun",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-30",
-      "traffic": "100+",
       "published": "Tue, 29 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -16125,15 +16188,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "claudia winkleman",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tony robinson",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -22700,15 +22754,6 @@
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-26",
       "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "天氣",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
-      "traffic": "2000+",
       "published": "Fri, 25 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -32601,15 +32646,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 01:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "san diego",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -59933,15 +59969,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "orai",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
       "published": "Thu, 17 Dec 2026 23:10:00 -0800",
       "source": "Google Trends RSS"
     },
