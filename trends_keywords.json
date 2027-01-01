@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T00:01:06.293908+00:00",
-  "total": 8962,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2027-01-01T00:31:06.759005+00:00",
+  "total": 8981,
+  "new_count": 19,
+  "update_count": 1,
   "failed_countries": [],
   "keywords": [
     {
@@ -183,6 +183,186 @@
       "last_seen": "2027-01-01",
       "traffic": "2000+",
       "published": "Thu, 31 Dec 2026 15:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david muir",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uconn vs butler",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jets vs flames",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ray lewis",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lakers vs pelicans",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heat vs thunder",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alabama vs south carolina",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lsu vs auburn",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iran",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tristan vukcevic",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael caine",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pelicans vs lakers",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "power cuts",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "67",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mayor of london",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how much do london new year fireworks cost",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new years count down",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what day is it",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "countdown nye",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new year song",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -65946,15 +66126,6 @@
       "last_seen": "2026-12-17",
       "traffic": "10000+",
       "published": "Wed, 16 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "david muir",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Wed, 16 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
