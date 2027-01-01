@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T19:31:18.624682+00:00",
-  "total": 9382,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-01T20:01:08.873437+00:00",
+  "total": 9395,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -5311,7 +5311,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Fri, 1 Jan 2027 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5329,7 +5329,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 1 Jan 2027 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5338,7 +5338,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "500+",
+      "traffic": "2000+",
       "published": "Fri, 1 Jan 2027 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5403,6 +5403,150 @@
       "last_seen": "2027-01-01",
       "traffic": "10000+",
       "published": "Fri, 1 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeff bezos",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nigella lawson",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brennan johnson",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nhl games today",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "plaxico burress",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marist basketball",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darrent williams",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james garner",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas longhorns",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is the darts final",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stocks and shares isa income",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 11:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lily james",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "notre dame football",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 11:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new gladiators 2027",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "20000+",
+      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rose bowl",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul hollywood",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7362,15 +7506,6 @@
       "keyword": "goldie hawn",
       "country": "GB",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Thu, 31 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jeff bezos",
-      "country": "GB",
-      "first_seen": "2026-12-27",
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 01:10:00 -0800",
@@ -38301,15 +38436,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nigella lawson",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "euromillions results",
       "country": "GB",
       "first_seen": "2026-12-25",
@@ -58854,15 +58980,6 @@
       "last_seen": "2026-12-20",
       "traffic": "5000+",
       "published": "Sun, 20 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "brennan johnson",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
