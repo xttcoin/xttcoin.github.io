@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T15:01:07.319773+00:00",
-  "total": 9266,
-  "new_count": 16,
-  "update_count": 4,
+  "updated_at": "2027-01-01T15:31:10.287100+00:00",
+  "total": 9281,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3990,6 +3990,186 @@
       "last_seen": "2027-01-01",
       "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "myles lewis-skelly",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts results today",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaron ramsey",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirk ferentz",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efl",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wake forest",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "christina ricci",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "land clearing",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swansea vs charlton",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al ahly vs suez petrojet",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watford vs qpr",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "where is the rose bowl played",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marcus freeman wife",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "notre dame football schedule",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tan qindong medicinal liquor case",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west yorkshire police",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "romano transfer update man utd",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "championship table",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kim novak",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "portsmouth fc",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12912,15 +13092,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "myles lewis-skelly",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 10:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dundee united",
       "country": "GB",
       "first_seen": "2026-12-30",
@@ -14421,15 +14592,6 @@
       "last_seen": "2026-12-29",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts results today",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "2000+",
-      "published": "Mon, 28 Dec 2026 14:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21576,15 +21738,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 05:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "aaron ramsey",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 05:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -62682,15 +62835,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kirk ferentz",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 07:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ron howard",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -75603,15 +75747,6 @@
       "last_seen": "2026-12-16",
       "traffic": "10000+",
       "published": "Wed, 16 Dec 2026 10:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "efl",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "100+",
-      "published": "Wed, 16 Dec 2026 11:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
