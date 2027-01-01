@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T11:31:08.092804+00:00",
-  "total": 9169,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2027-01-01T12:01:06.188475+00:00",
+  "total": 9181,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -2836,7 +2836,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2874,6 +2874,150 @@
       "last_seen": "2027-01-01",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonesboro mayor donya sartor",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "local news",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flash flood warning",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "housing market",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playstation plus january 2027 games",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "home prices",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "movie times",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "torrie wilson",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "millwall vs wolves",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bank",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joel dommett",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swindon town",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "solar eclipse",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bowling",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what is the new hate crime storyline on coronation street involving todd grimshaw, lisa connor-swain, and eva price",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "universal credit 2027 rates",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5169,15 +5313,6 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jonesboro mayor donya sartor",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Thu, 31 Dec 2026 03:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20181,15 +20316,6 @@
       "last_seen": "2026-12-28",
       "traffic": "2000+",
       "published": "Mon, 28 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "local news",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36813,15 +36939,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Wed, 23 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "flash flood warning",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -73146,15 +73263,6 @@
       "last_seen": "2026-12-16",
       "traffic": "500+",
       "published": "Wed, 16 Dec 2026 02:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "housing market",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "10000+",
-      "published": "Wed, 16 Dec 2026 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
