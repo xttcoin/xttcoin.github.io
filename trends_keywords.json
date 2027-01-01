@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T20:31:08.416187+00:00",
-  "total": 9406,
+  "updated_at": "2027-01-01T21:01:27.743621+00:00",
+  "total": 9417,
   "new_count": 11,
   "update_count": 9,
   "failed_countries": [],
@@ -5626,7 +5626,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "1000+",
+      "traffic": "2000+",
       "published": "Fri, 1 Jan 2027 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5635,7 +5635,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5644,7 +5644,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -5718,6 +5718,159 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 12:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meryl streep",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cher",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luke littler net worth",
+      "country": "GB",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lamine yamal",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "siena basketball",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football bracket",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "playoff bracket",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "deb haaland",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heisman trophy",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dean butler",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dick vitale",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rachel traitors",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "two seasons 100% rotten tomatoes",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tarik muharemović",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 12:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leeds united fixtures",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester evening news",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7797,15 +7950,6 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 02:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "meryl streep",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10722,15 +10866,6 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cher",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 15:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20270,15 +20405,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "10000+",
-      "published": "Tue, 29 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "luke littler net worth",
-      "country": "GB",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -36075,15 +36201,6 @@
       "last_seen": "2026-12-25",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 00:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lamine yamal",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 00:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -61611,15 +61728,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "college football",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Fri, 18 Dec 2026 18:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "monkey",
       "country": "GB",
       "first_seen": "2026-12-19",
@@ -81291,15 +81399,6 @@
       "last_seen": "2026-12-15",
       "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "siena basketball",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "500+",
-      "published": "Tue, 15 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
