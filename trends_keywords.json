@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T13:01:07.797910+00:00",
-  "total": 9202,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2027-01-01T13:31:12.447233+00:00",
+  "total": 9217,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3187,7 +3187,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3288,6 +3288,177 @@
       "last_seen": "2027-01-01",
       "traffic": "500+",
       "published": "Fri, 1 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio lottery",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "championship",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nottingham forest f.c.",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bank of england",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "british royal family 2027 challenges",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "minnesota raffle 2027",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "formula 1",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "malfeasance in office",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon gill",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc playoff picture entering week 17",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ocmulgee mounds national historical park",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk climate crisis 2027",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom pidcock",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "love island all stars",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m1 closure",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter weather postpones efl games",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2026/27 world darts championship stats",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kieran trippier",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump on castros leaving",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -15558,15 +15729,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ohio lottery",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 03:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "eversource power outage",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -17390,15 +17552,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-29",
       "traffic": "5000+",
-      "published": "Tue, 29 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "championship",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 12:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -47004,15 +47157,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "nottingham forest f.c.",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "latveria",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -69590,15 +69734,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 01:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bank of england",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
       "published": "Thu, 17 Dec 2026 01:50:00 -0800",
       "source": "Google Trends RSS"
     },
