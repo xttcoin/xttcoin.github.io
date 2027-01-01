@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T08:31:06.658381+00:00",
-  "total": 9113,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2027-01-01T09:01:27.308642+00:00",
+  "total": 9124,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -2118,6 +2118,150 @@
       "last_seen": "2027-01-01",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lamine camara",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the walking dead",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "waymo",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the walking dead",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "school",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fundraiser",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canelo",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dui checkpoints",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "non emergency number",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kron4",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Thu, 31 Dec 2026 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather cardiff",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeffrey donaldson",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kevin sobieski",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saving challenge 2027",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "matt richardson",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 00:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premium bond checker",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 00:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4673,15 +4817,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-31",
       "traffic": "500+",
-      "published": "Thu, 31 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "lamine camara",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 04:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -23988,15 +24123,6 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 02:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the walking dead",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -49191,15 +49317,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "waymo",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
-      "published": "Sun, 20 Dec 2026 15:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "mers",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -51761,15 +51878,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 08:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "the walking dead",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 08:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -67323,15 +67431,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Wed, 16 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "school",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 14:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
