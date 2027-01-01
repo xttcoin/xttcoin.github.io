@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T04:01:05.655252+00:00",
-  "total": 9041,
-  "new_count": 7,
-  "update_count": 13,
+  "updated_at": "2027-01-01T04:31:07.792384+00:00",
+  "total": 9047,
+  "new_count": 6,
+  "update_count": 14,
   "failed_countries": [],
   "keywords": [
     {
@@ -1176,6 +1176,96 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "kirk herbstreit",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Thu, 31 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "glen powell",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason statham",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taika waititi",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joe flacco",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flacco",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "eric adams",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "keith urban and nicole kidman",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 20:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mamdani",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pikes peak fireworks",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 20:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "angelina jolie",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -2079,15 +2169,6 @@
       "keyword": "nfl mock draft 2027",
       "country": "US",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-31",
-      "traffic": "1000+",
-      "published": "Wed, 30 Dec 2026 19:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kirk herbstreit",
-      "country": "US",
-      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 19:40:00 -0800",
@@ -26277,15 +26358,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "glen powell",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "zach allen",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -29320,15 +29392,6 @@
     },
     {
       "keyword": "anthony davis",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jason statham",
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -51257,15 +51320,6 @@
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
       "traffic": "2000+",
-      "published": "Mon, 21 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "taika waititi",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "1000+",
       "published": "Mon, 21 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
