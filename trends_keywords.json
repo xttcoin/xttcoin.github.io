@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T02:01:08.093966+00:00",
-  "total": 9013,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2027-01-01T02:31:07.088113+00:00",
+  "total": 9018,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -640,7 +640,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 16:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -784,8 +784,98 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zac efron",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world juniors",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hugh grant",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "isaiah hartenstein",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canada",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tee higgins",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "evan mcpherson",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ja'kobi lane",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galaxy s27 ultra leaked cost",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tyler loop",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7130,15 +7220,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "zac efron",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -20661,15 +20742,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "world juniors",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "the onion",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -21486,15 +21558,6 @@
       "last_seen": "2026-12-27",
       "traffic": "500+",
       "published": "Sat, 26 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "hugh grant",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -40011,15 +40074,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "isaiah hartenstein",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "clint eastwood",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -45774,15 +45828,6 @@
       "keyword": "emma stone",
       "country": "US",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "canada",
-      "country": "US",
-      "first_seen": "2026-12-15",
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 04:00:00 -0800",
