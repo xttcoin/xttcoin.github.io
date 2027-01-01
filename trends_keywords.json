@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T23:01:08.457428+00:00",
-  "total": 9470,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2027-01-01T23:31:10.066502+00:00",
+  "total": 9483,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -1153,8 +1153,8 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 19:40:00 -0800",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6474,6 +6474,177 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al jazeera",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al jazeera",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil prices",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 games",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 14:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cnn news",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cnn",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "united states customs and border protection",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aljazeera",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alex gallant",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ahsoka",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ynet",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brandon sklenar",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "megan bayne",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chiefs chargers week 17 broadcast",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "department for work and pensions",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "28 years later",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 15:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mojtaba khamenei",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fox news",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adrian lewis",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22515,15 +22686,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "al jazeera",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "guy ritchie",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -22637,15 +22799,6 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "al jazeera",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
       "published": "Sun, 27 Dec 2026 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -22857,15 +23010,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "oil prices",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 01:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "iran war",
       "country": "US",
       "first_seen": "2026-12-21",
@@ -22980,15 +23124,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 01:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "2027 games",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 01:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27156,15 +27291,6 @@
       "last_seen": "2026-12-27",
       "traffic": "2000+",
       "published": "Sat, 26 Dec 2026 22:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cnn news",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
-      "traffic": "2000+",
-      "published": "Sat, 26 Dec 2026 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -71480,15 +71606,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Wed, 16 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cnn",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Wed, 16 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
