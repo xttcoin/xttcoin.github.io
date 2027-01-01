@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T12:01:06.188475+00:00",
-  "total": 9181,
-  "new_count": 12,
-  "update_count": 8,
+  "updated_at": "2027-01-01T12:31:11.903907+00:00",
+  "total": 9189,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -2917,7 +2917,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2953,7 +2953,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "published": "Fri, 1 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2962,7 +2962,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2980,7 +2980,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2989,7 +2989,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3018,6 +3018,105 @@
       "last_seen": "2027-01-01",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "1980s shopping mall closing january",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is the stock market open today",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "20000+",
+      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prince harry",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jeremiah smith nfl draft deadline",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "millwall vs wolves",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hubert hurkacz",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ms rachel",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adenovirus",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "downing street declaration",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jessie earl harry potter review",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pdc darts schedule today",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5682,15 +5781,6 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "1980s shopping mall closing january",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -30012,15 +30102,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "is the stock market open today",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "celtic vs motherwell",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -44553,15 +44634,6 @@
       "last_seen": "2026-12-23",
       "traffic": "500+",
       "published": "Wed, 23 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "prince harry",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "1000+",
-      "published": "Wed, 23 Dec 2026 10:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
