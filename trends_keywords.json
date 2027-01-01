@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:31:27.858832+00:00",
-  "total": 9098,
+  "updated_at": "2027-01-01T08:01:29.785172+00:00",
+  "total": 9105,
   "new_count": 7,
   "update_count": 13,
   "failed_countries": [],
@@ -1729,7 +1729,7 @@
       "country": "GB",
       "first_seen": "2026-12-18",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1774,7 +1774,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1911,6 +1911,105 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blade",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "margot robbie",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "погода",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "времето",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west coast new years countdown",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california new years countdown live",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marcin rozalski",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 23:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk visa policy shifts 2027",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lotto set for life results",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Thu, 31 Dec 2026 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "időjárás",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hava durumu",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -37284,15 +37383,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "blade",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "am",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -46155,15 +46245,6 @@
       "last_seen": "2026-12-22",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 01:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "margot robbie",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "100+",
-      "published": "Tue, 22 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -59028,15 +59109,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "погода",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
-      "traffic": "500+",
-      "published": "Fri, 18 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ynw melly",
       "country": "US",
       "first_seen": "2026-12-14",
@@ -64235,15 +64307,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
       "traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 23:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "времето",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
       "published": "Thu, 17 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
