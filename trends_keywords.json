@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T07:01:20.867772+00:00",
-  "total": 9091,
-  "new_count": 6,
-  "update_count": 14,
+  "updated_at": "2027-01-01T07:31:27.858832+00:00",
+  "total": 9098,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1576,7 +1576,7 @@
       "country": "GB",
       "first_seen": "2026-12-30",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1774,7 +1774,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1783,8 +1783,134 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Thu, 31 Dec 2026 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "天氣",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premium bonds",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Thu, 31 Dec 2026 21:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elle fanning",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ryan gosling",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 23:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "500000+",
+      "published": "Thu, 31 Dec 2026 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lindsay lohan",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "willem dafoe",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "star wars starfighter",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ken jeong",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ktvb",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "space needle fireworks",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emilia clarke",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "emmerdale emmerdale",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "meteo",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3264,15 +3390,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "天氣",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Wed, 30 Dec 2026 21:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "san diego",
       "country": "US",
       "first_seen": "2026-12-24",
@@ -3463,15 +3580,6 @@
     },
     {
       "keyword": "steph mcgovern",
-      "country": "GB",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Wed, 30 Dec 2026 23:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "premium bonds",
       "country": "GB",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
@@ -8067,15 +8175,6 @@
       "last_seen": "2026-12-30",
       "traffic": "1000+",
       "published": "Tue, 29 Dec 2026 19:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "elle fanning",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19464,15 +19563,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ryan gosling",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "today's news",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -27660,15 +27750,6 @@
       "last_seen": "2026-12-26",
       "traffic": "100+",
       "published": "Fri, 25 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
-      "traffic": "50000+",
-      "published": "Fri, 25 Dec 2026 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -54042,15 +54123,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lindsay lohan",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 22:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "anya taylor joy",
       "country": "US",
       "first_seen": "2026-12-16",
@@ -69150,15 +69222,6 @@
       "last_seen": "2026-12-17",
       "traffic": "100+",
       "published": "Thu, 17 Dec 2026 05:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "willem dafoe",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
