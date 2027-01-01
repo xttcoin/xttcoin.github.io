@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T17:31:10.255803+00:00",
-  "total": 9340,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2027-01-01T18:01:07.584824+00:00",
+  "total": 9352,
+  "new_count": 12,
+  "update_count": 8,
   "failed_countries": [],
   "keywords": [
     {
@@ -4807,7 +4807,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4816,7 +4816,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4825,7 +4825,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 09:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -4845,6 +4845,150 @@
       "last_seen": "2027-01-01",
       "traffic": "10000+",
       "published": "Fri, 1 Jan 2027 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "youtube tv",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jordan ayew",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hbo max",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sinkhole",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hank brown",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bowling",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael reinstein",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie 2027 release news",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leonard moore",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "debut movie",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when do democrats take over congress",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jonaz walton",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "salman khan",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 09:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "johnny moynihan",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 09:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "burnley",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 09:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "line of duty trailer",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 09:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -5169,15 +5313,6 @@
       "last_seen": "2026-12-31",
       "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 16:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "youtube tv",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31",
-      "traffic": "5000+",
-      "published": "Wed, 30 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -31367,15 +31502,6 @@
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "traffic": "1000+",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jordan ayew",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -64536,15 +64662,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "hbo max",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "original x-men avengers doomsday farewell",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -70698,15 +70815,6 @@
       "last_seen": "2026-12-17",
       "traffic": "5000+",
       "published": "Wed, 16 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "sinkhole",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
