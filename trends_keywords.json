@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T14:31:08.903166+00:00",
-  "total": 9250,
-  "new_count": 19,
-  "update_count": 1,
+  "updated_at": "2027-01-01T15:01:07.319773+00:00",
+  "total": 9266,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -3810,6 +3810,186 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dustin hoffman",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "premier league schedule",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marcus freeman",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al pacino",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "middlesbrough vs preston",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "desmond howard",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "georgia game",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swansea ma",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "millie bobby brown family photo",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "annette smith-knight",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 military pay",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nobody wants this",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bromley vs stevenage",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "afc wimbledon vs peterborough",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m74",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leyton orient vs oxford utd",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blackpool vs doncaster",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "coronation street dorin",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rochdale vs chesterfield",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 06:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wigan athletic vs bradford city",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9348,15 +9528,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dustin hoffman",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 16:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "iowa state basketball",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -12963,15 +13134,6 @@
       "last_seen": "2026-12-30",
       "traffic": "1000+",
       "published": "Wed, 30 Dec 2026 11:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "premier league schedule",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "traffic": "2000+",
-      "published": "Wed, 30 Dec 2026 11:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27519,15 +27681,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "marcus freeman",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 11:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tamyra mensah stock",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -37965,15 +38118,6 @@
       "last_seen": "2026-12-24",
       "traffic": "500+",
       "published": "Wed, 23 Dec 2026 16:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "al pacino",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 17:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
