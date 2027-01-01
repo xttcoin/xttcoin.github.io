@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T14:01:30.353183+00:00",
-  "total": 9231,
-  "new_count": 14,
-  "update_count": 6,
+  "updated_at": "2027-01-01T14:31:08.903166+00:00",
+  "total": 9250,
+  "new_count": 19,
+  "update_count": 1,
   "failed_countries": [],
   "keywords": [
     {
@@ -3630,6 +3630,186 @@
       "last_seen": "2027-01-01",
       "traffic": "500+",
       "published": "Fri, 1 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college football today",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham vs bolton",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "browns jaguars trade travis hunter",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new years parade",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "skyblivion march 20 2027 release",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uga game",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "theme park closes after years",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john connolly",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "celebrity",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "theranos",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "middlesbrough vs preston",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wrexham vs bolton",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "norwich city vs lincoln city",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "derby county vs blackburn rovers",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "swansea vs charlton",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "watford vs qpr",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west brom vs stoke city",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "southampton vs cardiff city",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wycombe vs leicester city",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "port vale vs fleetwood",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 06:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -68330,15 +68510,6 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "traffic": "10000+",
-      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "college football today",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "20000+",
       "published": "Fri, 18 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
