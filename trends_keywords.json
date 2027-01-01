@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T22:01:10.705505+00:00",
-  "total": 9451,
-  "new_count": 17,
-  "update_count": 3,
+  "updated_at": "2027-01-01T22:31:08.328194+00:00",
+  "total": 9458,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -1198,8 +1198,8 @@
       "country": "US",
       "first_seen": "2026-12-26",
       "last_seen": "2027-01-01",
-      "traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 20:00:00 -0800",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -6211,7 +6211,7 @@
       "country": "GB",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
-      "traffic": "20000+",
+      "traffic": "5000+",
       "published": "Fri, 1 Jan 2027 13:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -6231,6 +6231,123 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 13:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "spurs game today",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "penelope cruz",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aj dybantsa",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "erin andrews",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ethan ampadu",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fort lauderdale airport",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kristaps porzingis",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fll airport",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wild vs penguins",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "chad morris",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "beekeeper 2",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 13:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "worlds strongest man",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 14:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heath ledger",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9866,15 +9983,6 @@
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "traffic": "500+",
-      "published": "Thu, 31 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "spurs game today",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 10:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -15684,15 +15792,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "penelope cruz",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "arbeloa",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -19766,15 +19865,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-29",
       "traffic": "2000+",
-      "published": "Tue, 29 Dec 2026 11:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "aj dybantsa",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
       "published": "Tue, 29 Dec 2026 11:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -30819,15 +30909,6 @@
       "last_seen": "2026-12-26",
       "traffic": "50000+",
       "published": "Fri, 25 Dec 2026 17:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "erin andrews",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-26",
-      "traffic": "1000+",
-      "published": "Fri, 25 Dec 2026 17:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -45471,15 +45552,6 @@
       "last_seen": "2026-12-23",
       "traffic": "1000+",
       "published": "Wed, 23 Dec 2026 01:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ethan ampadu",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -73514,15 +73586,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 12:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fort lauderdale airport",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
       "published": "Thu, 17 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
