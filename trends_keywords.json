@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T16:01:05.796711+00:00",
-  "total": 9296,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2027-01-01T16:31:09.396008+00:00",
+  "total": 9312,
+  "new_count": 16,
+  "update_count": 4,
   "failed_countries": [],
   "keywords": [
     {
@@ -4350,6 +4350,186 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "phil taylor",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ally pally",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "millie bobby brown",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "magic johnson",
+      "country": "US",
+      "first_seen": "2026-12-22",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pechanga band land bill vetoed",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arthur sales",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dar e nijaat last episode",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "georgia football",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is cooper flagg playing tonight",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jensen huang",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jocelyn benson",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-nassr vs al-hilal",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ncaa division i women's basketball",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west brom",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cozier duberry",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arthur sales",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "filip hrgovic frank sanchez boxing",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 08:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "al-nassr vs al-hilal",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john part",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "us destroyer aerial drone interceptions",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 07:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -17403,15 +17583,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "phil taylor",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "south africa vs india",
       "country": "US",
       "first_seen": "2026-12-26",
@@ -24050,15 +24221,6 @@
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
       "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 15:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ally pally",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
       "published": "Mon, 28 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -36627,15 +36789,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "millie bobby brown",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "traffic": "100+",
-      "published": "Fri, 25 Dec 2026 10:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "kyle monangai",
       "country": "US",
       "first_seen": "2026-12-25",
@@ -46910,15 +47063,6 @@
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 16:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "magic johnson",
-      "country": "US",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
       "published": "Mon, 21 Dec 2026 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
