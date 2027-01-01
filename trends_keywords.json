@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T13:31:12.447233+00:00",
-  "total": 9217,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2027-01-01T14:01:30.353183+00:00",
+  "total": 9231,
+  "new_count": 14,
+  "update_count": 6,
   "failed_countries": [],
   "keywords": [
     {
@@ -3322,7 +3322,7 @@
       "country": "GB",
       "first_seen": "2026-12-17",
       "last_seen": "2027-01-01",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -3459,6 +3459,177 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ncaa football today",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal transfer news",
+      "country": "GB",
+      "first_seen": "2026-12-14",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cinema",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "winter storm",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts prize money",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kurt warner",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cbs mornings cbs mornings",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is whole foods open today",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "british royal family",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the invite",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neom vs al-ahli",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "2027 military pay raise",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "is michaels open on new year's day",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katie timmerman oregon",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "neom vs al-ahli",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flashscore darts",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colchester united",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rising electricity use great britain",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason sudeikis",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 05:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3720,15 +3891,6 @@
       "last_seen": "2026-12-31",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 16:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ncaa football today",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "2000+",
-      "published": "Wed, 30 Dec 2026 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -16323,15 +16485,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "arsenal transfer news",
-      "country": "GB",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-29",
-      "traffic": "500+",
-      "published": "Tue, 29 Dec 2026 06:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ticketmaster",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -20577,15 +20730,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "cinema",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24981,15 +25125,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "winter storm",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 02:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "glenn phillips catch",
       "country": "GB",
       "first_seen": "2026-12-27",
@@ -27849,15 +27984,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "darts prize money",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 13:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
