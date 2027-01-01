@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T09:31:53.619862+00:00",
-  "total": 9133,
-  "new_count": 0,
-  "update_count": 20,
+  "updated_at": "2027-01-01T10:01:06.330271+00:00",
+  "total": 9146,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2397,6 +2397,168 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "911",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is gta 6 online coming out",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry potter episode 3",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "todays football matches",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "perth wildcats",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dexter resurrection season 3",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "efl championship",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shia labeouf",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seth mclaughlin saints",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rihanna",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "darts schedule today",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "racing today",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "whats open today",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "horse racing today",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry and meghan 2027 plans",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what is a mog battle",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc wales news",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "new cars 2027",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -9183,15 +9345,6 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "911",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 23:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18834,15 +18987,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "when is gta 6 online coming out",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "bbc",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -21427,15 +21571,6 @@
     },
     {
       "keyword": "aljaž škorjanec",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 10:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harry potter episode 3",
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28",
@@ -28528,15 +28663,6 @@
     },
     {
       "keyword": "why is it called boxing day uk",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "100+",
-      "published": "Sat, 26 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "todays football matches",
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -37614,15 +37740,6 @@
       "last_seen": "2026-12-24",
       "traffic": "200+",
       "published": "Thu, 24 Dec 2026 00:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "perth wildcats",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Wed, 23 Dec 2026 23:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
