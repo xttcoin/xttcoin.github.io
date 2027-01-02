@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T08:31:07.416455+00:00",
-  "total": 9615,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2027-01-02T08:55:57.869595+00:00",
+  "total": 9617,
+  "new_count": 2,
+  "update_count": 18,
   "failed_countries": [],
   "keywords": [
     {
@@ -1459,7 +1459,7 @@
       "country": "US",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 22:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1774,8 +1774,80 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m5 traffic",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc news uk",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football transfer news man utd",
+      "country": "GB",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fire",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "anya taylor-joy",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weather manchester",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "karbala",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "marlon",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -15936,15 +16008,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "m5 traffic",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 05:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "rob gronkowski",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -24297,15 +24360,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "bbc news uk",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "npr",
       "country": "US",
       "first_seen": "2026-12-17",
@@ -25500,15 +25554,6 @@
       "last_seen": "2026-12-28",
       "traffic": "200+",
       "published": "Mon, 28 Dec 2026 05:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "football transfer news man utd",
-      "country": "GB",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-28",
-      "traffic": "5000+",
-      "published": "Mon, 28 Dec 2026 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -55689,15 +55734,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "fire",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tina daheley",
       "country": "GB",
       "first_seen": "2026-12-21",
@@ -73140,15 +73176,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "anya taylor-joy",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 00:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "raf fairford",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -76800,15 +76827,6 @@
       "last_seen": "2026-12-16",
       "traffic": "100+",
       "published": "Tue, 15 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "weather manchester",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 21:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
