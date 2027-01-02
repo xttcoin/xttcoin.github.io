@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T03:01:06.474795+00:00",
-  "total": 9552,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2027-01-02T03:31:06.541359+00:00",
+  "total": 9556,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -928,7 +928,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 18:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -939,6 +939,78 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "shia labeouf",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lauri markkanen",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bahrain",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ramadan 2027",
+      "country": "GB",
+      "first_seen": "2026-12-22",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "keyonte george",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlotte flair",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wall street journal cuba",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "seven movie",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3364,15 +3436,6 @@
     },
     {
       "keyword": "efl championship",
-      "country": "US",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "traffic": "100+",
-      "published": "Fri, 1 Jan 2027 01:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "shia labeouf",
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
@@ -8376,15 +8439,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "lauri markkanen",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 18:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "alex sarr",
       "country": "US",
       "first_seen": "2026-12-31",
@@ -12067,15 +12121,6 @@
     },
     {
       "keyword": "amare thomas",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "500+",
-      "published": "Thu, 31 Dec 2026 13:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bahrain",
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
@@ -49755,15 +49800,6 @@
       "last_seen": "2026-12-22",
       "traffic": "2000+",
       "published": "Mon, 21 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ramadan 2027",
-      "country": "GB",
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "traffic": "200+",
-      "published": "Mon, 21 Dec 2026 17:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
