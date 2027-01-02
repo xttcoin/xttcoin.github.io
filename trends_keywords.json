@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T11:01:10.690069+00:00",
-  "total": 9646,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2027-01-02T11:31:06.860320+00:00",
+  "total": 9655,
+  "new_count": 9,
+  "update_count": 11,
   "failed_countries": [],
   "keywords": [
     {
@@ -2143,7 +2143,7 @@
       "country": "US",
       "first_seen": "2026-12-31",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 2 Jan 2027 02:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2152,7 +2152,7 @@
       "country": "US",
       "first_seen": "2026-12-30",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 2 Jan 2027 02:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2188,7 +2188,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 2 Jan 2027 02:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2208,6 +2208,132 @@
       "last_seen": "2027-01-02",
       "traffic": "2000+",
       "published": "Sat, 2 Jan 2027 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "collision",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "reuters",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "itfc",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ipswich manager",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elina svitolina",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "xbox games",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "price of oil",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "todd kohlhepp",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 02:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cagliari vs genoa",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rupaul's drag race",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "climbing",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 03:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd 2027 transfer signing",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 03:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "road",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 02:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd darwin nunez news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 02:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -11685,15 +11811,6 @@
       "last_seen": "2026-12-31",
       "traffic": "1000+",
       "published": "Thu, 31 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "collision",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 07:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -24576,15 +24693,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "reuters",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "msnbc",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -35224,24 +35332,6 @@
     },
     {
       "keyword": "coleraine fc",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "itfc",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 07:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ipswich manager",
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
@@ -73996,15 +74086,6 @@
     },
     {
       "keyword": "umaine",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "100+",
-      "published": "Thu, 17 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "elina svitolina",
       "country": "US",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
