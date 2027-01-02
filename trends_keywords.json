@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T06:31:08.641335+00:00",
-  "total": 9584,
-  "new_count": 5,
-  "update_count": 15,
+  "updated_at": "2027-01-02T07:01:27.402970+00:00",
+  "total": 9592,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1369,7 +1369,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1432,7 +1432,7 @@
       "country": "US",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "500+",
+      "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1443,6 +1443,87 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "itv news",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "joseph baena",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuban drones",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mortgage loan rates today",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 22:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how many episodes in season 3 of p valley",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 22:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "park bo young",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 21:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "turkish airlines",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "etihad airways",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "etihad",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 21:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -55375,15 +55456,6 @@
     },
     {
       "keyword": "guardian best tv shows 2026",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "500+",
-      "published": "Mon, 21 Dec 2026 03:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "itv news",
       "country": "GB",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
