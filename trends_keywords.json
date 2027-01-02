@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T12:31:08.253132+00:00",
-  "total": 9679,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2027-01-02T13:01:33.082648+00:00",
+  "total": 9694,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -2503,7 +2503,7 @@
       "country": "US",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "2000+",
       "published": "Sat, 2 Jan 2027 04:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2613,6 +2613,177 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rihanna",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david moyes",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "elina svitolina",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harlan coben",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "maxim de cuyper",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sky news",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "haaretz",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pentagon no-bid contract spacex",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "growth stock",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sling",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rayo vallecano - atlético madrid",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tnt",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brighton manager",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cesc fàbregas",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ai finding software vulnerabilities",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david ornstein",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the starry night",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool vs coventry",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -4979,15 +5150,6 @@
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
       "traffic": "500+",
-      "published": "Fri, 1 Jan 2027 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "rihanna",
-      "country": "US",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "traffic": "100+",
       "published": "Fri, 1 Jan 2027 01:20:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -26952,15 +27114,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "david moyes",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "500+",
-      "published": "Mon, 28 Dec 2026 09:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "allianz stadium",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -29649,15 +29802,6 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "elina svitolina",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 00:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -39555,15 +39699,6 @@
       "keyword": "hilary duff",
       "country": "US",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "traffic": "200+",
-      "published": "Fri, 25 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "harlan coben",
-      "country": "US",
-      "first_seen": "2026-12-16",
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 05:10:00 -0800",
