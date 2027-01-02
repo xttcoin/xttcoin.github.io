@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T10:01:10.836802+00:00",
-  "total": 9637,
-  "new_count": 9,
-  "update_count": 11,
+  "updated_at": "2027-01-02T10:31:09.976002+00:00",
+  "total": 9641,
+  "new_count": 4,
+  "update_count": 16,
   "failed_countries": [],
   "keywords": [
     {
@@ -1882,7 +1882,7 @@
       "country": "US",
       "first_seen": "2026-12-24",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 2 Jan 2027 00:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1909,7 +1909,7 @@
       "country": "US",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Sat, 2 Jan 2027 01:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2100,6 +2100,42 @@
       "last_seen": "2027-01-02",
       "traffic": "500+",
       "published": "Sat, 2 Jan 2027 01:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pat lam",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 02:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uk bank closures 2027 list",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harry gray",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 02:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stabbing",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 01:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
