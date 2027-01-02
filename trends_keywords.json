@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T09:01:24.002727+00:00",
-  "total": 9617,
-  "new_count": 0,
-  "update_count": 20,
+  "updated_at": "2027-01-02T09:31:06.741966+00:00",
+  "total": 9628,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -1851,6 +1851,150 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "blade",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "solar eclipse",
+      "country": "GB",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "padel",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul giamatti",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin bieber",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newark liberty international airport",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jiri lehecka",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mayweather fight",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oman",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saudi arabia",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fans angry over postponed match",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd fabrizio romano news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "adrian scarborough",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cathay pacific",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "david miliband",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sheffield weather",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "christian mccaffrey",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -3687,15 +3831,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "blade",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2027-01-01",
-      "traffic": "100+",
-      "published": "Thu, 31 Dec 2026 23:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "margot robbie",
       "country": "US",
       "first_seen": "2026-12-22",
@@ -4737,15 +4872,6 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 03:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "solar eclipse",
-      "country": "GB",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "traffic": "500+",
-      "published": "Fri, 1 Jan 2027 03:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13070,15 +13196,6 @@
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "traffic": "10000+",
-      "published": "Thu, 31 Dec 2026 14:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "padel",
-      "country": "GB",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 14:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -41406,15 +41523,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "paul giamatti",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "200+",
-      "published": "Wed, 23 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "facundo herrera",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -68983,15 +69091,6 @@
     },
     {
       "keyword": "hurricanes",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "500+",
-      "published": "Thu, 17 Dec 2026 20:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "justin bieber",
       "country": "US",
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
