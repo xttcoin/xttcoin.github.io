@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T02:31:07.954489+00:00",
-  "total": 9544,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2027-01-02T03:01:06.474795+00:00",
+  "total": 9552,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -813,6 +813,132 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 17:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "punisher",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "television show",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark ruffalo",
+      "country": "US",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bradley cooper",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "santi aldama",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "reese witherspoon",
+      "country": "GB",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "u.s. cuba",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charlize theron",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "collin murray boyles",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "c-130",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rockets",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jazz vs celtics",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "blue light card cyber attack",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saeed jalili",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1875,15 +2001,6 @@
       "last_seen": "2027-01-01",
       "traffic": "200+",
       "published": "Thu, 31 Dec 2026 18:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "punisher",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 19:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10005,15 +10122,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "television show",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Thu, 31 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "bono",
       "country": "US",
       "first_seen": "2026-12-31",
@@ -13494,15 +13602,6 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mark ruffalo",
-      "country": "US",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -27506,15 +27605,6 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
       "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 19:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "bradley cooper",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
       "published": "Sat, 26 Dec 2026 19:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -45822,15 +45912,6 @@
       "last_seen": "2026-12-23",
       "traffic": "100+",
       "published": "Tue, 22 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "santi aldama",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 21:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -70977,15 +71058,6 @@
       "last_seen": "2026-12-18",
       "traffic": "200+",
       "published": "Fri, 18 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "reese witherspoon",
-      "country": "GB",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "traffic": "100+",
-      "published": "Fri, 18 Dec 2026 13:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
