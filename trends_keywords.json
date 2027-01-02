@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T04:31:07.867093+00:00",
-  "total": 9564,
-  "new_count": 3,
-  "update_count": 17,
+  "updated_at": "2027-01-02T05:01:26.345574+00:00",
+  "total": 9572,
+  "new_count": 8,
+  "update_count": 12,
   "failed_countries": [],
   "keywords": [
     {
@@ -1182,6 +1182,105 @@
       "last_seen": "2027-01-02",
       "traffic": "1000+",
       "published": "Fri, 1 Jan 2027 19:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "qatar",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "payton pritchard",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "landman season 3",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "justin timberlake",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "綾瀬はるか",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 20:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newsmax",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ana gabriela amato cause of death",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mike lawler",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bears vs lions",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 20:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gold price today",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 20:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "qatar",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -12057,15 +12156,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "qatar",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-31",
-      "traffic": "500+",
-      "published": "Thu, 31 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "grok 5",
       "country": "US",
       "first_seen": "2026-12-31",
@@ -18291,15 +18381,6 @@
       "last_seen": "2026-12-29",
       "traffic": "1000+",
       "published": "Mon, 28 Dec 2026 18:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "payton pritchard",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
-      "traffic": "5000+",
-      "published": "Mon, 28 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -28101,15 +28182,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sat, 26 Dec 2026 21:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "landman season 3",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sat, 26 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
