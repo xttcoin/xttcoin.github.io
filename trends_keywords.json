@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T12:01:09.517041+00:00",
-  "total": 9666,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-02T12:31:08.253132+00:00",
+  "total": 9679,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -2341,7 +2341,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 2 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2377,7 +2377,7 @@
       "country": "US",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "2000+",
+      "traffic": "10000+",
       "published": "Sat, 2 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2431,7 +2431,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Sat, 2 Jan 2027 03:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -2460,6 +2460,159 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Sat, 2 Jan 2027 03:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "galaxy s27 ultra leaked cost",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fencing",
+      "country": "US",
+      "first_seen": "2026-12-18",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "charalampos kostoulas",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dundee fc",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rayo vs atlético",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "snow",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raul cimas",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark harmon",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "travel warning",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "weight loss",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rafa benitez",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 03:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rayo vs atlético",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dundee vs dundee utd",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "m27",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sydney thunder vs perth scorchers standings",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jennifer connelly",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "floyd mayweather",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -3292,15 +3445,6 @@
     },
     {
       "keyword": "ja'kobi lane",
-      "country": "US",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "galaxy s27 ultra leaked cost",
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-01",
@@ -16166,15 +16310,6 @@
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-30",
       "traffic": "1000+",
-      "published": "Wed, 30 Dec 2026 03:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "fencing",
-      "country": "US",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 03:50:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -75795,15 +75930,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "charalampos kostoulas",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 13:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "barry everton",
       "country": "GB",
       "first_seen": "2026-12-17",
@@ -81525,15 +81651,6 @@
       "last_seen": "2026-12-15",
       "traffic": "2000+",
       "published": "Tue, 15 Dec 2026 01:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "dundee fc",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 02:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
