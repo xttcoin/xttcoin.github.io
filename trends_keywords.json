@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T00:31:08.450140+00:00",
-  "total": 9504,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-02T01:01:11.055749+00:00",
+  "total": 9517,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -280,7 +280,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "200+",
+      "traffic": "500+",
       "published": "Fri, 1 Jan 2027 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -318,6 +318,150 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "news",
+      "country": "GB",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "qatar airways",
+      "country": "GB",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mayor of kingstown",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mavericks vs rockets",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfp bracket",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "50000+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "california weather flooding",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "20000+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cfb bracket",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "college basketball games today",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oscar nominations 2027",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michael j fox",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "andys",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uae",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bucks vs 76ers",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "raptors vs clippers",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 16:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "flightradar24",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tel aviv",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -22953,15 +23097,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 23:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "news",
-      "country": "GB",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -79917,15 +80052,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "qatar airways",
-      "country": "GB",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "traffic": "200+",
-      "published": "Tue, 15 Dec 2026 00:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "school delays",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -84450,15 +84576,6 @@
       "last_seen": "2026-12-14",
       "traffic": "100+",
       "published": "Mon, 14 Dec 2026 08:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mayor of kingstown",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "traffic": "500+",
-      "published": "Mon, 14 Dec 2026 09:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
