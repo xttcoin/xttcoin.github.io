@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T08:01:20.173998+00:00",
-  "total": 9605,
-  "new_count": 8,
-  "update_count": 12,
+  "updated_at": "2027-01-02T08:31:07.416455+00:00",
+  "total": 9615,
+  "new_count": 10,
+  "update_count": 10,
   "failed_countries": [],
   "keywords": [
     {
@@ -1657,7 +1657,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 23:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1686,6 +1686,96 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Fri, 1 Jan 2027 22:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "floyd mayweather",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tobacco",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 00:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "heating oil prices",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc world news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 00:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "world darts championship luke littler",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100000+",
+      "published": "Fri, 1 Jan 2027 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cyprus",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bbc bews",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool lamine camara transfer agreement",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 23:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ns&i",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 23:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nigella lawson turns down honour",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 23:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
