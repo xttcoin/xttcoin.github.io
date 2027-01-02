@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T00:01:08.802226+00:00",
-  "total": 9493,
-  "new_count": 10,
-  "update_count": 10,
+  "updated_at": "2027-01-02T00:31:08.450140+00:00",
+  "total": 9504,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -183,6 +183,141 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 15:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio state buckeyes football",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil prices today",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kristen welker",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "truth social",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gang of eight",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "battlestate games spt legal action",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "76ers vs bucks",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cuba strikes",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom brady fernando mendoza card",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "notre dame coach faith conversion",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dubai news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "uae",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "عيد رأس السنة",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oil price",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 15:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dcl",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 15:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -23739,15 +23874,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ohio state buckeyes football",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "weather richmond va",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -23952,15 +24078,6 @@
       "last_seen": "2026-12-28",
       "traffic": "100+",
       "published": "Mon, 28 Dec 2026 05:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "oil prices today",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 05:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -29037,15 +29154,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 07:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "kristen welker",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 07:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -73182,15 +73290,6 @@
       "last_seen": "2026-12-17",
       "traffic": "500+",
       "published": "Thu, 17 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "truth social",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "200+",
-      "published": "Thu, 17 Dec 2026 08:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
