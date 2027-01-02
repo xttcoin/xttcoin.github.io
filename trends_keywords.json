@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T19:01:06.931414+00:00",
-  "total": 9864,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2027-01-02T19:31:34.052100+00:00",
+  "total": 9877,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4773,6 +4773,168 @@
       "last_seen": "2027-01-02",
       "traffic": "500+",
       "published": "Sat, 2 Jan 2027 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manzambi",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ross barkley",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kiyan anthony",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jason manford",
+      "country": "GB",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "evan mobley",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rcd espanyol - barcelona",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "monza - milan",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "washington vs michigan",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "monza vs milan",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "taylor mcgregor",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "katie george",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ajax pewdiepie ai",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "booger mcfarland",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "espanyol vs barcelona",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brian madjo",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "monza vs milan",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leinster vs ulster",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 11:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cisse aston villa",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20324,15 +20486,6 @@
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
       "traffic": "1000+",
-      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manzambi",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-30",
-      "traffic": "2000+",
       "published": "Wed, 30 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -36636,15 +36789,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ross barkley",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 04:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "sky bet",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -44799,15 +44943,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "kiyan anthony",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-24",
-      "traffic": "100+",
-      "published": "Wed, 23 Dec 2026 22:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "louise haigh",
       "country": "GB",
       "first_seen": "2026-12-16",
@@ -48000,15 +48135,6 @@
       "last_seen": "2026-12-24",
       "traffic": "100+",
       "published": "Thu, 24 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jason manford",
-      "country": "GB",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "traffic": "500+",
-      "published": "Thu, 24 Dec 2026 14:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -78239,15 +78365,6 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "evan mobley",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "200+",
       "published": "Tue, 15 Dec 2026 15:30:00 -0800",
       "source": "Google Trends RSS"
     },
