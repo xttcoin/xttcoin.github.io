@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T18:31:07.088582+00:00",
-  "total": 9849,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-02T19:01:06.931414+00:00",
+  "total": 9864,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -4593,6 +4593,186 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Sat, 2 Jan 2027 09:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "james harden",
+      "country": "US",
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tony blair",
+      "country": "GB",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "zion suzuki",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "john mcginn",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donovan mitchell",
+      "country": "US",
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "harrison butker",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "quadrantids meteor shower peak",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nba basketball",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "wvu basketball",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "west virginia vs kansas",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "federal employees pay raise",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "most watched netflix show 2026",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "airport security",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 10:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "donnarumma manchester city transfer news",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "modou kéba cissé",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "twin netflix",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 10:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "hamilton",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rambling bbc one",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "panthers vs canadiens",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 10:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "junior bake off 2027",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 10:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -21273,15 +21453,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "james harden",
-      "country": "US",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-29",
-      "traffic": "1000+",
-      "published": "Mon, 28 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "the spot hulu",
       "country": "US",
       "first_seen": "2026-12-29",
@@ -24060,15 +24231,6 @@
       "last_seen": "2026-12-29",
       "traffic": "10000+",
       "published": "Tue, 29 Dec 2026 10:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "tony blair",
-      "country": "GB",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-29",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 10:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36642,24 +36804,6 @@
       "last_seen": "2026-12-26",
       "traffic": "1000+",
       "published": "Sat, 26 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "zion suzuki",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 05:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "john mcginn",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -74612,15 +74756,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "traffic": "1000+",
-      "published": "Wed, 16 Dec 2026 18:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "donovan mitchell",
-      "country": "US",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "traffic": "10000+",
       "published": "Wed, 16 Dec 2026 18:10:00 -0800",
       "source": "Google Trends RSS"
     },
