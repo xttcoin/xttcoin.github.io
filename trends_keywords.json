@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T13:01:33.082648+00:00",
-  "total": 9694,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2027-01-02T13:31:07.572350+00:00",
+  "total": 9712,
+  "new_count": 18,
+  "update_count": 2,
   "failed_countries": [],
   "keywords": [
     {
@@ -2784,6 +2784,186 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Sat, 2 Jan 2027 04:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manu",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "submarine",
+      "country": "GB",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ionq best case scenario 2027",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "argentina",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "river deep river wide strands",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aaryn williams",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "theft",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the wrong girls",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paramount+ shows to binge watch",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "lacey chabert",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ice hiring surge vetting issues",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "peabody heights brewery",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "a420",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what time is the darts on tonight",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bt acquisition talktalk customers 2027",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "verbruggen",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bart verbruggen",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ferdi kadıoğlu",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "luka vušković",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "vuskovic",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 04:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18129,15 +18309,6 @@
       "last_seen": "2026-12-30",
       "traffic": "500+",
       "published": "Wed, 30 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manu",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 11:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -36556,15 +36727,6 @@
     },
     {
       "keyword": "chiesa",
-      "country": "GB",
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26",
-      "traffic": "200+",
-      "published": "Sat, 26 Dec 2026 11:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "submarine",
       "country": "GB",
       "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
