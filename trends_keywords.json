@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T06:01:09.987431+00:00",
-  "total": 9579,
-  "new_count": 3,
-  "update_count": 17,
+  "updated_at": "2027-01-02T06:31:08.641335+00:00",
+  "total": 9584,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -694,7 +694,7 @@
       "country": "GB",
       "first_seen": "2026-12-28",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "2000+",
       "published": "Fri, 1 Jan 2027 18:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1369,7 +1369,7 @@
       "country": "US",
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
-      "traffic": "2000+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 21:30:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1397,6 +1397,51 @@
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 20:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "iphone 20",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 22:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "oklahoma vs wisconsin prediction",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Fri, 1 Jan 2027 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rosario dawson",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 21:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "in a world full of zombies i'm the only one who doesn't get attacked",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 21:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fentanyl",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
       "published": "Fri, 1 Jan 2027 20:50:00 -0800",
       "source": "Google Trends RSS"
     },
