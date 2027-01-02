@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T13:31:07.572350+00:00",
-  "total": 9712,
-  "new_count": 18,
-  "update_count": 2,
+  "updated_at": "2027-01-02T14:01:10.119496+00:00",
+  "total": 9723,
+  "new_count": 11,
+  "update_count": 9,
   "failed_countries": [],
   "keywords": [
     {
@@ -2967,6 +2967,159 @@
       "source": "Google Trends RSS"
     },
     {
+      "keyword": "submarine",
+      "country": "US",
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "united game",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 05:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester united f.c. standings",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "manchester united standings",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jerry jones",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mbeumo",
+      "country": "GB",
+      "first_seen": "2026-12-20",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fiorentina vs lazio",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "clara strack",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jacksonville weather",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jack hinshelwood",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mark harmon ncis return update",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cait conley",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "abc high potential character departure",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fiorentina vs lazio",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bryan mbeumo",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "fa cup",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "talk sport",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
       "keyword": "christian mccaffrey",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -2981,15 +3134,6 @@
       "first_seen": "2026-12-17",
       "last_seen": "2027-01-01",
       "traffic": "1000+",
-      "published": "Thu, 31 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "submarine",
-      "country": "US",
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "traffic": "200+",
       "published": "Thu, 31 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -18438,15 +18582,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "united game",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "pl",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -18543,15 +18678,6 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 12:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manchester united f.c. standings",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 12:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -18821,15 +18947,6 @@
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30",
       "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "manchester united standings",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
       "published": "Wed, 30 Dec 2026 13:00:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -24456,15 +24573,6 @@
       "last_seen": "2026-12-28",
       "traffic": "1000+",
       "published": "Sun, 27 Dec 2026 17:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jerry jones",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-28",
-      "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 17:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -62633,15 +62741,6 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "traffic": "500+",
-      "published": "Sun, 20 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "mbeumo",
-      "country": "GB",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "traffic": "100+",
       "published": "Sun, 20 Dec 2026 09:40:00 -0800",
       "source": "Google Trends RSS"
     },
