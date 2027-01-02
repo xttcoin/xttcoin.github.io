@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T01:01:11.055749+00:00",
-  "total": 9517,
-  "new_count": 13,
-  "update_count": 7,
+  "updated_at": "2027-01-02T01:31:09.436810+00:00",
+  "total": 9524,
+  "new_count": 7,
+  "update_count": 13,
   "failed_countries": [],
   "keywords": [
     {
@@ -442,7 +442,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 16:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -462,6 +462,114 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 16:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jalen duren",
+      "country": "US",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "rj barrett",
+      "country": "US",
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "prisoners",
+      "country": "US",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ro khanna",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "amber alert",
+      "country": "US",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "the rookie season 9",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "digger streaming",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "denzel washington movies",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Fri, 1 Jan 2027 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brentson buckner",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "stick",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 16:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dubai airport",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 17:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "aljazeera",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 16:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -7148,15 +7256,6 @@
       "first_seen": "2026-12-31",
       "last_seen": "2026-12-31",
       "traffic": "1000+",
-      "published": "Wed, 30 Dec 2026 15:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jalen duren",
-      "country": "US",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 15:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -44772,15 +44871,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "rj barrett",
-      "country": "US",
-      "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "traffic": "200+",
-      "published": "Tue, 22 Dec 2026 15:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "wizards vs raptors",
       "country": "GB",
       "first_seen": "2026-12-23",
@@ -54102,15 +54192,6 @@
       "last_seen": "2026-12-21",
       "traffic": "1000+",
       "published": "Sun, 20 Dec 2026 22:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "prisoners",
-      "country": "US",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "traffic": "200+",
-      "published": "Sun, 20 Dec 2026 22:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -65067,15 +65148,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "ro khanna",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 07:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "ron howard",
       "country": "US",
       "first_seen": "2026-12-19",
@@ -75828,15 +75900,6 @@
       "last_seen": "2026-12-16",
       "traffic": "1000+",
       "published": "Tue, 15 Dec 2026 21:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "amber alert",
-      "country": "US",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "traffic": "5000+",
-      "published": "Tue, 15 Dec 2026 22:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
