@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T14:01:10.119496+00:00",
-  "total": 9723,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-02T14:31:10.713514+00:00",
+  "total": 9740,
+  "new_count": 17,
+  "update_count": 3,
   "failed_countries": [],
   "keywords": [
     {
@@ -3117,6 +3117,186 @@
       "last_seen": "2027-01-02",
       "traffic": "100+",
       "published": "Sat, 2 Jan 2027 05:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "trump speech",
+      "country": "US",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "man utd table",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "strait of hormuz",
+      "country": "US",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal vs ipswich town",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liverpool vs coventry",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "serie a",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "how to watch rose parade 2027",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "what time is trump speaking today",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "gulf states",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "atletico de madrid",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "microsoft ai work exit offer",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "nottm forest vs fulham",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "saracens vs bath",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal v ipswich",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sheheryar munawar",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "mar a lago",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 06:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal vs ipswich town",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "sunderland vs hull",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "brentford vs palace",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "traffic collision",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 05:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -26790,15 +26970,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "trump speech",
-      "country": "US",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "200+",
-      "published": "Mon, 28 Dec 2026 06:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "tgl broadcast error charlie woods",
       "country": "US",
       "first_seen": "2026-12-28",
@@ -31858,15 +32029,6 @@
     },
     {
       "keyword": "steelers vs panthers",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "200+",
-      "published": "Sun, 27 Dec 2026 09:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "man utd table",
       "country": "GB",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-27",
@@ -55641,15 +55803,6 @@
       "last_seen": "2026-12-21",
       "traffic": "500+",
       "published": "Sun, 20 Dec 2026 17:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "strait of hormuz",
-      "country": "US",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
-      "traffic": "10000+",
-      "published": "Sun, 20 Dec 2026 18:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
