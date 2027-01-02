@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T17:01:27.587901+00:00",
-  "total": 9812,
-  "new_count": 15,
-  "update_count": 5,
+  "updated_at": "2027-01-02T17:31:30.048573+00:00",
+  "total": 9825,
+  "new_count": 13,
+  "update_count": 7,
   "failed_countries": [],
   "keywords": [
     {
@@ -4125,6 +4125,186 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "angelina jolie",
+      "country": "GB",
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "michelle pfeiffer",
+      "country": "GB",
+      "first_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "dominik szoboszlai",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florian wirtz",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "purdue basketball",
+      "country": "US",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal fixtures",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "florian wirtz",
+      "country": "GB",
+      "first_seen": "2026-12-19",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "canadiens vs panthers",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "20000+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roma fc",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kansas state vs baylor",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tommy devito mistake patriots broncos",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "pitt basketball",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cavaliers vs hornets",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ohio state vs iowa",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas tech vs cincinnati",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "edinburgh vs benetton",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "connacht vs munster",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "roma fc",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:10:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "real sociedad vs osasuna",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 09:00:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "cardiff rugby vs ospreys",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -10599,15 +10779,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "angelina jolie",
-      "country": "GB",
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-31",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 14:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "lea seydoux",
       "country": "GB",
       "first_seen": "2026-12-24",
@@ -14502,15 +14673,6 @@
       "last_seen": "2026-12-31",
       "traffic": "100+",
       "published": "Thu, 31 Dec 2026 11:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "michelle pfeiffer",
-      "country": "GB",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "traffic": "100+",
-      "published": "Thu, 31 Dec 2026 11:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -20112,15 +20274,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "dominik szoboszlai",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "dow jones industrial average",
       "country": "US",
       "first_seen": "2026-12-15",
@@ -20301,15 +20454,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "florian wirtz",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "giovanni leoni",
       "country": "US",
       "first_seen": "2026-12-30",
@@ -20415,15 +20559,6 @@
       "last_seen": "2026-12-30",
       "traffic": "200+",
       "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "purdue basketball",
-      "country": "US",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "2000+",
-      "published": "Wed, 30 Dec 2026 15:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -33717,15 +33852,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 13:00:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "arsenal fixtures",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "1000+",
-      "published": "Sun, 27 Dec 2026 12:50:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -68664,15 +68790,6 @@
       "last_seen": "2026-12-19",
       "traffic": "200+",
       "published": "Sat, 19 Dec 2026 09:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "florian wirtz",
-      "country": "GB",
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "traffic": "200+",
-      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
       "source": "Google Trends RSS"
     },
     {
