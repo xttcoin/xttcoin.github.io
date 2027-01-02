@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T16:31:23.133251+00:00",
-  "total": 9797,
-  "new_count": 11,
-  "update_count": 9,
+  "updated_at": "2027-01-02T17:01:27.587901+00:00",
+  "total": 9812,
+  "new_count": 15,
+  "update_count": 5,
   "failed_countries": [],
   "keywords": [
     {
@@ -3945,6 +3945,186 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Sat, 2 Jan 2027 07:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "liam delap",
+      "country": "GB",
+      "first_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alexis mac allister",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ronald araújo",
+      "country": "GB",
+      "first_seen": "2026-12-16",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "torquay united",
+      "country": "GB",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "arsenal f.c. standings",
+      "country": "GB",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bournemouth vs aston villa",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bo bassett",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "warren buffett index fund advice",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "danielle fishel",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tsa",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "football on tv today",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miss universe 2026 weight loss",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "texas tech vs cincinnati prediction",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "when is the super bowl this year",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kirk herbstreit response bowl brawls",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "10000+",
+      "published": "Sat, 2 Jan 2027 08:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "leicester vs exeter",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "newcastle vs harlequins",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "colson smith",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "bournemouth vs aston villa",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "enciso",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -19581,15 +19761,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "liam delap",
-      "country": "GB",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 12:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "owen goodman",
       "country": "GB",
       "first_seen": "2026-12-30",
@@ -19797,15 +19968,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "alexis mac allister",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
-      "traffic": "500+",
-      "published": "Wed, 30 Dec 2026 13:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "isak",
       "country": "GB",
       "first_seen": "2026-12-26",
@@ -19964,15 +20126,6 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-30",
       "traffic": "5000+",
-      "published": "Wed, 30 Dec 2026 14:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "ronald araújo",
-      "country": "GB",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
       "published": "Wed, 30 Dec 2026 14:10:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -28086,15 +28239,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "torquay united",
-      "country": "GB",
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "traffic": "100+",
-      "published": "Mon, 28 Dec 2026 08:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "barrow afc",
       "country": "GB",
       "first_seen": "2026-12-28",
@@ -33393,15 +33537,6 @@
       "last_seen": "2026-12-27",
       "traffic": "200+",
       "published": "Sun, 27 Dec 2026 12:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "arsenal f.c. standings",
-      "country": "GB",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "500+",
-      "published": "Sun, 27 Dec 2026 12:40:00 -0800",
       "source": "Google Trends RSS"
     },
     {
