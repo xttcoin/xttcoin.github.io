@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T03:31:06.541359+00:00",
-  "total": 9556,
-  "new_count": 4,
-  "update_count": 16,
+  "updated_at": "2027-01-02T04:01:06.997874+00:00",
+  "total": 9561,
+  "new_count": 5,
+  "update_count": 15,
   "failed_countries": [],
   "keywords": [
     {
@@ -919,7 +919,7 @@
       "country": "GB",
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
-      "traffic": "100+",
+      "traffic": "200+",
       "published": "Fri, 1 Jan 2027 18:40:00 -0800",
       "source": "Google Trends RSS"
     },
@@ -1011,6 +1011,105 @@
       "last_seen": "2027-01-02",
       "traffic": "200+",
       "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "tom holland",
+      "country": "US",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "miles teller",
+      "country": "US",
+      "first_seen": "2026-12-14",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "alperen sengun",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "megan fox",
+      "country": "US",
+      "first_seen": "2026-12-27",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "las vegas weather",
+      "country": "US",
+      "first_seen": "2026-12-24",
+      "last_seen": "2027-01-02",
+      "traffic": "2000+",
+      "published": "Fri, 1 Jan 2027 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaylen brown",
+      "country": "US",
+      "first_seen": "2026-12-25",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "paul george",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "kit harington",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "500+",
+      "published": "Fri, 1 Jan 2027 19:40:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "jaren jackson jr",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "200+",
+      "published": "Fri, 1 Jan 2027 19:30:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ban cigarettes",
+      "country": "US",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "5000+",
+      "published": "Fri, 1 Jan 2027 19:20:00 -0800",
+      "source": "Google Trends RSS"
+    },
+    {
+      "keyword": "ww3",
+      "country": "GB",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "traffic": "100+",
+      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -1950,15 +2049,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "tom holland",
-      "country": "US",
-      "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
-      "traffic": "2000+",
-      "published": "Thu, 31 Dec 2026 18:20:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "bryan cook",
       "country": "US",
       "first_seen": "2027-01-01",
@@ -2685,15 +2775,6 @@
       "last_seen": "2027-01-01",
       "traffic": "500+",
       "published": "Thu, 31 Dec 2026 22:30:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "miles teller",
-      "country": "US",
-      "first_seen": "2026-12-14",
-      "last_seen": "2027-01-01",
-      "traffic": "200+",
-      "published": "Thu, 31 Dec 2026 22:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -13647,15 +13728,6 @@
       "last_seen": "2026-12-30",
       "traffic": "2000+",
       "published": "Tue, 29 Dec 2026 20:10:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "alperen sengun",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-30",
-      "traffic": "200+",
-      "published": "Tue, 29 Dec 2026 20:00:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -28527,15 +28599,6 @@
       "source": "Google Trends RSS"
     },
     {
-      "keyword": "megan fox",
-      "country": "US",
-      "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 02:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
       "keyword": "frank ocean",
       "country": "US",
       "first_seen": "2026-12-27",
@@ -28704,15 +28767,6 @@
       "last_seen": "2026-12-27",
       "traffic": "100+",
       "published": "Sun, 27 Dec 2026 02:50:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "las vegas weather",
-      "country": "US",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
-      "traffic": "100+",
-      "published": "Sun, 27 Dec 2026 03:20:00 -0800",
       "source": "Google Trends RSS"
     },
     {
@@ -40521,15 +40575,6 @@
       "last_seen": "2026-12-25",
       "traffic": "200+",
       "published": "Fri, 25 Dec 2026 14:40:00 -0800",
-      "source": "Google Trends RSS"
-    },
-    {
-      "keyword": "jaylen brown",
-      "country": "US",
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "traffic": "500+",
-      "published": "Fri, 25 Dec 2026 14:30:00 -0800",
       "source": "Google Trends RSS"
     },
     {
